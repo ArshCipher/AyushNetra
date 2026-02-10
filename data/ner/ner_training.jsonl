@@ -1,0 +1,100 @@
+{"id": 1, "text": "Patient with Vata-Pitta Prakriti diagnosed with Ashmari, prescribed Varunadi Kwatha 40ml twice daily.", "label": [[13, 17, "PRAKRITI"], [18, 23, "PRAKRITI"], [48, 55, "ROGA"], [77, 83, "DRAVYA"], [84, 88, "MATRA"]]}
+{"id": 2, "text": "Amavata patient advised Abhyanga with Mahanarayana Taila and Ruksha-Ahara.", "label": [[0, 7, "ROGA"], [51, 56, "DRAVYA"], [24, 32, "KRIYA"], [61, 73, "AHARA"]]}
+{"id": 3, "text": "For Prameha, recommended Chandraprabha Vati 2 tablets twice daily with honey as Anupana.", "label": [[4, 11, "ROGA"], [39, 43, "DRAVYA"], [44, 53, "MATRA"], [71, 87, "ANUPANA"]]}
+{"id": 4, "text": "Kapha-Vata constitution individual presenting Sandhivata symptoms, treated with Guggulu 500mg thrice daily.", "label": [[0, 5, "PRAKRITI"], [6, 10, "PRAKRITI"], [46, 56, "ROGA"], [80, 87, "DRAVYA"], [88, 93, "MATRA"]]}
+{"id": 5, "text": "Patient prescribed Triphala Churna 5g at bedtime with warm water for chronic constipation.", "label": [[19, 27, "DRAVYA"], [28, 34, "DRAVYA"], [35, 37, "MATRA"]]}
+{"id": 6, "text": "Guduchi 1g twice daily recommended for Jwara with Pitta aggravation.", "label": [[50, 55, "PRAKRITI"], [39, 44, "ROGA"], [0, 7, "DRAVYA"], [8, 10, "MATRA"]]}
+{"id": 7, "text": "Ashwagandha 500mg morning and evening with milk for Vata pacification.", "label": [[52, 56, "PRAKRITI"], [0, 11, "DRAVYA"], [12, 17, "MATRA"]]}
+{"id": 8, "text": "Punarnava 1000mg twice daily indicated for Shotha and kidney disorders.", "label": [[43, 49, "ROGA"], [0, 9, "DRAVYA"], [10, 16, "MATRA"]]}
+{"id": 9, "text": "Brahmi Ghrita 10ml daily for Manasika Rogas and cognitive enhancement.", "label": [[0, 6, "DRAVYA"], [7, 13, "DRAVYA"], [14, 18, "MATRA"]]}
+{"id": 10, "text": "Shatavari 2g twice daily with milk for Vata-Pitta imbalance in women.", "label": [[39, 43, "PRAKRITI"], [44, 49, "PRAKRITI"], [0, 9, "DRAVYA"], [10, 12, "MATRA"]]}
+{"id": 11, "text": "For Pitta constitution with Ashmari, Punarnava 20ml once daily with honey.", "label": [[4, 9, "PRAKRITI"], [28, 35, "ROGA"], [37, 46, "DRAVYA"], [47, 51, "MATRA"]]}
+{"id": 12, "text": "Patient with Vata Prakriti diagnosed with Pandu, prescribed Punarnava 1g at bedtime.", "label": [[13, 17, "PRAKRITI"], [42, 47, "ROGA"], [60, 69, "DRAVYA"], [70, 72, "MATRA"]]}
+{"id": 13, "text": "Pandu managed with Brahmi 40ml and dietary modifications.", "label": [[0, 5, "ROGA"], [19, 25, "DRAVYA"], [26, 30, "MATRA"]]}
+{"id": 14, "text": "Clinical presentation of Kamala. Treatment includes Guggulu 20ml once daily.", "label": [[25, 31, "ROGA"], [52, 59, "DRAVYA"], [60, 64, "MATRA"]]}
+{"id": 15, "text": "Amavata managed with Brahmi 1g and dietary modifications.", "label": [[0, 7, "ROGA"], [21, 27, "DRAVYA"], [28, 30, "MATRA"]]}
+{"id": 16, "text": "Patient with Vata Prakriti diagnosed with Kasa, prescribed Punarnava 500mg once daily.", "label": [[13, 17, "PRAKRITI"], [42, 46, "ROGA"], [59, 68, "DRAVYA"], [69, 74, "MATRA"]]}
+{"id": 17, "text": "For Vata-Pitta constitution with Kamala, Varuna 500mg once daily with honey.", "label": [[4, 8, "PRAKRITI"], [9, 14, "PRAKRITI"], [33, 39, "ROGA"], [41, 47, "DRAVYA"], [48, 53, "MATRA"]]}
+{"id": 18, "text": "For Pitta-Kapha constitution with Prameha, Varuna 1g at bedtime with ghee.", "label": [[4, 9, "PRAKRITI"], [10, 15, "PRAKRITI"], [34, 41, "ROGA"], [43, 49, "DRAVYA"], [50, 52, "MATRA"]]}
+{"id": 19, "text": "Patient with Vata Prakriti diagnosed with Kamala, prescribed Varuna 40ml twice daily.", "label": [[13, 17, "PRAKRITI"], [42, 48, "ROGA"], [61, 67, "DRAVYA"], [68, 72, "MATRA"]]}
+{"id": 20, "text": "Clinical presentation of Jwara. Treatment includes Triphala 40ml twice daily.", "label": [[25, 30, "ROGA"], [51, 59, "DRAVYA"], [60, 64, "MATRA"]]}
+{"id": 21, "text": "Clinical presentation of Amavata. Treatment includes Ashwagandha 40ml thrice daily.", "label": [[25, 32, "ROGA"], [53, 64, "DRAVYA"], [65, 69, "MATRA"]]}
+{"id": 22, "text": "Patient with Pitta Prakriti diagnosed with Amavata, prescribed Ashwagandha 40ml thrice daily.", "label": [[13, 18, "PRAKRITI"], [43, 50, "ROGA"], [63, 74, "DRAVYA"], [75, 79, "MATRA"]]}
+{"id": 23, "text": "Clinical presentation of Jwara. Treatment includes Brahmi 20ml twice daily.", "label": [[25, 30, "ROGA"], [51, 57, "DRAVYA"], [58, 62, "MATRA"]]}
+{"id": 24, "text": "Clinical presentation of Jwara. Treatment includes Guggulu 20ml once daily.", "label": [[25, 30, "ROGA"], [51, 58, "DRAVYA"], [59, 63, "MATRA"]]}
+{"id": 25, "text": "Patient with Vata-Pitta Prakriti diagnosed with Ashmari, prescribed Varuna 20ml once daily.", "label": [[13, 17, "PRAKRITI"], [18, 23, "PRAKRITI"], [48, 55, "ROGA"], [68, 74, "DRAVYA"], [75, 79, "MATRA"]]}
+{"id": 26, "text": "Prameha managed with Guduchi 40ml and dietary modifications.", "label": [[0, 7, "ROGA"], [21, 28, "DRAVYA"], [29, 33, "MATRA"]]}
+{"id": 27, "text": "Brahmi 500mg twice daily indicated for Amavata in Vata individuals.", "label": [[50, 54, "PRAKRITI"], [39, 46, "ROGA"], [0, 6, "DRAVYA"], [7, 12, "MATRA"]]}
+{"id": 28, "text": "Prameha managed with Guggulu 500mg and dietary modifications.", "label": [[0, 7, "ROGA"], [21, 28, "DRAVYA"], [29, 34, "MATRA"]]}
+{"id": 29, "text": "Ashwagandha 40ml twice daily indicated for Pandu in Vata-Pitta individuals.", "label": [[52, 56, "PRAKRITI"], [57, 62, "PRAKRITI"], [43, 48, "ROGA"], [0, 11, "DRAVYA"], [12, 16, "MATRA"]]}
+{"id": 30, "text": "Varuna 500mg twice daily indicated for Jwara in Vata individuals.", "label": [[48, 52, "PRAKRITI"], [39, 44, "ROGA"], [0, 6, "DRAVYA"], [7, 12, "MATRA"]]}
+{"id": 31, "text": "For Vata-Kapha constitution with Ashmari, Brahmi 40ml twice daily with warm water.", "label": [[4, 8, "PRAKRITI"], [9, 14, "PRAKRITI"], [33, 40, "ROGA"], [42, 48, "DRAVYA"], [49, 53, "MATRA"]]}
+{"id": 32, "text": "For Pitta-Kapha constitution with Ashmari, Varuna 2g at bedtime with honey.", "label": [[4, 9, "PRAKRITI"], [10, 15, "PRAKRITI"], [34, 41, "ROGA"], [43, 49, "DRAVYA"], [50, 52, "MATRA"]]}
+{"id": 33, "text": "Pandu managed with Ashwagandha 40ml and dietary modifications.", "label": [[0, 5, "ROGA"], [19, 30, "DRAVYA"], [31, 35, "MATRA"]]}
+{"id": 34, "text": "Clinical presentation of Prameha. Treatment includes Ashwagandha 40ml twice daily.", "label": [[25, 32, "ROGA"], [53, 64, "DRAVYA"], [65, 69, "MATRA"]]}
+{"id": 35, "text": "For Vata-Pitta constitution with Jwara, Triphala 40ml at bedtime with milk.", "label": [[4, 8, "PRAKRITI"], [9, 14, "PRAKRITI"], [33, 38, "ROGA"], [40, 48, "DRAVYA"], [49, 53, "MATRA"]]}
+{"id": 36, "text": "For Kapha constitution with Jwara, Brahmi 2g twice daily with ghee.", "label": [[4, 9, "PRAKRITI"], [28, 33, "ROGA"], [35, 41, "DRAVYA"], [42, 44, "MATRA"]]}
+{"id": 37, "text": "Ashwagandha 1g twice daily indicated for Amavata in Vata-Pitta individuals.", "label": [[52, 56, "PRAKRITI"], [57, 62, "PRAKRITI"], [41, 48, "ROGA"], [0, 11, "DRAVYA"], [12, 14, "MATRA"]]}
+{"id": 38, "text": "For Pitta-Kapha constitution with Kasa, Guggulu 20ml twice daily with milk.", "label": [[4, 9, "PRAKRITI"], [10, 15, "PRAKRITI"], [34, 38, "ROGA"], [40, 47, "DRAVYA"], [48, 52, "MATRA"]]}
+{"id": 39, "text": "Patient with Vata Prakriti diagnosed with Ashmari, prescribed Brahmi 1g once daily.", "label": [[13, 17, "PRAKRITI"], [42, 49, "ROGA"], [62, 68, "DRAVYA"], [69, 71, "MATRA"]]}
+{"id": 40, "text": "For Pitta-Kapha constitution with Jwara, Guduchi 20ml thrice daily with milk.", "label": [[4, 9, "PRAKRITI"], [10, 15, "PRAKRITI"], [34, 39, "ROGA"], [41, 48, "DRAVYA"], [49, 53, "MATRA"]]}
+{"id": 41, "text": "Amavata managed with Ashwagandha 2g and dietary modifications.", "label": [[0, 7, "ROGA"], [21, 32, "DRAVYA"], [33, 35, "MATRA"]]}
+{"id": 42, "text": "Clinical presentation of Ashmari. Treatment includes Brahmi 40ml at bedtime.", "label": [[25, 32, "ROGA"], [53, 59, "DRAVYA"], [60, 64, "MATRA"]]}
+{"id": 43, "text": "Clinical presentation of Amavata. Treatment includes Guggulu 20ml thrice daily.", "label": [[25, 32, "ROGA"], [53, 60, "DRAVYA"], [61, 65, "MATRA"]]}
+{"id": 44, "text": "Patient with Kapha Prakriti diagnosed with Prameha, prescribed Brahmi 500mg twice daily.", "label": [[13, 18, "PRAKRITI"], [43, 50, "ROGA"], [63, 69, "DRAVYA"], [70, 75, "MATRA"]]}
+{"id": 45, "text": "For Vata-Pitta constitution with Kamala, Brahmi 500mg thrice daily with honey.", "label": [[4, 8, "PRAKRITI"], [9, 14, "PRAKRITI"], [33, 39, "ROGA"], [41, 47, "DRAVYA"], [48, 53, "MATRA"]]}
+{"id": 46, "text": "Ashwagandha 20ml twice daily indicated for Pandu in Vata-Pitta individuals.", "label": [[52, 56, "PRAKRITI"], [57, 62, "PRAKRITI"], [43, 48, "ROGA"], [0, 11, "DRAVYA"], [12, 16, "MATRA"]]}
+{"id": 47, "text": "Pandu managed with Guduchi 20ml and dietary modifications.", "label": [[0, 5, "ROGA"], [19, 26, "DRAVYA"], [27, 31, "MATRA"]]}
+{"id": 48, "text": "Clinical presentation of Amavata. Treatment includes Triphala 20ml thrice daily.", "label": [[25, 32, "ROGA"], [53, 61, "DRAVYA"], [62, 66, "MATRA"]]}
+{"id": 49, "text": "Patient with Vata-Pitta Prakriti diagnosed with Pandu, prescribed Varuna 2g thrice daily.", "label": [[13, 17, "PRAKRITI"], [18, 23, "PRAKRITI"], [48, 53, "ROGA"], [66, 72, "DRAVYA"], [73, 75, "MATRA"]]}
+{"id": 50, "text": "Ashmari managed with Punarnava 2g and dietary modifications.", "label": [[0, 7, "ROGA"], [21, 30, "DRAVYA"], [31, 33, "MATRA"]]}
+{"id": 51, "text": "Patient with Kapha Prakriti diagnosed with Kamala, prescribed Triphala 2g once daily.", "label": [[13, 18, "PRAKRITI"], [43, 49, "ROGA"], [62, 70, "DRAVYA"], [71, 73, "MATRA"]]}
+{"id": 52, "text": "For Pitta-Kapha constitution with Kamala, Varuna 500mg once daily with honey.", "label": [[4, 9, "PRAKRITI"], [10, 15, "PRAKRITI"], [34, 40, "ROGA"], [42, 48, "DRAVYA"], [49, 54, "MATRA"]]}
+{"id": 53, "text": "Kasa managed with Varuna 20ml and dietary modifications.", "label": [[0, 4, "ROGA"], [18, 24, "DRAVYA"], [25, 29, "MATRA"]]}
+{"id": 54, "text": "Ashmari managed with Punarnava 500mg and dietary modifications.", "label": [[0, 7, "ROGA"], [21, 30, "DRAVYA"], [31, 36, "MATRA"]]}
+{"id": 55, "text": "For Pitta constitution with Ashmari, Brahmi 40ml thrice daily with honey.", "label": [[4, 9, "PRAKRITI"], [28, 35, "ROGA"], [37, 43, "DRAVYA"], [44, 48, "MATRA"]]}
+{"id": 56, "text": "Clinical presentation of Ashmari. Treatment includes Brahmi 40ml twice daily.", "label": [[25, 32, "ROGA"], [53, 59, "DRAVYA"], [60, 64, "MATRA"]]}
+{"id": 57, "text": "Clinical presentation of Prameha. Treatment includes Ashwagandha 500mg thrice daily.", "label": [[25, 32, "ROGA"], [53, 64, "DRAVYA"], [65, 70, "MATRA"]]}
+{"id": 58, "text": "For Vata-Pitta constitution with Kasa, Guggulu 20ml once daily with warm water.", "label": [[4, 8, "PRAKRITI"], [9, 14, "PRAKRITI"], [33, 37, "ROGA"], [39, 46, "DRAVYA"], [47, 51, "MATRA"]]}
+{"id": 59, "text": "Ashmari managed with Ashwagandha 1g and dietary modifications.", "label": [[0, 7, "ROGA"], [21, 32, "DRAVYA"], [33, 35, "MATRA"]]}
+{"id": 60, "text": "Clinical presentation of Amavata. Treatment includes Varuna 1g twice daily.", "label": [[25, 32, "ROGA"], [53, 59, "DRAVYA"], [60, 62, "MATRA"]]}
+{"id": 61, "text": "Patient with Vata-Kapha Prakriti diagnosed with Kasa, prescribed Brahmi 20ml once daily.", "label": [[13, 17, "PRAKRITI"], [18, 23, "PRAKRITI"], [48, 52, "ROGA"], [65, 71, "DRAVYA"], [72, 76, "MATRA"]]}
+{"id": 62, "text": "Clinical presentation of Amavata. Treatment includes Guggulu 20ml at bedtime.", "label": [[25, 32, "ROGA"], [53, 60, "DRAVYA"], [61, 65, "MATRA"]]}
+{"id": 63, "text": "For Pitta constitution with Kamala, Brahmi 40ml thrice daily with warm water.", "label": [[4, 9, "PRAKRITI"], [28, 34, "ROGA"], [36, 42, "DRAVYA"], [43, 47, "MATRA"]]}
+{"id": 64, "text": "Clinical presentation of Prameha. Treatment includes Guduchi 500mg twice daily.", "label": [[25, 32, "ROGA"], [53, 60, "DRAVYA"], [61, 66, "MATRA"]]}
+{"id": 65, "text": "Brahmi 20ml twice daily indicated for Amavata in Pitta individuals.", "label": [[49, 54, "PRAKRITI"], [38, 45, "ROGA"], [0, 6, "DRAVYA"], [7, 11, "MATRA"]]}
+{"id": 66, "text": "Punarnava 500mg twice daily indicated for Kamala in Vata individuals.", "label": [[52, 56, "PRAKRITI"], [42, 48, "ROGA"], [0, 9, "DRAVYA"], [10, 15, "MATRA"]]}
+{"id": 67, "text": "Kamala managed with Ashwagandha 20ml and dietary modifications.", "label": [[0, 6, "ROGA"], [20, 31, "DRAVYA"], [32, 36, "MATRA"]]}
+{"id": 68, "text": "Pandu managed with Guduchi 40ml and dietary modifications.", "label": [[0, 5, "ROGA"], [19, 26, "DRAVYA"], [27, 31, "MATRA"]]}
+{"id": 69, "text": "Clinical presentation of Pandu. Treatment includes Triphala 500mg once daily.", "label": [[25, 30, "ROGA"], [51, 59, "DRAVYA"], [60, 65, "MATRA"]]}
+{"id": 70, "text": "For Vata constitution with Pandu, Varuna 40ml thrice daily with honey.", "label": [[4, 8, "PRAKRITI"], [27, 32, "ROGA"], [34, 40, "DRAVYA"], [41, 45, "MATRA"]]}
+{"id": 71, "text": "Patient with Pitta Prakriti diagnosed with Ashmari, prescribed Triphala 20ml thrice daily.", "label": [[13, 18, "PRAKRITI"], [43, 50, "ROGA"], [63, 71, "DRAVYA"], [72, 76, "MATRA"]]}
+{"id": 72, "text": "Patient with Vata-Kapha Prakriti diagnosed with Pandu, prescribed Punarnava 500mg thrice daily.", "label": [[13, 17, "PRAKRITI"], [18, 23, "PRAKRITI"], [48, 53, "ROGA"], [66, 75, "DRAVYA"], [76, 81, "MATRA"]]}
+{"id": 73, "text": "Varuna 40ml twice daily indicated for Ashmari in Vata individuals.", "label": [[49, 53, "PRAKRITI"], [38, 45, "ROGA"], [0, 6, "DRAVYA"], [7, 11, "MATRA"]]}
+{"id": 74, "text": "Clinical presentation of Amavata. Treatment includes Punarnava 20ml thrice daily.", "label": [[25, 32, "ROGA"], [53, 62, "DRAVYA"], [63, 67, "MATRA"]]}
+{"id": 75, "text": "Clinical presentation of Kasa. Treatment includes Punarnava 500mg at bedtime.", "label": [[25, 29, "ROGA"], [50, 59, "DRAVYA"], [60, 65, "MATRA"]]}
+{"id": 76, "text": "Patient with Pitta-Kapha Prakriti diagnosed with Pandu, prescribed Ashwagandha 2g twice daily.", "label": [[13, 18, "PRAKRITI"], [19, 24, "PRAKRITI"], [49, 54, "ROGA"], [67, 78, "DRAVYA"], [79, 81, "MATRA"]]}
+{"id": 77, "text": "Guggulu 500mg twice daily indicated for Pandu in Kapha individuals.", "label": [[49, 54, "PRAKRITI"], [40, 45, "ROGA"], [0, 7, "DRAVYA"], [8, 13, "MATRA"]]}
+{"id": 78, "text": "Ashmari managed with Triphala 2g and dietary modifications.", "label": [[0, 7, "ROGA"], [21, 29, "DRAVYA"], [30, 32, "MATRA"]]}
+{"id": 79, "text": "Guduchi 20ml twice daily indicated for Kasa in Vata-Kapha individuals.", "label": [[47, 51, "PRAKRITI"], [52, 57, "PRAKRITI"], [39, 43, "ROGA"], [0, 7, "DRAVYA"], [8, 12, "MATRA"]]}
+{"id": 80, "text": "Patient with Vata-Kapha Prakriti diagnosed with Prameha, prescribed Triphala 2g at bedtime.", "label": [[13, 17, "PRAKRITI"], [18, 23, "PRAKRITI"], [48, 55, "ROGA"], [68, 76, "DRAVYA"], [77, 79, "MATRA"]]}
+{"id": 81, "text": "Kasa managed with Guduchi 20ml and dietary modifications.", "label": [[0, 4, "ROGA"], [18, 25, "DRAVYA"], [26, 30, "MATRA"]]}
+{"id": 82, "text": "Varuna 500mg twice daily indicated for Ashmari in Vata-Kapha individuals.", "label": [[50, 54, "PRAKRITI"], [55, 60, "PRAKRITI"], [39, 46, "ROGA"], [0, 6, "DRAVYA"], [7, 12, "MATRA"]]}
+{"id": 83, "text": "Triphala 1g twice daily indicated for Kamala in Pitta individuals.", "label": [[48, 53, "PRAKRITI"], [38, 44, "ROGA"], [0, 8, "DRAVYA"], [9, 11, "MATRA"]]}
+{"id": 84, "text": "For Vata constitution with Prameha, Punarnava 2g once daily with milk.", "label": [[4, 8, "PRAKRITI"], [27, 34, "ROGA"], [36, 45, "DRAVYA"], [46, 48, "MATRA"]]}
+{"id": 85, "text": "For Vata-Pitta constitution with Ashmari, Punarnava 1g thrice daily with ghee.", "label": [[4, 8, "PRAKRITI"], [9, 14, "PRAKRITI"], [33, 40, "ROGA"], [42, 51, "DRAVYA"], [52, 54, "MATRA"]]}
+{"id": 86, "text": "Clinical presentation of Ashmari. Treatment includes Guduchi 20ml once daily.", "label": [[25, 32, "ROGA"], [53, 60, "DRAVYA"], [61, 65, "MATRA"]]}
+{"id": 87, "text": "Patient with Pitta-Kapha Prakriti diagnosed with Kasa, prescribed Guggulu 500mg thrice daily.", "label": [[13, 18, "PRAKRITI"], [19, 24, "PRAKRITI"], [49, 53, "ROGA"], [66, 73, "DRAVYA"], [74, 79, "MATRA"]]}
+{"id": 88, "text": "Clinical presentation of Kamala. Treatment includes Varuna 500mg thrice daily.", "label": [[25, 31, "ROGA"], [52, 58, "DRAVYA"], [59, 64, "MATRA"]]}
+{"id": 89, "text": "Amavata managed with Punarnava 40ml and dietary modifications.", "label": [[0, 7, "ROGA"], [21, 30, "DRAVYA"], [31, 35, "MATRA"]]}
+{"id": 90, "text": "For Pitta-Kapha constitution with Prameha, Varuna 40ml once daily with warm water.", "label": [[4, 9, "PRAKRITI"], [10, 15, "PRAKRITI"], [34, 41, "ROGA"], [43, 49, "DRAVYA"], [50, 54, "MATRA"]]}
+{"id": 91, "text": "Varuna 40ml twice daily indicated for Amavata in Pitta-Kapha individuals.", "label": [[49, 54, "PRAKRITI"], [55, 60, "PRAKRITI"], [38, 45, "ROGA"], [0, 6, "DRAVYA"], [7, 11, "MATRA"]]}
+{"id": 92, "text": "Clinical presentation of Kasa. Treatment includes Guggulu 500mg at bedtime.", "label": [[25, 29, "ROGA"], [50, 57, "DRAVYA"], [58, 63, "MATRA"]]}
+{"id": 93, "text": "For Vata constitution with Amavata, Guggulu 500mg twice daily with honey.", "label": [[4, 8, "PRAKRITI"], [27, 34, "ROGA"], [36, 43, "DRAVYA"], [44, 49, "MATRA"]]}
+{"id": 94, "text": "Patient with Vata Prakriti diagnosed with Kamala, prescribed Guggulu 40ml twice daily.", "label": [[13, 17, "PRAKRITI"], [42, 48, "ROGA"], [61, 68, "DRAVYA"], [69, 73, "MATRA"]]}
+{"id": 95, "text": "For Kapha constitution with Pandu, Brahmi 500mg thrice daily with ghee.", "label": [[4, 9, "PRAKRITI"], [28, 33, "ROGA"], [35, 41, "DRAVYA"], [42, 47, "MATRA"]]}
+{"id": 96, "text": "Patient with Vata-Kapha Prakriti diagnosed with Pandu, prescribed Varuna 40ml twice daily.", "label": [[13, 17, "PRAKRITI"], [18, 23, "PRAKRITI"], [48, 53, "ROGA"], [66, 72, "DRAVYA"], [73, 77, "MATRA"]]}
+{"id": 97, "text": "Clinical presentation of Amavata. Treatment includes Guduchi 1g once daily.", "label": [[25, 32, "ROGA"], [53, 60, "DRAVYA"], [61, 63, "MATRA"]]}
+{"id": 98, "text": "For Vata constitution with Jwara, Guggulu 500mg thrice daily with milk.", "label": [[4, 8, "PRAKRITI"], [27, 32, "ROGA"], [34, 41, "DRAVYA"], [42, 47, "MATRA"]]}
+{"id": 99, "text": "Brahmi 500mg twice daily indicated for Ashmari in Pitta individuals.", "label": [[50, 55, "PRAKRITI"], [39, 46, "ROGA"], [0, 6, "DRAVYA"], [7, 12, "MATRA"]]}
+{"id": 100, "text": "For Vata-Kapha constitution with Pandu, Punarnava 2g thrice daily with ghee.", "label": [[4, 8, "PRAKRITI"], [9, 14, "PRAKRITI"], [33, 38, "ROGA"], [40, 49, "DRAVYA"], [50, 52, "MATRA"]]}

@@ -1,0 +1,509 @@
+
+
+
+
+
+
+		Identification of potential DPP-4 inhibitors from Bryophyllum pinnatum by in-silico analysis
+							| International Journal of Ayurvedic Medicine
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Skip to main content
+Skip to main navigation menu
+Skip to site footer
+
+
+
+
+Open Menu
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+					About
+				
+
+
+
+										About the Journal
+									
+
+
+
+										Submissions
+									
+
+
+
+										Editorial Team
+									
+
+
+
+										Privacy Statement
+									
+
+
+
+
+
+					Current
+				
+
+
+
+					Archives
+				
+
+
+
+					Register
+				
+
+
+
+					Login
+				
+
+
+
+					Author Guidelines
+				
+
+
+
+					Publication charges
+				
+
+
+
+					Indexing
+				
+
+
+
+					Contact
+				
+
+
+
+
+
+										Search
+									
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				Home
+			
+/
+
+
+
+				Archives
+			
+/
+
+
+
+					Vol. 15 No. 1 (2024): January - March 2024
+				
+/
+
+
+
+									Research Articles
+							
+
+
+
+
+
+		Identification of potential DPP-4 inhibitors from Bryophyllum pinnatum by in-silico analysis
+	
+
+
+
+Authors
+
+
+
+								Shivaraj Kshirasagar
+							
+
+
+
+								Suneel Dodamani
+							
+
+
+										https://orcid.org/0000-0002-7463-8037
+									
+
+
+
+
+								Abhijit Bhatkal
+							
+
+
+
+
+
+														DOI:
+						
+
+
+								https://doi.org/10.47552/ijam.v15i1.4316
+							
+
+
+
+
+										Keywords:
+				
+
+											Type-2 diabetes mellitus, 											Bryophyllum pinnatum, 											Dipeptidyl peptidase-4, 											In-silico Analysis, 											ADME/T Prediction, 											GLP-1, 											GIP									
+
+
+Abstract
+Background: An estimated 463 million people already live with diabetes and that figure is set to rise to over 700 million by 2045, as per the International Diabetes Federation (IDF). The current form of treatment for Type-2 DM can be done with sulfonylureas, meglitinides, metformin, thiazolidinediones, incretin mimetics: Glucagon-like peptide 1 (GLP-1), Glucose-dependent insulinotropic polypeptide (GIP), and amylin analogues (Pramlintide). Bryophyllum pinnatum (Lam.) Oken (B. pinnatum) belongs to the plant family crassulaceae used in traditional medicine in Asia. GLP-1 and Glucose-dependant Insulinotropic Polypeptide (GIP), both play a similar role in stimulating insulin secretion and are inactivated by dipeptidyl peptidase-4 (serine protease dipeptidyl peptidase-4) enzymes. Aims: To identify the potential anti-diabetic active compounds of Bryophyllum pinnatum against DPP-4 enzyme using in-silico methods. Methods and Material: The phytochemicals associated with Bryophyllum pinnatum were retrieved from ChEBI and canonical SMILES retrieved, followed by searching for its molecular properties and druglikeness using MolSoft LLC, toxicity test using ADVERPred, Swiss Target Prediction for predicting the DPP-4 inhibitors, molecular docking using Schrodinger software suite. Results: The in-silico study identified two phytochemicals from fourteen that have been predicted for DPP-4 inhibition potential against Type-2 DM. In CH2CL2 and CH3OH solvent compounds 3,5-dihydroxybenzoic acid (-5.623 kcal/mol) and 3,4-didehydro-N4-deethylbrinzolamide (-4.91 kcal/mol) displayed the highest docking scores against human DPP-4 (5Y7K). Conclusions: The above-mentioned compounds revealed no side effects. The in-silico results strongly favour the beneficial use of phytochemicals from Bryophyllum pinnatum as a probable herb that can be used for adjuvant therapy. Further in-vitro and in-vivo tests are needed for confirmation.
+
+
+
+													Author Biographies
+											
+
+
+																			Shivaraj Kshirasagar
+																	
+
+Dr. Prabhakar Kore Basic Science Research Centre, KLE Academy of Higher Education and Research, Belagavi. Karnataka. India.
+
+
+
+
+																			Suneel Dodamani
+																	
+
+Dr. Prabhakar Kore Basic Science Research Centre, KLE Academy of Higher Education and Research, Belagavi. Karnataka. India.
+
+
+
+
+																			Abhijit Bhatkal
+																	
+
+Dr. Prabhakar Kore Basic Science Research Centre, KLE Academy of Higher Education and Research, Belagavi. Karnataka. India.
+
+
+
+
+
+
+
+						Downloads
+					
+
+
+
+
+		
+	pdf
+
+	
+
+
+
+
+
+
+						Published
+					
+
+01-04-2024
+
+
+
+
+
+
+							How to Cite
+						
+
+
+
+Kshirasagar, S., Dodamani, S., & Bhatkal, A. (2024). Identification of potential DPP-4 inhibitors from Bryophyllum pinnatum by in-silico analysis. International Journal of Ayurvedic Medicine, 15(1), 226–237. https://doi.org/10.47552/ijam.v15i1.4316
+
+
+
+
+									More Citation Formats
+								
+
+
+
+
+													ACM
+												
+
+
+
+													ACS
+												
+
+
+
+													APA
+												
+
+
+
+													ABNT
+												
+
+
+
+													Chicago
+												
+
+
+
+													Harvard
+												
+
+
+
+													IEEE
+												
+
+
+
+													MLA
+												
+
+
+
+													Turabian
+												
+
+
+
+													Vancouver
+												
+
+
+
+											Download Citation
+										
+
+
+
+
+														Endnote/Zotero/Mendeley (RIS)
+													
+
+
+
+
+														BibTeX
+													
+
+
+
+
+
+
+
+
+
+
+								Issue
+							
+
+
+									Vol. 15 No. 1 (2024): January - March 2024
+								
+
+
+
+
+								Section
+							
+
+								Research Articles
+							
+
+
+
+
+						License
+					
+Copyright (c) 2024 International Journal of Ayurvedic Medicine
+This work is licensed under a Creative Commons Attribution 4.0 International License.
+The author hereby transfers, assigns, or conveys all copyright ownership to the International Journal of Ayurvedic Medicine (IJAM). By this transfer, the article becomes the property of the IJAM and may not be published elsewhere without written permission from the IJAM. 
+This transfer of copyright also implies transfer of rights for printed, electronic, microfilm, and facsimile publication. No royalty or other monetary compensation will be received for transferring the copyright of the article to the IJAM. 
+The IJAM, in turn, grants each author the right to republish the article in any book for which he or she is the author or editor, without paying royalties to the IJAM, subject to the express conditions that (a) the author notify IJAM in advance in writing of this republication and (b) a credit line attributes the original publication to IJAM. 
+http://creativecommons.org/licenses/by/3.0/
+
+
+
+
+
+
+
+
+guidelines
+
+Indexing info 
+
+
+ 
+ 
+Publication frequency: 
+Quarterly
+(March, June, September, December)
+ 
+Publication charges : 
+(After the acceptance of the article)
+Indian Authors: INR 7500
+Others: USD 250
+ 
+
+
+
+
+		Make a Submission
+	
+
+
+			Make a Submission
+		
+
+
+
+Information
+
+
+
+
+						For Readers
+					
+
+
+
+						For Authors
+					
+
+
+
+						For Librarians
+					
+
+
+
+
+
+
+
+
+
+
+ISSN: 0976-5921
+Copyright @ Ayurveda Sahiti Prabha, Hyderabad, Telangana, India: 2010
+
+
+
+
+
+
+

@@ -1,0 +1,19 @@
+@Inbook{Shrivastava2020,
+author="Shrivastava, Sangeeta
+and Soundararajan, Pushpa
+and Agrawal, Anjula",
+editor="Noland, Diana
+and Drisko, Jeanne A.
+and Wagner, Leigh",
+title="Ayurvedic Approach in Chronic Disease Management",
+bookTitle="Integrative and Functional Medical Nutrition Therapy: Principles and Practices",
+year="2020",
+publisher="Springer International Publishing",
+address="Cham",
+pages="783--798",
+abstract="Dating back more than 5000 years, Ayurveda is a complete system of healing originating from India. Ayurveda comes from two Sanskrit words: ayur, meaning life, and veda, meaning science or knowledge. It focuses not only on disease management but also on prevention and continued wellness. Its approach is unique in that it focuses on the root causes of diseases and offers an individualized plan for the client, based on his or her body constitution or Prakruti. Prakruti consists of three types of energetic bodies or humors called doshas, comprised of the five great elements as found in nature. Doshas are therefore affected not only by the diet we eat but also by the outside forces of nature. For that reason, lifestyle management regimens such as a daily routine (Dinacharya) based on the circadian rhythm and a seasonal routine (Ritucharya) are advocated. Treatment in Ayurveda, in general, involves improving the digestive fire (Agni) to increase metabolism and eliminating toxins (Ama). Regular detoxification therapies called Panchakarma help with balancing doshas, which is then followed by rejuvenation therapy (Rasayana) with specific herbs. Integrating Ayurveda with modern medicine can offer a more holistic approach in combating the current epidemic of obesity and chronic metabolic diseases.",
+isbn="978-3-030-30730-1",
+doi="10.1007/978-3-030-30730-1_45",
+url="https://doi.org/10.1007/978-3-030-30730-1_45"
+}
+

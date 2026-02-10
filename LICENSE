@@ -1,0 +1,62 @@
+MIT License
+
+Copyright (c) 2024 AyushNetra Team
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## Third-Party Licenses
+
+This project uses the following open-source libraries:
+
+### OpenAI Whisper (MIT License)
+Copyright (c) 2022 OpenAI
+https://github.com/openai/whisper
+
+### PyTorch (BSD License)
+Copyright (c) Facebook, Inc. and its affiliates.
+https://github.com/pytorch/pytorch
+
+### PyTorch Geometric (MIT License)
+Copyright (c) 2021 Matthias Fey
+https://github.com/pyg-team/pytorch_geometric
+
+### Stable-Baselines3 (MIT License)
+Copyright (c) 2019 Ashley Hill
+https://github.com/DLR-RM/stable-baselines3
+
+### SpaCy (MIT License)
+Copyright (c) 2016-2024 ExplosionAI GmbH
+https://github.com/explosion/spaCy
+
+### Flower (Apache License 2.0)
+Copyright (c) 2020 Flower Labs GmbH
+https://github.com/adap/flower
+
+### FastAPI (MIT License)
+Copyright (c) 2018 Sebastián Ramírez
+https://github.com/tiangolo/fastapi
+
+### SHAP (MIT License)
+Copyright (c) 2018 Scott Lundberg
+https://github.com/shap/shap
+
+For a complete list of dependencies and their licenses, see:
+https://github.com/your-org/ayushnetra/blob/main/requirements.txt

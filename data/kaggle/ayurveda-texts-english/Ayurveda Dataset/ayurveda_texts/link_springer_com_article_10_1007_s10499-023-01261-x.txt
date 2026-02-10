@@ -1,0 +1,933 @@
+
+
+
+
+
+
+
+
+
+
+Integration of probiotics in aquaponic systems: an emerging alternative approach | Aquaculture International
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Skip to main content
+
+
+
+Advertisement
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Log in
+
+
+
+
+
+
+
+Menu
+
+
+
+
+                            Find a journal
+                        
+
+                            Publish with us
+                        
+
+                            Track your research
+                        
+
+
+
+
+
+
+Search
+
+
+
+
+
+
+Cart
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Home
+
+
+
+
+
+Aquaculture International
+
+
+
+
+
+Article
+
+
+
+Integration of probiotics in aquaponic systems: an emerging alternative approach
+
+
+                            Published: 28 August 2023
+
+
+
+
+Volume 32, pages 2131–2150, (2024)
+                        
+
+Cite this article
+
+
+
+
+
+
+Download PDF
+
+
+
+
+
+
+                                Access provided by Dr. B. R. Ambedkar National Institute of Technology
+
+
+
+
+
+
+
+
+Aquaculture International
+
+
+                                Aims and scope
+                                
+
+
+                                Submit manuscript
+                                
+
+
+
+
+
+
+
+
+
+
+                                Integration of probiotics in aquaponic systems: an emerging alternative approach
+                            
+
+
+
+
+Download PDF
+
+
+
+
+
+
+
+
+
+Nasser Kasozi 
+            ORCID: orcid.org/0000-0002-0830-75631,2, Gerald Degu Iwe1, John Walakira1 & …Sandra Langi3 Show authors
+
+
+
+
+
+502 Accesses
+
+
+
+
+2 Citations
+
+
+
+
+3 Altmetric
+
+
+Explore all metrics 
+
+
+
+
+
+
+
+
+
+
+AbstractThe increasing demand on water resources, reduced land for agriculture, and concerns over food and nutrition security have prompted the evolution of innovative and complex food production systems. In this context, efficient and sustainable food production systems such as aquaponics are viewed as an important and environmentally friendly technology for adaptation under resource-limited environments. Producing food in soilless systems is a promising strategy, as this method utilizes significantly less water than traditional agriculture. However, optimizing growing conditions to enhance crop and fish yields in aquaponics is frequently ambiguous and is often not economically feasible. One of the strategies to improve plant yields and supply of nutrients in aquaponics is the application of probiotics. With this strategy, the crop yields in aquaponics are improved via a variety of mechanisms, including nitrogen fixation, solubilization of mineral nutrients, organic matter mineralization, plant hormone modulation, and biocontrol. As a result, incorporating probiotics in aquaponic systems is a strategy for mitigating environmental effects and advancing sustainable agriculture. This review paper provides the current knowledge of the use of probiotics in aquaponics. Suggestions for further studies on the effects of probiotics in aquaponic systems are proposed. Through literature review, integrating probiotics into aquaponic systems has the potential to improve nutrient supply, modulation of water quality parameters, and microbial communities, which are key processes in enhancing the productivity of aquaponic systems.
+
+
+
+
+
+Similar content being viewed by others
+
+
+
+
+
+
+Bioremediation techniques–classification based on site of application: principles, advantages, limitations and prospects
+                                        
+
+
+Article
+Open access
+16 September 2016
+
+
+
+
+
+
+
+
+
+Probiotic Efficacy in Aquaculture: The Role of Technospore® (Bacillus coagulans) in Improving Nile Tilapia (Oreochromis niloticus) Performance and Disease Resistance: a Study on Gut Health, Immunological Response, and Gene Expression
+                                        
+
+
+Article
+Open access
+21 May 2024
+
+
+
+
+
+
+
+
+
+Nutrient Removal by Algae-Based Wastewater Treatment
+                                        
+
+
+Article
+Open access
+18 August 2022
+
+
+
+
+
+
+
+
+
+
+Use our pre-submission checklist
+
+
+Avoid common mistakes on your manuscript.
+
+
+
+
+
+
+
+
+IntroductionAs the human population grows and the demand for high-quality food rises, food production needs to increase by 50% by 2050 (FAO 2017). Due to recent trends in urban agriculture and climate change, there is an emerging need for alternative sustainable food production systems with minimal dependence on land and soil such as aquaponics (Folorunso et al. 2020). Aquaponics is a technology of growing fish and plants symbiotically, in which the nutrient-rich effluent excreted by fish undergoes microbial transformations to be used as a source of nutrients for plant biomass (Yep and Zheng 2019). Due to recycling, aquaponic systems utilize 50 to 70% less water compared to traditional agricultural systems (Dhal et al. 2022a). The concept of aquaponics was initiated in the 1970s as an environmentally sustainable agricultural method (Naegel 1977; Okomoda et al. 2022). As a result, this emerging food production technology is now perceived to be a potential sustainable solution to the inadequate production of fish and crops as well as unemployment in many developing countries (Bosma et al. 2017).Although aquaponics is seen as an important food production technology, several aspects such as optimizing nutrient and water quality requirements for plants remain a major challenge to realizing its profitability and full potential (Krastanova et al. 2022). The relatively low concentrations of macro- and micronutrients in the recirculating water are one of the major challenges affecting production output from aquaponic systems. These low levels of nutrients cause nutrient deficiencies in the plants and suboptimal plant growth rates. Ultimately, nutrient and energy re-use must be optimized for aquaponics to be successfully applied at a large scale (Goddek et al. 2019a; Dhal et al. 2022b). Balancing appropriate growth conditions including water quality parameters and nutrients with little systemic volatility is necessary for the healthy growth of plants and aquatic organisms (Okomoda et al. 2022; Krastanova et al. 2022). Aquaponic systems are increasingly relying on technology to optimize system performance and save time and resources. Recent studies have investigated ways to monitor and stabilize water quality parameters like pH, temperature, humidity, mineral concentrations, and heavy metals through intelligent control (Wei et al. 2019; Dhal et al. 2023). However, using technology to optimize nutrient requirements for plants remains a major challenge as advancements in developing machine learning techniques to regulate nutrient concentrations in aquaponics are limited by lack of sufficient data (Dhal et al. 2022a, b) and inefficiency in extreme climatic conditions (Dhal et al. 2022b).The use of probiotics provides a promising emerging alternative to enhance nutrient availability in aquaponics. Research on probiotics in aquaponic systems may alleviate costly nutrient supplementation through integrating beneficial microorganisms (Bartelme et al. 2018). Comprehensive reviews on the use of probiotics have been published in the context of fish culture and with emphasis on fish growth, survival, and health (Verschuere et al. 2000; Balcázar et al. 2006; Hai 2015). However, those reviews only considered recirculating aquaculture systems (RAS) without plants. Aquaponic systems are generally more complex than traditional hydroponic systems and RAS because of the need to balance system parameters to meet both the requirements of fish and plants. Aquaponics is a niche agricultural technique that requires more biological and technical knowledge than hydroponics or aquaculture; therefore, incorporation and testing of probiotic products are critical to integrating simultaneous fish and plant production. Currently, the biological approaches for improving crop and fish production are gaining popularity among aquaponic practitioners following integrated plant nutrient management system. Previous reports show that the use of probiotic products in aquaponics improved the water quality and growth of Mozambique tilapia and plants (Kasozi et al. 2021a) and improved the composition of mineral content of plants (Gullian-Klanian et al. 2021). To further our understanding of this emerging technology, we focused on reviewing literature that explicitly addresses the use of probiotics in aquaponic systems.Collection of literature informationThis review was developed using a systematic and comprehensive literature review on peer-reviewed publications. Available published data were collated from online databases including Google Scholar, ScienceDirect, PubMed, Scopus, and Web of Science. Some of the keywords used were “probiotics in aquaponics,” “aquaponics,” “probiotics in aquaculture,” “coupled,” and “decoupled” used singly or in combination to generate matches. Only peer-reviewed and published articles in the English language were chosen. In addition to the primary articles that met the search criteria parameters, other articles were obtained by scanning through the relevant cross-references contained therein.General description of aquaponic systemsAquaponic systems are broadly categorized according to (1) the growing technology used for fish and plants and (2) the coupling or uncoupling subsystem. With the hydroponic component taken into consideration, aquaponic systems are classified as media-based culture (MBC), nutrient film technique (NFT), and deep water culture (DWC) (Somerville et al. 2014). The MBC utilizes various media, such as pumice, stones, sand, gravel, or expanded clay pebbles, which provide additional surface for biofiltration and mineralization (Kasozi et al. 2019). For the NFT, plant roots are exposed to a thin layer of nutrient-rich water that runs through pipes. NFT type provides high oxygen to the plant roots that facilitates plant growth. DWC method allows the plant roots to absorb nutrients in the water without clogging the water channel, although aeration for DWC units is important (Somerville et al. 2014). All the three systems require effective mechanical filtering to avoid fish waste accumulation on the plant roots. Even though limited published research is available to compare production between single-loop and decoupled systems, small-scale experiments have shown that decoupled systems improved plant growth. In the following section, a description of coupled and decoupled aquaponics is outlined.Coupled aquaponic systemThe main components of a coupled aquaponic system are a fish tank, a sedimentation unit (clarifier), substrates for the growth of bacteria or suitable biofilters, and a hydroponic unit for plant growth (Palm et al. 2019). Coupled aquaponic systems use a series of filtration tanks where water from the fish tanks passes before it enters the hydroponic unit of the system (Sallenave and Shultz 2019). Thereafter, the filtered clean water is then pumped back to the fish tank. Coupled aquaponic systems can easily be configured to operate at a scale that is appropriate for the local environment (Palm et al. 2019). Depending on the size of operation, a variety of hydroponic subsystems can be employed, and is suitable for small, semi-commercial to large-scale systems (Palm et al. 2018).Decoupled aquaponicsA decoupled aquaponic system was published in 2015 by the Leibniz-Institute of Freshwater Ecology and Inland Fisheries, Berlin, Germany (Kloas et al. 2015). Using this kind of design, the authors aimed at improving sustainability, increasing productivity, and reducing environmental emissions. Decoupled systems differ from coupled aquaponics due to the separation of the water and nutrient loops for the fish and hydroponic subsystems. In decoupled aquaponics, water from the hydroponic unit is not redirected to the fish tanks, and conditions within the hydroponic unit can be managed separately (Sallenave and Shultz 2019). This feature is important in maintaining specific nutrient and environmental requirements of plants and fish. Decoupling aquaponics enables the collection and re-mineralization of fish waste solids discharged from the fish rearing component, increasing the amount of nutrients such as iron (Fe), phosphorus (P), potassium (K), and calcium (Ca) that would otherwise bound in the solids and unavailable to the plants. Decoupling the fish and plant systems offers several benefits like providing optimal water quality conditions for the fish and plants without adverse effects to either part resulting in increased productivity and yields. In addition, both systems can be shut down for maintenance or disease management.Given the differing specific nutrient and environmental requirements of plants and fish, pilot studies involving decoupled systems have been initiated (Monsees et al. 2017; Goddek et al. 2019b). In a pilot study comparing plant and fish yields in both decoupled and coupled aquaponics, Monsees et al. (2017) reported that fruit yield was 36% higher in decoupled aquaponics than in coupled aquaponics, although fish growth was the same in both systems. The independent regulation of the pH and dynamic adaptation of nutrient concentrations were cited as the primary causes of the improved performance. Although decoupled aquaponic systems provide solutions to some challenges inherent to single-loop systems, they are more complex to manage and require greater capital investment, space, and technical expertise (Goddek et al. 2019a).Probiotics and aquaponicsThe term “probiotic” is derived from Greek words “pro” and “bios,” which literally means “for life” (Hoseinifar et al. 2018). Parker (1974) was the first who defined probiotics as “organisms and substances which contribute to intestinal microbial balance.” In 1989, Fuller revised the definition as “live microbial feed supplement which beneficially affects the host animal by improving its intestinal microbial balance” (Fuller 1989). The FAO/WHO joint panel defined probiotics as “live microorganisms, which when administered in adequate amounts, confer a health benefit on the host” (FAO/WHO 2002). A modified definition by Merrifield et al. (2010) refers to probiotics as “a live, dead or component of a microbial cell that when administered via the feed or to the rearing water benefits the host by improving either disease resistance, health status, growth performance, feed utilisation, stress response or general vigour, which is achieved at least in part via improving the hosts microbial balance or the microbial balance of the ambient environment.” Considering the three living components (fish, plants, and microbes) that make up an aquaponic system (Kasozi et al. 2021a), the proposed definition by Merrifield et al. (2010) considers the complexity of aquaponics microbiome and the rearing environment. In fact, terms such as “friendly bacteria,” “environmentally friendly,” or “healthy” are commonly used to describe probiotics (Cruz et al. 2012; James et al. 2021).Although application of probiotics in aquaponics seems to be relatively recent, the interest in such environmentally friendly treatments is increasing rapidly. It is regarded as a promising strategy for improving plant and fish production in aquaponics (Bartelme et al. 2018). Currently, commercial products are available in liquid or powder presentations (Cruz et al. 2012). Several plant growth-promoting bacteria (PGPB) have also been used in hydroponic systems such as strains of Agrobacterium, Pseudomonas, Azospirillum, and Bacillus (Stegelmeier et al. 2022). In aquaponics, many studies have focused on the use of Bacillus species, which have been reported to have benefits for both fish and plants cultured (Kasozi et al. 2021a). The most frequent Bacillus species used as probiotic strains in aquaponics are B. subtilis, B. licheniformis, B. pumilus, and B. amyloliquefaciens (Cerozi and Fitzsimmons 2016; Kasozi et al. 2021a). Bacillus species have also been reported to have antagonistic attributes towards several plant pathogens by the production of lipopeptides, antibiotics, and enzymes in addition to stimulating plant growth (Shafi et al. 2017). Bacillus species such as B. coagulans, B. licheniformis, and B. subtilis have also been reported to efficiently bioremediation of wastewater (Xie et al. 2013; Divya et al. 2015). There is limited data on how probiotics interact with other beneficial organisms in aquaponic system. Table 1 shows the findings of published literature on various dynamics of aquaponics related to probiotic application. It is clear from the table that researchers’ main interests were on improving the water quality (nitrification and organic matter decomposition) and increasing plant biomass. However, research is needed to understand other aspects of aquaponics, such as disease control strategies using probiotics.
+Table 1 Probiotic species used in aquaponics, source, and beneficial effects to aquaponic systemsFull size tableProbiotics can be used individually or in a combination of different strains (Cerozi and Fitzsimmons 2016; Sirakov et al. 2020; Gullian-Klanian et al. 2021). It might be more advantageous to use various bacterial strains than single strain to enhance the performances of aquatic animals and plants in aquaponic system due to the higher likelihood that a consortium of microorganisms will survive in a changing environment.Putative probiotics are probiotics that have been isolated from different natural sources including the gastrointestinal tract (GIT), stomach, gill, kidney, gonads, and other internal organs (Chauhan and Singh 2019). Commercial probiotics (non-putative) on the other hand comprise of those which are already synthesized and commercially available in the market. Within aquaponic systems, genus Bacillus is the most utilized probiotic (Cerozi and Fitzsimmons 2016; Kasozi et al. 2021a, 2022). When compared to other probiotics, Bacillus species are more viable choices because they have characteristics such as sporulation capacity, which allows them to survive under harsh environmental conditions, produce antimicrobial substances, and are non-pathogenic and non-toxic when administered to fish (Balcázar et al. 2006; Kuebutornye et al. 2019; James et al. 2021).The aquaponic compartments where the probiotics are added are vital in influencing fish and plant growth (Joyce et al. 2019). Previous research by Kasozi et al. (2021a) demonstrated that addition of probiotic product in the sump component of an aquaponic system significantly increased the concentration of nitrate and phosphate in deep water culture solution. However, further research is needed to test how the introduction of probiotics into different compartments (fish tank, deep water tank, sump, or biofilters) influences the growth of fish and plants. Probiotics also provide benefits for plants in aquaponic systems as they have been reported to enhance the decomposition of organic matter, thus making more nutrients available to the plants (Joyce et al. 2019). In doing so, probiotics provide an additional benefit to the fish as a result of improving water quality in the culture environment.Methods of administration of probioticsAlthough there are several techniques described in aquaculture studies, the two common probiotic administration techniques in aquaponic systems are described in this review. In aquaponics, probiotics have been used either as a food additive added directly to water or mixed with feed (Cruz et al. 2012; Santoso and Sunadji 2020; Kasozi et al. 2021a). The mode of administration of a probiotic is vital to ensure its maximum efficacy. The method of supplementation, dosage, design of aquaponic system, and period of application are key determinants of probiotic delivery and functionality (James et al. 2021). Chauhan and Singh (2019) reviewed various studies about the use of probiotics in aquaculture, and the authors reported that the time period for application of a probiotic product can be as short as 6 days or as long as 5 months or even 8 months.Direct application to aquaponic waterSeveral studies have investigated the benefits of probiotic application in aquaponics through direct application to the rearing water. Most of the probiotic treatments particularly those in powder form are first dissolved in water before being added to the sump tank or biofilter compartments of aquaponic systems. Direct application of probiotic into aquaponic water has a positive effect on improving water quality, modulating the natural microbial composition of water (Kasozi et al. 2021a, b). Hasan et al. (2019) demonstrated that a probiotic mixture of Lactobacillus, Bacillus, Nitrosomonas, and Nitrobacter bacteria applied at a concentration of 0.25 mg/L every 10 days showed a significantly lower concentration of ammonia and phosphorus levels in the culture water. Gullian-Klanian et al. (2021) reported that the addition of a probiotic product in the last section of the sedimentation tank of an aquaponic system facilitated mineralization, resulting in the availability of free nutrients such as P, K, and N, in addition to controlling the level of total ammonia nitrogen for 56 days without the need for water replacement. Similarly, Kasozi et al. (2021a) reported that the mean shoot dry weight and the mean fresh weight of lettuce from the Bacillus treatment were significantly higher than those observed for the control plants when a commercial probiotic product was being introduced into the sump of a coupled aquaponic system. Overall, administration via rearing water has been the most beneficial administration mode of probiotics in aquaponics.Addition to the dietProbiotics can also be mixed with feed supplement before being applied in aquaponic systems. Santoso and Sunadji (2020) applied a probiotic mixture of Saccharomyces cerevisiae, Bacillus subtilis, Actinomyces, Aspergillus oryzae, Lactobacillus acidophilus, Rhodopseudomonas, and Nitrobacter in fish feed. These were administered at three different concentrations ranging from 2 to 6 mL/kg in addition to using clams as a biofilter at densities ranging from 50 to 200 clams−2 in an aquaponic system, comprising of African catfish (Clarias gariepinus) and aquatic spinach (Ipomoea aquatica). The authors reported that delivery of probiotics via fish feed had a significant effect on the growth of catfish but not on aquatic spinach biomass production. In another study by Sirakov et al. (2020), commercial probiotic ProViotic was added to common carp (Cyprinus carpio) feed at a concentration of 460 mg/kg. However, the probiotic treatment did not have any significant effect on the weight of head and length of roots in lettuce. Probiotics can also be applied as synbiotics, i.e., feed additives combining probiotics and prebiotics. In a study by Sirakov et al. (2018), commercial synbiotic Bio balance® was mixed in oil up to a concentration of 108 CFU/mL and sprayed like aerosol on commercial common carp (Cyprinus carpio) feed. The authors reported an improved leaf gas exchange and nitrate reductase activity in lettuce from systems supplemented with commercial synbiotic product. However, the fish growth was not significantly improved.Applications of probiotics in aquaponicsBiological nitrogen fixationNitrogen is an essential macronutrient for plant growth. The primary supply of nitrogen in aquaponic systems is feed, which is excreted by the fish in the form of ammonia nitrogen (Wongkiew et al. 2017). Depending on the concentration and physiological makeup of the plant, nitrogen can be absorbed by the plants either in the nitrate (NO3−) or ammonium (NH4+) (Graber and Junge 2009; Wongkiew et al. 2017). Because the concentration of NO3− in aquaponic systems is higher than NH4+, plants growing in these systems uptake NO3− as their primary nitrogen source (Graber and Junge 2009). A fully functioning aquaponic system should maintain NO3− concentrations in the range of 5 to 150 mg/L (Somerville et al. 2014; Reyes-Yanes et al. 2020). According to Kasozi et al. (2021a), supplementing Bacillus in aquaponics enhanced nitrate availability in deep water solution, which contributed to improved lettuce growth in a tilapia-lettuce system.Phosphate solubilizationPhosphorus (P) is an essential nutrient required in adequate amounts for plant growth and development (Joyce et al. 2019). At cellular level, phosphorus plays an important role in energy transfer, growth of new tissues, respiration, and cell division, as well as photosynthesis. Fish feed provides the main source of P in an aquaponic system (Cerozi and Fitzsimmons 2017; Ajijah et al. 2021). However, 95 to 99% of phosphorus in solution exists as insoluble inorganic phosphorus and cannot be utilized by plants (Kalayu 2019). Under P-deficient conditions, plant growth is impeded, while in excess conditions, P may lead to antagonistic interactions with micronutrients, particularly zinc (Barben et al. 2010; Cerozi and Fitzsimmons 2017). The solubility of P depends on the pH, and a higher pH than 7.0 will contribute to the precipitation of P, thus making it unavailable for the plants (Barben et al. 2010; Wongkiew et al. 2017). As pH increases above 7.0 in aqueous solutions, most of the dissolved phosphorus reacts with calcium forming calcium phosphates (Cerozi and Fitzsimmons 2017).Phosphate-solubilizing microorganisms are capable of hydrolyzing organic and inorganic insoluble phosphorus compounds to soluble forms that can easily be assimilated by plants. Bacillus spp. transform the complex form of phosphorus into simple bioavailable forms such as dihydrogen phosphate (H2PO4−), hydrogen phosphate (HPO42−), and phosphate (PO43−), which can be absorbed by the plant roots (Gouda et al. 2018). Research conducted by Ajijah et al. (2021) demonstrated that the addition of nitrifying bacteria (Nitrobacter and Nitrosomonas) in an aquaponic system significantly increased the orthophosphate concentration.Potassium solubilizationAfter nitrogen and phosphorous, potassium (K) is one of the essential plant macronutrients influencing plant growth, development, and fruit quality (Angkha et al. 2020). It not only performs physiological functions like synthesis of cells, enzymes, proteins, starch, cellulose, and vitamins but also increases the effectiveness of how nitrogen is used (Somerville et al. 2014; Angkha et al. 2020). Aquaponic systems are often deficient in K due to low amounts in commercial fish feeds (Seawright et al. 1998; Somerville et al. 2014). Ideally, when K is supplemented in fish feed for aquaponics, the goal is to provide benefits to both fish and plants. Finding the optimum level and source of K is crucial as this could affect its availability for the fish and plants. Using K-solubilizing microbes is one of the most effective strategies to increase plant of K uptake in aquaponics. Various genera of bacteria, such as Bacillus, Paenibacillus, Acidithiobacillus, Pseudomonas, and Burkholderia have been reported to exhibit K-solubilizing characteristics (Ahmad et al. 2016). Gullian-Klanian et al. (2021) reported that the addition of multi-strain probiotic containing Bacillus spp. into aquaponic system resulted in the availability of K. Furthermore, Angkha et al. (2020) reported that inoculation of Bacillus megaterium at dosage of 5 × 108 CFU/mL increased K availability in aquaponics, which were not treated with mica (a K-bearing mineral).Probiotic as plant growth promotersSeveral researchers have reported positive effects of probiotics on plant growth and yield under aquaponic systems (Mangmang et al. 2016; Ajijah et al. 2021; Kasozi et al. 2021a). In general, investigations of probiotics in aquaponic systems have been primarily tested on leafy vegetables particularly basil (Ocimum basilicum) and lettuce (Lactuca sativa). Leafy vegetables have a short growing period as well as low to medium nutritional requirements (Yep and Zheng 2019; Thaiparambil and Radhakrishnan 2022). This may explain why many researchers have used leafy vegetables in their studies. Application of Azospirillum brasilense improved the growth and yield of basil crop under aquaponics system (Mangmang et al. 2016). Ajijah et al. (2021) reported that the addition of nitrifying bacteria had a significant effect on daily growth rate and relative growth rate of lettuce in an aquaponic system integrated with common carp and lettuce. Similarly, Kasozi et al. (2021a) found that the fresh weight of the harvested shoots and the shoot dry weight of lettuce were significantly higher in the Bacillus-treated systems than in the control systems. A study by Said et al. (2022) that investigated the effects of the addition of probiotic (Bacillus spp.) on mint (Mentha spicata) found that the plant fresh weight and length at harvest were better in probiotic-treated systems than in the control systems.In reference to fruiting plants, García et al. (2004) investigated the effects of B. licheniformis on the growth of pepper and tomato in hydroponics. The authors reported that the total weight of pepper harvested and the number of tomato fruits produced were increased significantly by the inoculation. The growth-promoting activities of probiotics on plants can be explained in various ways, including biocontrol and induction of disease resistance in the inoculated plant, biological nitrogen fixation, solubilization of mineral nutrients, mineralization of organic compounds, and production of phytohormones (Mangmang et al. 2016; Shafi et al. 2017; Radhakrishnan et al. 2017).Effect of probiotic on leaf mineral composition, antioxidant, and metabolic activities of plantsThe benefits of vegetable consumption depend on its composition, particularly antioxidants, which can function as nutrients. Kasozi et al. (2021a) reported that Bacillus spp., when introduced in aquaponic system, enhanced concentrations of phosphorus, potassium, and zinc in lettuce leaves. Similarly, Cerozi and Fitzsimmons (2016) reported enhanced chlorophyll content of the leaves, and increased the accumulation of phosphorus in plant tissues when probiotic was supplemented in aquaponic system. Plant leaves from probiotic-supplemented aquaponic systems produced 38.6% more reducing sugars, 28.6% more flavonoids, and 35.9% more glycosylated flavonoids than the control (Gullian-Klanian et al. 2021). According to Mangmang et al. (2016), inoculation of basil seedlings with Azospirillum brasilense enhanced peroxidase activity and endogenous plant indole-3-acetic acid (IAA) in an aquaponic system integrated with Lates calcarifer.Effect of probiotics on diversity and composition of the resident plant root-associated microbiomeRoot health is essential for plant health and to the composition of microbial populations close to the root surface (Kasozi et al. 2021a; Lobanov and Joyce 2022). Application of probiotics in aquaponic systems has been shown to modify some changes in root-associated microbiota. The introduction of beneficial bacteria such as Bacillus into aquaponics can increase microbiome-associated multifunctionality (Kasozi et al. 2021a). Many strains of B. subtilis boost plant iron uptake, produce antibiotics, multiply quickly and can occupy a variety of niches, and contribute to plant health (Radhakrishnan et al. 2017). According to Kasozi et al. (2021a), the composition of bacterial communities around the lettuce root significantly changed as a result of the addition of Bacillus to the aquaponic system. The authors reported that members of the bacterial phyla Acidobacteria, Verrucomicrobia, Firmicutes, and Planctomycetes, which play a role in physiological processes like carbon usage, nitrogen assimilation, antimicrobials, metabolism of iron, and abundance of transporter, were more abundant in Bacillus-treated systems compared to the control systems. Furthermore, A. brasilense inoculation established a beneficial association with the existing bacterial populations in the root rhizosphere of basil grown under aquaponics (Mangmang et al. 2016). Probiotics have been reported to alter root morphology, which could change the amount and pattern of root exudation, thereby influencing the type of specific bacterial community that can colonize the rhizosphere (Mangmang et al. 2016). On the contrary, Lobanov and Joyce (2022) reported that under soilless conditions, plants are able to exert a stronger discriminatory influence on their rhizosphere composition than the presence of exogenous colonizing bacteria. The authors speculated that the selection pressure exerted by the plant to consolidate the rhizobiome near a particular profile is an important aspect of plant physiology despite the influence of the exogenous microbial environment. Regardless, we recommend that the effect of probiotic administration on plant roots, including the effect of root exudates in aquaponic systems, needs further investigation.Improvement of water qualityAquaponic systems are usually associated with the accumulation of nitrogenous and increased loads of organic matter. Optimization of water quality parameters for the plants, fish, and microbes is key to a productive aquaponic system (Munguia-Fragozo et al. 2015; Yildiz et al. 2017). Probiotics help to improve water quality due to their ability to participate in the turnover of organic nutrients in aquaponics (Gullian-Klanian et al. 2021). Most of the feed that is not consumed or metabolized by fish ends up as waste in aquaponics, either in dissolved form (e.g., ammonia) or as suspended or settled solids (Munguia-Fragozo et al. 2015). Improvement in water quality in aquaponics has been recorded in studies involving the addition of probiotics. Several studies have also reported the use of Nitrosomonas and Nitrobacter as probiotics to improve water quality in aquaponic systems. The use of the combination of these probiotic species at a dosage of 1.5 mg/L was reported to significantly reduce ammonia level and total suspended solids (Dwiardani and Prayogo 2021). The use of microbial consortia consisting of Nitrosomonas sp. and Nitrobacter sp. and Bacillus species has been reported to increase yield of aquaponically grown spinach (Khastini et al. 2019). In another study, Zou et al. (2016) applied one multi-nitrification probiotic capsule comprising nitrobacteria, denitrifying bacteria, Bacillus, Lactobacillus, and actinomycetes in an aquaponic system of common carp (Cyprinus carpio) and pakchoi (Brassica chinensis). The authors reported that the total ammonia (TAN) and nitrite (NO2−) concentrations were maintained at relatively low levels (TAN < 0.5 mg/L, NO2− < 0.1 mg/L). Other mechanisms through which Bacillus species improve water quality are by ammonification, nitrification, denitrification, and nitrogen fixation (Hlordzi et al. 2020). A study by Yu et al. (2005) reported that Bacillus amyloliquefaciens reduced ammonia by up to 93% after 24 h of inoculation with an initial concentration of ammonia of 200 mg/L, at a temperature of 35 °C and a pH of 7.0. Jasmin et al. (2020) reviewed various studies in which Bacillus species were used under a wide range of aquaculture conditions to treat wastewater from aquaculture operations, in particular from shrimp culture, and the authors reported that Bacillus species lowered ammonia and nitrite concentrations in several studies.Probiotics as a biological control of plant and fish pathogensVarious phytopathogens such as fungi, bacteria, viruses, and parasites have the potential to harm plants in soilless systems like aquaponics. Plant diseases in aquaponic systems may be comparable to those in hydroponics because of the continuous presence of water (Kasozi et al. 2021b). Because of their propensity for humid/aquatic environment conditions, soil-borne pathogens, such as Fusarium spp., Phytophthora spp., and Pythium spp., are the most problematic among the variety of plant pathogens that occur in aquaponic systems (Stouvenakers et al. 2019). Information about the possible natural plant protection capacity of aquaponic microbiota is scarce, but the potential of this protective action can be envisaged based on elements currently understood in hydroponics or in recirculated aquaculture. Probiotics are considered non-pathogenic and non-toxic, with health benefits to the host. In a study by Said et al. (2022), addition of commercial Bacillus probiotic at 100 mg/L per week promoted the growth of beneficial lactic acid bacteria and prevented the emergence of pathogenic bacteria in an aquaponic system involving Nile tilapia (Oreochromis niloticus) integrated with mint (Mentha spicata). In another study, Kasozi et al. (2022) demonstrated a potential risk of pathogen contamination in lettuce grown in an indoor aquaponic system; however, the authors reported a relatively lower abundance of Shigella and Aeromonas on lettuce leaf surfaces in systems supplemented with a Bacillus probiotic than the control. Figure 1 indicates a summary of the benefits of probiotics on the three major life forms (plants, fish, and bacteria) which constitute an aquaponic system.Fig. 1Benefits of probiotics on the three major life forms which constitute an aquaponic systemFull size imageFish growth promoterAlthough they are several fish species suitable for aquaponic farming, tilapia species are the most frequently utilized and arguably most successful in aquaponics, followed by common carp and African catfish (Yep and Zheng 2019; Pinho et al. 2021; Palm et al. 2022). Tilapia species thrive in aquaponic systems primarily because they are tolerant to a wide range of environmental conditions and able to feed on low trophic levels (Yep and Zheng 2019). Additionally, tilapia do not require a high quantity of growing space due to their low dissolved oxygen requirements. Tilapia can consume small organisms such as phytoplankton as well as small organic particles (El-Sayed 2019). Nile tilapia (Oreochromis niloticus) is becoming established in aquaponic systems (Yep and Zheng 2019).Studies on the application of probiotics in aquaponic systems have mainly focused on the growth of plants. However, the limited literature indicates that the addition of exogenous probiotic to aquaponic system has some positive impact on tilapia, catfish, and common carp. For example, the addition of a mixture of Bacillus subtilis and B. licheniformis (Sanolife® PRO-W; 5.0 × 1010 CFU/g) for 10 weeks in an aquaponic system increased weight gain of Mozambique tilapia, as well as increased the activities of amylase, protease, and alkaline phosphatase (Kasozi et al. 2021b). The increased intestinal amylase and protease activities facilitate the digestion and utilization of carbohydrates and proteins, respectively. This may have contributed to the higher weight gain of the tilapia in the Bacillus-treated aquaponic system. Similarly, Said et al. (2022) demonstrated that the use of Bacillus significantly improved the growth performance of Nile tilapia, as well as the feed conversion ratio (FCR) in an integrated aquaponic system.A study by Santoso and Sunadji (2020) reported an improved FCR and a significantly increased growth of Clarias gariepinus when different concentrations (2 mL/kg, 4 mL/kg, and 6 mL/kg) of probiotic were mixed in fish feed. Furthermore, Yosmaniar et al. (2022) also reported improved growth and survival of Asian redtail catfish, Hemibagrus nemurus, when a probiotic mixture of Pseudomonas aeruginosa and Achromobacter insuavis at an application rate of 10 mL/m3 was administered every 5 days for 70 days in an aquaponic system. According to Sirakov et al. (2020), supplementing a diet with probiotic ProViotic® increased the growth of common carp, Cyprinus carpio, raised in aquaponic recirculation system. In addition, the quantity of glucose, triglycerides, and alkaline phosphatase in the blood of C. carpio fed with feed supplemented with ProViotic was lower than the control.Increasing biologically available iron for plant uptakeIron (Fe) is an essential micronutrient for proper plant development and plays a key role in regulating numerous cellular processes (Radzki et al. 2013; Kasozi et al. 2019). Fe deficiencies can cause disruptions in respiration and photosynthesis, which in turn can result in chlorosis. The levels of Fe in aquaponic systems are usually too low to sustain hydroponic vegetable production (Bartelme et al. 2018; Kasozi et al. 2019). This is common in aquaponic systems that exclusively rely on fish waste for supply of plant nutrients. Due to aerobic conditions in aquaponics, Fe is mainly present as Fe3+, which is not readily accessible to plant and microbes because it regularly forms insoluble oxides or hydroxides that limit bioavailability (Kasozi et al. 2019). This deficiency can be solved using bacterial siderophores produced by Bacillus or Pseudomonas (Bartelme et al. 2018) or by Fe supplementation using synthetic Fe chelates (Kasozi et al. 2019). The iron-chelating properties of Bacillus spp. via siderophore production help to solubilize iron from minerals and organic compounds in rhizosphere (Kasozi et al. 2019). Additionally, Radzki et al. (2013) reported an improved Fe nutrition in tomato under hydroponic system when siderophore-producing bacteria, Chryseobacterium spp. C138, were delivered to plant roots.Conclusion and the future of probiotic applications in aquaponicsThe above reviewed studies demonstrate that probiotics can play a vital role for sustainable production of fish and plants under aquaponic system. The use of probiotics in aquaponics has the potential to increase the bioavailability of phosphate and nitrates and the modulation of water quality parameters, which are key processes in enhancing the productivity of aquaponic systems. Most of the studies on the effect of probiotics have been tested on leafy vegetables. Further research is required to expand current findings by evaluating the efficacy of probiotic products in aquaponic systems integrated with fruiting plants such as tomatoes, peppers, and strawberries.Administration of probiotics directly through rearing water has been reported to give the best outcomes regarding water quality improvement, fish, and plant growth. This method is also applicable for all ages of fish. Given the fact that the conditions for aquaponic systems prevent using antimicrobial/antiparasitic agents or disinfectants to eradicate diseases or parasites, integrating probiotics may be an effective strategy to meet the plant and fish growth requirements in aquaponic system. Studies on probiotics in aquaponic systems have focused on Bacillus spp. For the future, it important to test the potential of other probiotics in large-scale commercial systems. Another knowledge gap that has emerged from this review is the mechanism(s) of inter-cell communication and interactions between bacteria and probiotics in the fish rearing and hydroponic subsystems of an aquaponic system. Addressing this knowledge gap will likely contribute to an understanding of the potentials of probiotics in the production of antimicrobial compounds and as potential biocontrol agents of plant pathogens.
+
+Data availability
+All required data are included in this article.
+ReferencesAhmad M, Nadeem SM, Naveed M, Zahir ZA (2016) Potassium-solubilizing bacteria and their application in Agriculture. In: Meena V, Maurya B, Verma J, Meena R (eds) Potassium solubilizing microorganisms for sustainable agriculture. Springer, New Delhi. https://doi.org/10.1007/978-81-322-2776-2_21Chapter 
+    
+                    Google Scholar 
+                Ajijah N, Apriyana AY, Sriwuryandari L, Priantoro EA, Janetasari SA, Pertiwi T, Suciati AM, Ardeniswan ST (2021) Beneficiary of nitrifying bacteria for enhancing lettuce (Lactuca sativa) and vetiver grass (Chrysopogon zizanioides L.) growths align with carp (Cyprinus carpio) cultivation in an aquaponic system. Environ Sci Pollut Res Int 28(1):880–889. https://doi.org/10.1007/s11356-020-10468-xArticle 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Angkha B, Verma AK, Kumar SH, Prakash C, Thomas RM (2020) Mobilization of mica by Bacillus sp. and its effect on Nile tilapia (Oreochromis niloticus) cum holy basil (Ocimum tenuiflorum)–based aquaponic system. Aquacult Int 28:2045–2058. https://doi.org/10.1007/s10499-020-00575-4Article 
+    CAS 
+    
+                    Google Scholar 
+                Balcázar JL, de Blas I, Ruiz-Zarzuela I, Cunningham D, Vendrell D, Múzquiz JL (2006) The role of probiotics in aquaculture. Vet Microbiol 114(3-4):173–186. https://doi.org/10.1016/j.vetmic.2006.01.009Article 
+    PubMed 
+    
+                    Google Scholar 
+                Barben SA, Hopkins BG, Jolley VD, Webb BL, Nichols BA (2010) Optimizing phosphorus and zinc concentrations in hydroponic chelator-buffered nutrient solution for russet burbank potato. J Plant Nutr 33:557–570. https://doi.org/10.1080/01904160903506282Article 
+    CAS 
+    
+                    Google Scholar 
+                Bartelme RP, Oyserman BO, Blom JE, Sepulveda-Villet OJ, Newton RJ (2018) Stripping away the soil: plant growth promoting microbiology opportunities in aquaponics. Front Microbiol 9(8). https://doi.org/10.3389/fmicb.2018.00008Bosma RH, Lacambra L, Landstra Y, Perini C, Poulie J, Schwaner MJ, Yin Y (2017) The financial feasibility of producing fish and vegetables through aquaponics. Aquac Eng 78:146–154. https://doi.org/10.1016/j.aquaeng.2017.07.002Article 
+    
+                    Google Scholar 
+                Cerozi BS, Fitzsimmons K (2016) Use of Bacillus spp. to enhance phosphorus availability and serve as a plant growth promoter in aquaponics systems. Sci Hortic 211:77–282. https://doi.org/10.1016/j.scienta.2016.09.005Article 
+    CAS 
+    
+                    Google Scholar 
+                Cerozi BS, Fitzsimmons K (2017) Phosphorus dynamics modeling and mass balance in an aquaponics system. Agric Syst 153:94–100. https://doi.org/10.1016/j.agsy.2017.01.020Article 
+    
+                    Google Scholar 
+                Chauhan A, Singh R (2019) Probiotics in aquaculture: a promising emerging alternative approach. Symbiosis 77:99–113. https://doi.org/10.1007/s13199-018-0580-1Article 
+    
+                    Google Scholar 
+                Cruz PM, Ibáñez AL, Monroy Hermosillo OA, Ramírez Saad HC (2012) Use of probiotics in aquaculture. ISRN Microbiol 2012:916845. https://doi.org/10.5402/2012/916845Article 
+    
+                    Google Scholar 
+                Day JA, Diener C, Otwell AE, Tams KE, Bebout B, Detweiler AM, Lee MD, Scott MT, Ta W, Ha M, Carreon SA, Tong K, Ali AA, Gibbons SM, Baliga NS (2021) Lettuce (Lactuca sativa) productivity influenced by microbial inocula under nitrogen-limited conditions in aquaponics. PLoS One 16(2):e0247534. https://doi.org/10.1371/journal.pone.0247534Article 
+    CAS 
+    PubMed 
+    PubMed Central 
+    
+                    Google Scholar 
+                Dhal SB, Bagavathiannan M, Braga-Neto U, Kalafatis S (2022a) Nutrient optimization for plant growth in Aquaponic irrigation using machine learning for small training datasets. Artif Intell Agric 6:68–76. https://doi.org/10.1016/j.aiia.2022.05.001Article 
+    
+                    Google Scholar 
+                Dhal SB, Jungbluth K, Lin R, Sabahi SP, Bagavathiannan M, Braga-Neto U, Kalafatis S (2022b) A machine-learning-based IoT system for optimizing nutrient supply in commercial aquaponic operations. Sensors 22(9):3510. https://doi.org/10.3390/s22093510Article 
+    PubMed 
+    PubMed Central 
+    
+                    Google Scholar 
+                Dhal SB, Mahanta S, Gumero J, O’Sullivan N, Soetan M, Louis J, Gadepally KC, Mahanta S, Lusher J, Kalafatis S (2023) An IoT-based data-driven real-time monitoring system for control of heavy metals to ensure optimal lettuce growth in hydroponic set-Ups. Sensors 23(1):451. https://doi.org/10.3390/s23010451Article 
+    CAS 
+    PubMed 
+    PubMed Central 
+    
+                    Google Scholar 
+                Divya M, Research PG, Srinivasan A, Aanand S, Ahilan B (2015) Bioremediation – an eco-friendly tool for effluent treatment: a review. Int J Appl Res 1(12):530–537
+                    Google Scholar 
+                Dwiardani KH, Prayogo RBS (2021) Utilization of Nitrosomonas sp and Nitrobacter sp probiotic towards total suspended solid and ammonia level in Nile tilapia culturing using aquaponic system. IOP Conf Ser Earth Environ Sci 679:012067. https://doi.org/10.1088/1755-1315/679/1/012067Article 
+    
+                    Google Scholar 
+                El-Sayed A-FM (2019) Tilapia culture, second edn. Academic Press, Elsevier, p 358
+                    Google Scholar 
+                FAO (2017) Leveraging food systems for inclusive rural transformation. Food and Agriculture Organization of the United Nations http://www.fao.org/3/a-i7658e.pdf
+                    Google Scholar 
+                FAO/WHO (2002) Joint FAO/WHO working group report on drafting guidelines for the evaluation of probiotics in food. Food and Agricultural Organization of the United Nations
+                    Google Scholar 
+                Folorunso EA, Roy K, Gebauer R, Bohatá A, Mraz J (2020) Integrated pest and disease management in aquaponics: a metadata-based review. Rev Aquac 13(2):1–25. https://doi.org/10.1111/raq.12508Article 
+    
+                    Google Scholar 
+                Fuller (1989) Probiotics in man and animals. J Appl Bacteriol 66(5):365–378Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                García JAL, Probanza A, Ramos B, Palomino M, Mañero FJG (2004) Effect of inoculation of Bacillus licheniformis on tomato and pepper. Agronomie 24:169–176. https://doi.org/10.1051/agro:2004020Article 
+    
+                    Google Scholar 
+                Goddek S, Joyce A, Kotzen B, Dos-Santos M (2019a) Aquaponics and global food challenges. In: Goddek S, Joyce A, Kotzen B, Burnell GM (eds) Aquaponics food production systems. Springer, Cham. https://doi.org/10.1007/978-3-030-15943-6_1Chapter 
+    
+                    Google Scholar 
+                Goddek S, Joyce A, Wuertz S, Körner O, Bläser I, Reuter BM, Keesman KJ (2019b) Decoupled aquaponics systems. In: Goddek S, Joyce A, Kotzen B, Burnell GM (eds) Aquaponics food production systems. Springer, Cham, pp 201–206. https://doi.org/10.1007/978-3-030-15943-6_8Chapter 
+    
+                    Google Scholar 
+                Gouda S, Kerry RG, Das G, Paramithiotis S, Shin HS, Patra JK (2018) Revitalization of plant growth promoting rhizobacteria for sustainable development in agriculture. Microbiol Res 206:131–140. https://doi.org/10.1016/j.micres.2017.08.016Article 
+    PubMed 
+    
+                    Google Scholar 
+                Graber A, Junge R (2009) Aquaponic Systems: nutrient recycling from fish wastewater by vegetable production. Desalination 246:147–156. https://doi.org/10.1016/j.desal.2008.03.048Article 
+    CAS 
+    
+                    Google Scholar 
+                Gullian-Klanian M, Gold-Bouchot G, Delgadillo-Díaz M, Aranda J, Sánchez-Solís MJ (2021) Effect of the use of Bacillus spp. on the characteristics of dissolved fluorescent organic matter and the phytochemical quality of Stevia rebaudiana grown in a recirculating aquaponic system. Environ Sci Pollut Res Int 28(27):36326–33634. https://doi.org/10.1007/s11356-021-13148-6Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Hai NV (2015) The use of probiotics in aquaculture. J Appl Microbiol 119(4):917–935. https://doi.org/10.1111/jam.12886Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Hasan Z, Andriani Y, Hamdani H, Sahidin A, Surbakti SB (2019) Effect of probiotics addition with different dosage on water quality performance of Sangkuriang Catfish (Clarias gariepinus) farming in the aquaponic system. Proceedings of the ICONISTECH 2019. https://doi.org/10.4108/eai.11-7-2019.2297979Hlordzi V, Kuebutornye F, Afriyie G, Emmanuel A, Yishan L, Shuyan C, Melody A (2020) The use of Bacillus species in maintenance of water quality in aquaculture: a review. Aquac Rep 18:100503. https://doi.org/10.1016/j.aqrep.2020.100503Article 
+    
+                    Google Scholar 
+                Hoseinifar SH, Sun YZ, Wang A, Zhou Z (2018) Probiotics as means of diseases control in aquaculture, a review of current knowledge and future perspectives. Front Microbiol 9:2429. https://doi.org/10.3389/fmicb.2018.02429Article 
+    PubMed 
+    PubMed Central 
+    
+                    Google Scholar 
+                Huitzitl-López MG, Monroy-Dosta MDC, Castro-Mejía J et al (2018) Growth evaluation of Ambystoma mexicanum and Ocimum basilicum with application of Bacillus subtilis probiotic in aquaponic system. Int J of Aquatic Sci 9:93–98
+                    Google Scholar 
+                James G, Das BC, Jose S, Kumar VJR (2021) Bacillus as an aquaculture friendly microbe. Aquacult Int 29:323–353. https://doi.org/10.1007/s10499-020-00630-0Article 
+    CAS 
+    
+                    Google Scholar 
+                Jasmin MY, Syukri F, Kamarudin MS, Karim M (2020) Potential of bioremediation in treating aquaculture sludge: review article. Aquaculture 519:734905. https://doi.org/10.1016/j.aquaculture.2019.734905Article 
+    
+                    Google Scholar 
+                Joyce A, Timmons M, Goddek S, Pentz T (2019) Bacterial relationships in aquaponics: new research directions. In: Goddek S, Joyce A, Kotzen B, Burnell GM (eds) Aquaponics food production systems. Springer, Cham, Switzerland. https://doi.org/10.1007/978-3-030-15943-6_6Chapter 
+    
+                    Google Scholar 
+                Kalayu G (2019) Phosphate solubilizing microorganisms: promising approach as biofertilizers. Int J Agron 2019:4917256. https://doi.org/10.1155/2019/4917256Article 
+    CAS 
+    
+                    Google Scholar 
+                Kasozi N, Kaiser H, Wilhelmi B (2021a) Effect of Bacillus spp. on lettuce growth and root associated bacterial community in a small-sale aquaponics system. Agronomy 11(5):947. https://doi.org/10.3390/agronomy11050947Article 
+    CAS 
+    
+                    Google Scholar 
+                Kasozi N, Kaiser H, Wilhelmi B (2022) Determination of phylloplane associated bacteria of lettuce from a small-scale aquaponic system via 16S rRNA gene amplicon sequence analysis. Horticulturae 8(2):151. https://doi.org/10.3390/horticulturae8020151Article 
+    
+                    Google Scholar 
+                Kasozi N, Tandlich R, Fick M, Kaiser H, Wilhelmi B (2019) Iron supplementation and management in aquaponic systems: a review. Aqua Rep 15:100221. https://doi.org/10.1016/j.aqrep.2019.100221Article 
+    
+                    Google Scholar 
+                Kasozi N, Wilhelmi B, Kaiser H (2021b) The effect of the addition of a probiotic mixture of two Bacillus species to a coupled aquaponics system on water quality, growth and digestive enzyme activity of Mozambique tilapia, Oreochromis mossambicus. J Appl Aquac 33:1–19. https://doi.org/10.1080/10454438.2021.1986192Article 
+    
+                    Google Scholar 
+                Khastini RO, Idaryanto FR, Wahyuni I, Sari IJ, Puspita N, Wahyuni AF (2019) Microbial consortia effects on the yields of water spinach in milkfish aquaponics system. IOP Conf Ser Environ Earth Sci 383(1):012040. https://doi.org/10.1088/1755-1315/383/1/012040Article 
+    
+                    Google Scholar 
+                Kloas W, Groß R, Baganz D, Graupner J, Monsees H, Schmidt U, Staaks G, Suhl J et al (2015) A new concept for aquaponic systems to improve sustainability, increase productivity, and reduce environmental impacts. Aquac Environ Interact 7:179–192. https://doi.org/10.3354/aei00146Article 
+    
+                    Google Scholar 
+                Krastanova M, Sirakov I, Ivanova-Kirilova S, Yarkov D, Orozova P (2022) Aquaponic systems: biological and technological parameters. Biotechnol Biotechnol Equip 36:305–316. https://doi.org/10.1080/13102818.2022.2074892Article 
+    
+                    Google Scholar 
+                Kuebutornye FKA, Abarike ED, Lu Y (2019) A review on the application of Bacillus as probiotics in aquaculture. Fish Shellfish Immunol 87:820–828. https://doi.org/10.1016/j.fsi.2019.02.010Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Lobanov V, Keesman KJ Joyce A (2022) Plants dictate root microbial composition in hydroponics and aquaponics. Front Microbiol 13:848057. https://doi.org/10.3389/fmicb.2022.848057.Mangmang JS, Deaker R, Rogers G (2016) Inoculation effect of Azospirillum brasilense on basil grown under aquaponics production system. Org Agric 6:65–74. https://doi.org/10.1007/s13165-015-0115-5Article 
+    
+                    Google Scholar 
+                Merrifield DL, Dimitroglou A, Foey A, Davies SJ, Baker RT, Bøgwald J et al (2010) The current status and future focus of probiotic and prebiotic applications for salmonids. Aquaculture 302:1–18. https://doi.org/10.1016/j.aquaculture.2010.02.007Article 
+    
+                    Google Scholar 
+                Monsees H, Kloas W, Wuertz S (2017) Decoupled systems on trial: eliminating bottlenecks to improve aquaponic processes. PLoS One 12:1–18. https://doi.org/10.1371/journal.pone.0183056Article 
+    CAS 
+    
+                    Google Scholar 
+                Munguia-Fragozo P, Alatorre-Jacome O, Rico-Garcia E, Torres-Pacheco I, Cruz-Hernandez A, Ocampo-Velazquez RV, Garcia-Trejo JF, Guevara-Gonzalez RG (2015) Perspective for aquaponic systems: (Omic) technologies for microbial community analysis. Biomed Res Int 2015:10. https://doi.org/10.1155/2015/480386Article 
+    CAS 
+    
+                    Google Scholar 
+                Naegel LCA (1977) Combined production of fish and plants in recirculating water. Aquaculture 10(1):17–24. https://doi.org/10.1016/0044-8486(77)90029Article 
+    
+                    Google Scholar 
+                Okomoda VT, Oladimeji SA, Solomon SG, Olufeagba SO, Ogah SI, Ikhwanuddin M (2022) Aquaponics production system: a review of historical perspective, opportunities, and challenges of its adoption. Food Sci Nutr 11(3):1157–1165. https://doi.org/10.1002/fsn3.3154Article 
+    PubMed 
+    PubMed Central 
+    
+                    Google Scholar 
+                Palm HW, Berchtold E, Gille B, Knaus U, Wenzel LC, Baßmann B (2022) Growth and welfare of African Catfish (Clarias gariepinus Burchell, 1822) under dietary supplementation with mixed-layer clay mineral montmorillonite-Illite/muscovite in commercial aquaculture. Aquac J 2(3):227–245. https://doi.org/10.3390/aquacj2030013Article 
+    
+                    Google Scholar 
+                Palm HW, Knaus U, Appelbaum S, Goddek S, Strauch SM, Vermeulen T, Jijakli MH, Kotzen B (2018) Towards commercial aquaponics: a review of systems, designs, scales and nomenclature. Aquacult Int 26(3):813–842. https://doi.org/10.1007/s10499-018-0249-zArticle 
+    
+                    Google Scholar 
+                Palm HW, Knaus U, Appelbaum S, Strauch SM, Kotzen B (2019) Coupled aquaponics systems. In: Goddek S, Joyce A, Kotzen B, Burnell GM (eds) Aquaponics food production systems. Springer, Cham. https://doi.org/10.1007/978-3-030-15943-67Chapter 
+    
+                    Google Scholar 
+                Parker RB (1974) Probiotics, the other half of the antibiotics story. Anim Nutr Health 29:4–8
+                    Google Scholar 
+                Pinho SM, David LH, Garcia F, Keesman KJ, Portella MC, Goddek S (2021) South American fish species suitable for aquaponics: a review. Aquacult Int 29:1427–1449. https://doi.org/10.1007/s10499-021-00674Article 
+    CAS 
+    
+                    Google Scholar 
+                Radhakrishnan R, Hashem A, Abd Allah EF (2017) Bacillus: a biological tool for crop improvement through bio-molecular changes in adverse environments. Front Physiol 8:667. https://doi.org/10.3389/fphys.2017.00667Article 
+    PubMed 
+    PubMed Central 
+    
+                    Google Scholar 
+                Radzki W, Gutierrez Mañero FJ, Algar E, Lucas García JA, García-Villaraco A, Ramos Solano B (2013) Bacterial siderophores efficiently provide iron to iron-starved tomato plants in hydroponics culture. Antonie Van Leeuwenhoek 104(3):321–330. https://doi.org/10.1007/s10482-013-9954-9Article 
+    CAS 
+    PubMed 
+    PubMed Central 
+    
+                    Google Scholar 
+                Reyes-Yanes A, Martinez P, Ahmad R (2020) Towards automated aquaponics: a review on monitoring, IoT, and smart systems. J Clean Prod 263:121571. https://doi.org/10.1016/j.jclepro.2020.121571Article 
+    
+                    Google Scholar 
+                Said MM, Zaki FM, Ahmed OM (2022) Effect of the Probiotic (Bacillus spp.) on water quality, production performance, microbial profile, and food safety of the Nile tilapia and Mint in recirculating aquaponic system. Egypt J Aquat Biol Fish 26(6):351–372. https://doi.org/10.21608/ejabf.2022.273109Article 
+    
+                    Google Scholar 
+                Sallenave R, Shultz RC (2019) Decoupled aquaponics: a comparison to single-loop aquaponics, vol 173. New Mexico State University: Guide-H, pp 1–9 https://pubs.nmsu.edu/_h/H173/
+                    Google Scholar 
+                Santoso P, Sunadji S (2020) Use of probiotics in fish feed and clams (Pilsbryoconcha exilis) as biofilter components of aquaponics system in archipelagic dryland. Trop Drylands 4:46–50. https://doi.org/10.13057/tropdrylands/t040203Article 
+    
+                    Google Scholar 
+                Saufie S, Estim A, Shaleh SRM, Mustafa S (2022) Effect of biofertilizers on the integrated culture of genetically improved farmed tilapia and green beans in aquaponics. Aquac Stud 22(3):729. https://doi.org/10.4194/AQUAST729Article 
+    
+                    Google Scholar 
+                Seawright DE, Stickney RR, Walker RB (1998) Nutrient dynamics in integrated aquaculture–hydroponics systems. Aquaculture 160:215–237. https://doi.org/10.1016/S0044-8486(97)00168-3Article 
+    CAS 
+    
+                    Google Scholar 
+                Setiawan D, Prayogo RBS (2021) Utilization of Nitrosomonas sp and Nitrobacter sp probiotic towards nitrite and nitrate level in Nile tilapia (Oreochromis niloticus) using aquaponic system. IOP Conf Ser Earth Environ Sci 718:012098. https://doi.org/10.1088/1755-1315/718/1/012098Article 
+    
+                    Google Scholar 
+                Shafi J, Tian H, Ji M (2017) Bacillus species as versatile weapons for plant pathogens: a review. Biotechnol Biotechnol Equip 31(3):446–459. https://doi.org/10.1080/13102818.2017.1286950Article 
+    CAS 
+    
+                    Google Scholar 
+                Sirakov I, Velichkova K, Slavcheva-Sirakova D (2020) The proviotic® supplemented diet on growth performance, biochemical blood parameters and meat quality of common carp (cyprinus carpio L.) and growth of lettuce (Lactuca sativa) cultivated in aquaponics. J Hyg Eng Des 34:26–30
+                    Google Scholar 
+                Sirakov I, Velichkova K, Stoyanova S, Kaymakanova M, Slavcheva-Sirakova D, Staykov AR (2018) Effect of synbiotic dietary supplementation on growth, physiological and immunological parameters in common carp (Cyprinus Carpio L.) fingerlings and on yield and physiological parameters in lettuce (Lactuca Sativa L.), cultivated in Mesocosmos aquaponic. Bulg J Agric Sci 24(Suppl 1):140–149
+                    Google Scholar 
+                Somerville C, Cohen M, Pantanella E, Stankus A, Lovatelli A (2014) Small-scale aquaponic food production: integrated fish and plant farming. In: FAO Fisheries and Aquaculture Technical Paper, Rome, Italy, pp 1–247Stegelmeier AA, Rose DM, Joris BR, Glick BR (2022) The use of PGPB to promote plant hydroponic growth. Plants (Basel) 11(20):2783. https://doi.org/10.3390/plants11202783Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Stouvenakers G, Dapprich P, Massart S, Jijakli MH (2019) Plant pathogens and control strategies in aquaponics. In: Goddek S, Joyce A, Kotzen B, Burnell GM (eds) Aquaponics Food Production Systems. Springer, Cham. https://doi.org/10.1007/978-3-030-15943-6_14Chapter 
+    
+                    Google Scholar 
+                Thaiparambil NA, Radhakrishnan V (2022) Challenges in achieving an economically sustainable aquaponic system: a review. Aquacult Int 30:3035–3066. https://doi.org/10.1007/s10499-022-00946-zArticle 
+    
+                    Google Scholar 
+                Verschuere L, Rombaut G, Sorgeloos P, Verstraete W (2000) Probiotic bacteria as biological control agents in aquaculture. Microbiol Mol Biol Rev 64:655–671. https://doi.org/10.1128/MMBR.64.4.655-671.2000Article 
+    CAS 
+    PubMed 
+    PubMed Central 
+    
+                    Google Scholar 
+                Wei Y, Li W, An D, Li D, Jiao Y, Wei Q (2019) Equipment and intelligent control system in aquaponics: a review. IEEE Access 7:169306–169326. https://doi.org/10.1109/ACCESS.2019.2953491Article 
+    
+                    Google Scholar 
+                Wongkiew S, Hu Z, Chandran K, Lee KW, Khanal SK (2017) Nitrogen transformations in aquaponic systems: a review. Aquac Eng 76:9–19. https://doi.org/10.1016/j.aquaeng.2017.01.004Article 
+    
+                    Google Scholar 
+                Xie F, Zhu T, Zhang F, Zhou K, Zhao Y, Li Z (2013) Using Bacillus amyloliquefaciens for remediation of aquaculture water. SpringerPlus 2:119. https://doi.org/10.1186/2193-1801-2-119Article 
+    CAS 
+    PubMed 
+    PubMed Central 
+    
+                    Google Scholar 
+                Yep B, Zheng Y (2019) Aquaponic trends and challenges -a review. J Clean Prod 228:1586–1599. https://doi.org/10.1016/j.jclepro.2019.04.290Article 
+    CAS 
+    
+                    Google Scholar 
+                Yildiz HY, Robaina L, Pirhonen J, Mente E, Domínguez D, Parisi G (2017) Fish welfare in aquaponic systems: its relation to water quality with an emphasis on feed and faeces—a review. Water 9(1):13. https://doi.org/10.3390/w9010013Article 
+    
+                    Google Scholar 
+                Yosmaniar TI, Setijaningsih L, Widyastuti YR (2022) Performance growth and survival of Hemibagrus nemurus with probiotic application on aquaponics. Conf Ser Earth Environ Sci 1119:012070. https://doi.org/10.1088/1755-1315/1119/1/012070Article 
+    
+                    Google Scholar 
+                Yu A, Li Y, Yu J (2005) Denitrification of a newly isolated Bacillus strain W2 and its application in aquaculture. J Microbiol 5:77–81
+                    Google Scholar 
+                Zou Y, Hu Z, Zhang J, Xie H, Liang S, Wang J, Yan R (2016) Attempts to improve nitrogen utilization efficiency of aquaponics through nitrifies addition and filler gradation. Environ Sci Pollut Res 23:6671–6679. https://doi.org/10.1007/s11356-015-5898-0Article 
+    CAS 
+    
+                    Google Scholar 
+                Download referencesAuthor informationAuthors and AffiliationsAbi Zonal Agricultural Research and Development Institute, National Agricultural Research Organisation, P.O. Box 219, Arua, UgandaNasser Kasozi, Gerald Degu Iwe & John WalakiraAquaculture Research and Development Centre—Kajjansi, P.O. Box 530, Kampala, UgandaNasser KasoziFaculty of Agriculture and Environmental Sciences, Muni University, P.O. Box 725, Arua, UgandaSandra LangiAuthorsNasser KasoziView author publicationsYou can also search for this author in
+                        PubMed Google ScholarGerald Degu IweView author publicationsYou can also search for this author in
+                        PubMed Google ScholarJohn WalakiraView author publicationsYou can also search for this author in
+                        PubMed Google ScholarSandra LangiView author publicationsYou can also search for this author in
+                        PubMed Google ScholarContributionsNK conceptualized the idea; NK and SL participated in the writing of the original draft. NK, SL, GDI, and JK participated in reviewing and editing the manuscript. All authors read and approved the final manuscript.Corresponding authorCorrespondence to
+                Nasser Kasozi.Ethics declarations
+Ethical approval
+Not applicable
+Competing interests
+The authors declare no competing interests.
+Additional informationHandling Editor: Gavin BurnellPublisher’s noteSpringer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.Rights and permissionsSpringer Nature or its licensor (e.g. a society or other partner) holds exclusive rights to this article under a publishing agreement with the author(s) or other rightsholder(s); author self-archiving of the accepted manuscript version of this article is solely governed by the terms of such publishing agreement and applicable law.Reprints and permissionsAbout this articleCite this articleKasozi, N., Iwe, G.D., Walakira, J. et al. Integration of probiotics in aquaponic systems: an emerging alternative approach.
+                    Aquacult Int 32, 2131–2150 (2024). https://doi.org/10.1007/s10499-023-01261-xDownload citationReceived: 21 March 2023Accepted: 16 August 2023Published: 28 August 2023Issue Date: April 2024DOI: https://doi.org/10.1007/s10499-023-01261-xShare this articleAnyone you share the following link with will be able to read this content:Get shareable linkSorry, a shareable link is not currently available for this article.Copy to clipboard
+                            Provided by the Springer Nature SharedIt content-sharing initiative
+                        KeywordsAquaponicsProbioticsSustainableSoilless systems
+
+
+
+
+
+
+
+Use our pre-submission checklist
+
+
+Avoid common mistakes on your manuscript.
+
+
+
+
+
+
+
+
+
+
+Associated Content
+
+Part of a collection:
+
+Aquaponics and Biofloc
+
+
+
+
+
+
+
+
+
+
+
+
+Advertisement
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Search
+
+
+
+Search by keyword or author
+
+
+
+
+
+
+Search
+
+
+
+
+
+
+
+Navigation
+
+
+
+                        Find a journal
+                    
+
+
+
+                        Publish with us
+                    
+
+
+
+                        Track your research
+                    
+
+
+
+
+
+
+
+
+Discover content
+
+Journals A-Z
+Books A-Z
+
+
+
+Publish with us
+
+Publish your research
+Open access publishing
+
+
+
+Products and services
+
+Our products
+Librarians
+Societies
+Partners and advertisers
+
+
+
+Our imprints
+
+Springer
+Nature Portfolio
+BMC
+Palgrave Macmillan
+Apress
+
+
+
+
+
+
+
+
+Your privacy choices/Manage cookies
+
+
+Your US state privacy rights
+
+
+Accessibility statement
+
+
+Terms and conditions
+
+
+Privacy policy
+
+
+Help and support
+
+
+
+
+
+117.240.195.179
+
+INDEST AICTE Consortium C/o Indian Institute of Technology (3000188743)  - National Institute of Technology Jalandhar (3000189154)  - Dr. B. R. Ambedkar National Institute of Technology (3901354050)  - Information and Library Network (INFLIBNET) Centre (3994475188)  - INDEST AICTE Consortium Indian Institute of Technology (3000185589) 
+
+
+
+
+© 2024 Springer Nature
+
+
+
+
+
+

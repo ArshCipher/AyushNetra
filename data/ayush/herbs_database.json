@@ -1,0 +1,1183 @@
+[
+  {
+    "id": "ASHWAGANDHA",
+    "name": "Ashwagandha",
+    "sanskrit_name": "Aśvagandhā",
+    "botanical_name": "Withania somnifera",
+    "rasa": [
+      "tikta",
+      "kashaya",
+      "madhura"
+    ],
+    "guna": [
+      "laghu",
+      "snigdha"
+    ],
+    "virya": "ushna",
+    "vipaka": "madhura",
+    "dosha_vata": "pacifies",
+    "dosha_pitta": "neutral",
+    "dosha_kapha": "increases",
+    "parts_used": [
+      "root",
+      "leaves"
+    ],
+    "safety_rating": "safe",
+    "contraindications": [
+      "pregnancy",
+      "hyperthyroidism"
+    ]
+  },
+  {
+    "id": "GUDUCHI",
+    "name": "Guduchi",
+    "sanskrit_name": "Guḍūcī",
+    "botanical_name": "Tinospora cordifolia",
+    "rasa": [
+      "tikta",
+      "kashaya"
+    ],
+    "guna": [
+      "laghu",
+      "snigdha"
+    ],
+    "virya": "ushna",
+    "vipaka": "madhura",
+    "dosha_vata": "pacifies",
+    "dosha_pitta": "pacifies",
+    "dosha_kapha": "pacifies",
+    "parts_used": [
+      "stem"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "VARUNA",
+    "name": "Varuna",
+    "sanskrit_name": "Varuṇa",
+    "botanical_name": "Crataeva nurvala",
+    "rasa": [
+      "tikta",
+      "kashaya"
+    ],
+    "guna": [
+      "laghu",
+      "ruksha"
+    ],
+    "virya": "ushna",
+    "vipaka": "katu",
+    "dosha_vata": "pacifies",
+    "dosha_pitta": "neutral",
+    "dosha_kapha": "pacifies",
+    "parts_used": [
+      "bark",
+      "root"
+    ],
+    "safety_rating": "safe",
+    "contraindications": [
+      "pregnancy"
+    ]
+  },
+  {
+    "id": "GUGGULU",
+    "name": "Guggulu",
+    "sanskrit_name": "Guggulu",
+    "botanical_name": "Commiphora mukul",
+    "rasa": [
+      "tikta",
+      "katu",
+      "kashaya"
+    ],
+    "guna": [
+      "laghu",
+      "ruksha",
+      "sara"
+    ],
+    "virya": "ushna",
+    "vipaka": "katu",
+    "dosha_vata": "pacifies",
+    "dosha_pitta": "neutral",
+    "dosha_kapha": "pacifies",
+    "parts_used": [
+      "resin"
+    ],
+    "safety_rating": "safe",
+    "contraindications": [
+      "pregnancy",
+      "bleeding_disorders"
+    ]
+  },
+  {
+    "id": "PUNARNAVA",
+    "name": "Punarnava",
+    "sanskrit_name": "Punarnavā",
+    "botanical_name": "Boerhavia diffusa",
+    "rasa": [
+      "tikta",
+      "madhura"
+    ],
+    "guna": [
+      "laghu",
+      "ruksha"
+    ],
+    "virya": "ushna",
+    "vipaka": "madhura",
+    "dosha_vata": "neutral",
+    "dosha_pitta": "pacifies",
+    "dosha_kapha": "pacifies",
+    "parts_used": [
+      "root",
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "TRIPHALA",
+    "name": "Triphala",
+    "sanskrit_name": "Triphalā",
+    "botanical_name": "Three fruits combination",
+    "rasa": [
+      "all_five"
+    ],
+    "guna": [
+      "laghu",
+      "ruksha"
+    ],
+    "virya": "ushna",
+    "vipaka": "madhura",
+    "dosha_vata": "pacifies",
+    "dosha_pitta": "pacifies",
+    "dosha_kapha": "pacifies",
+    "parts_used": [
+      "fruit"
+    ],
+    "safety_rating": "safe",
+    "contraindications": [
+      "diarrhea"
+    ]
+  },
+  {
+    "id": "BRAHMI",
+    "name": "Brahmi",
+    "sanskrit_name": "Brāhmī",
+    "botanical_name": "Bacopa monnieri",
+    "rasa": [
+      "tikta",
+      "kashaya",
+      "madhura"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "sheeta",
+    "vipaka": "madhura",
+    "dosha_vata": "pacifies",
+    "dosha_pitta": "pacifies",
+    "dosha_kapha": "neutral",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "SHATAVARI",
+    "name": "Shatavari",
+    "sanskrit_name": "Śatāvarī",
+    "botanical_name": "Asparagus racemosus",
+    "rasa": [
+      "madhura",
+      "tikta"
+    ],
+    "guna": [
+      "guru",
+      "snigdha"
+    ],
+    "virya": "sheeta",
+    "vipaka": "madhura",
+    "dosha_vata": "pacifies",
+    "dosha_pitta": "pacifies",
+    "dosha_kapha": "increases",
+    "parts_used": [
+      "root"
+    ],
+    "safety_rating": "safe",
+    "contraindications": [
+      "high_kapha"
+    ]
+  },
+  {
+    "id": "GOKSHURA",
+    "name": "Gokshura",
+    "sanskrit_name": "Gokṣura",
+    "botanical_name": "Tribulus terrestris",
+    "rasa": [
+      "madhura"
+    ],
+    "guna": [
+      "guru",
+      "snigdha"
+    ],
+    "virya": "sheeta",
+    "vipaka": "madhura",
+    "dosha_vata": "pacifies",
+    "dosha_pitta": "pacifies",
+    "dosha_kapha": "neutral",
+    "parts_used": [
+      "fruit"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "HARITAKI",
+    "name": "Haritaki",
+    "sanskrit_name": "Harītakī",
+    "botanical_name": "Terminalia chebula",
+    "rasa": [
+      "five_except_lavana"
+    ],
+    "guna": [
+      "laghu",
+      "ruksha"
+    ],
+    "virya": "ushna",
+    "vipaka": "madhura",
+    "dosha_vata": "pacifies",
+    "dosha_pitta": "neutral",
+    "dosha_kapha": "pacifies",
+    "parts_used": [
+      "fruit"
+    ],
+    "safety_rating": "safe",
+    "contraindications": [
+      "pregnancy"
+    ]
+  },
+  {
+    "id": "AMALAKI",
+    "name": "Amalaki",
+    "sanskrit_name": "Amalaki",
+    "botanical_name": "Species 11",
+    "rasa": [
+      "madhura"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "sheeta",
+    "vipaka": "madhura",
+    "dosha_vata": "neutral",
+    "dosha_pitta": "increases",
+    "dosha_kapha": "pacifies",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "TULSI",
+    "name": "Tulsi",
+    "sanskrit_name": "Tulsi",
+    "botanical_name": "Species 12",
+    "rasa": [
+      "katu"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "sheeta",
+    "vipaka": "katu",
+    "dosha_vata": "neutral",
+    "dosha_pitta": "pacifies",
+    "dosha_kapha": "neutral",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "NEEM",
+    "name": "Neem",
+    "sanskrit_name": "Neem",
+    "botanical_name": "Species 13",
+    "rasa": [
+      "katu"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "sheeta",
+    "vipaka": "madhura",
+    "dosha_vata": "increases",
+    "dosha_pitta": "neutral",
+    "dosha_kapha": "increases",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "TURMERIC",
+    "name": "Turmeric",
+    "sanskrit_name": "Turmeric",
+    "botanical_name": "Species 14",
+    "rasa": [
+      "katu"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "sheeta",
+    "vipaka": "katu",
+    "dosha_vata": "pacifies",
+    "dosha_pitta": "neutral",
+    "dosha_kapha": "pacifies",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "GINGER",
+    "name": "Ginger",
+    "sanskrit_name": "Ginger",
+    "botanical_name": "Species 15",
+    "rasa": [
+      "tikta"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "sheeta",
+    "vipaka": "madhura",
+    "dosha_vata": "neutral",
+    "dosha_pitta": "pacifies",
+    "dosha_kapha": "pacifies",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "ARJUNA",
+    "name": "Arjuna",
+    "sanskrit_name": "Arjuna",
+    "botanical_name": "Species 16",
+    "rasa": [
+      "tikta"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "ushna",
+    "vipaka": "madhura",
+    "dosha_vata": "pacifies",
+    "dosha_pitta": "pacifies",
+    "dosha_kapha": "pacifies",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "SHANKHAPUSHPI",
+    "name": "Shankhapushpi",
+    "sanskrit_name": "Shankhapushpi",
+    "botanical_name": "Species 17",
+    "rasa": [
+      "tikta"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "sheeta",
+    "vipaka": "katu",
+    "dosha_vata": "neutral",
+    "dosha_pitta": "neutral",
+    "dosha_kapha": "pacifies",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "JATAMANSI",
+    "name": "Jatamansi",
+    "sanskrit_name": "Jatamansi",
+    "botanical_name": "Species 18",
+    "rasa": [
+      "madhura"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "sheeta",
+    "vipaka": "katu",
+    "dosha_vata": "pacifies",
+    "dosha_pitta": "increases",
+    "dosha_kapha": "pacifies",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "VACHA",
+    "name": "Vacha",
+    "sanskrit_name": "Vacha",
+    "botanical_name": "Species 19",
+    "rasa": [
+      "tikta"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "sheeta",
+    "vipaka": "katu",
+    "dosha_vata": "pacifies",
+    "dosha_pitta": "pacifies",
+    "dosha_kapha": "pacifies",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "PIPPALI",
+    "name": "Pippali",
+    "sanskrit_name": "Pippali",
+    "botanical_name": "Species 20",
+    "rasa": [
+      "kashaya"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "ushna",
+    "vipaka": "madhura",
+    "dosha_vata": "pacifies",
+    "dosha_pitta": "neutral",
+    "dosha_kapha": "neutral",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "MARICHA",
+    "name": "Maricha",
+    "sanskrit_name": "Maricha",
+    "botanical_name": "Species 21",
+    "rasa": [
+      "katu"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "sheeta",
+    "vipaka": "katu",
+    "dosha_vata": "increases",
+    "dosha_pitta": "neutral",
+    "dosha_kapha": "pacifies",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "SHUNTHI",
+    "name": "Shunthi",
+    "sanskrit_name": "Shunthi",
+    "botanical_name": "Species 22",
+    "rasa": [
+      "madhura"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "ushna",
+    "vipaka": "madhura",
+    "dosha_vata": "neutral",
+    "dosha_pitta": "neutral",
+    "dosha_kapha": "neutral",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "MANJISHTHA",
+    "name": "Manjishtha",
+    "sanskrit_name": "Manjishtha",
+    "botanical_name": "Species 23",
+    "rasa": [
+      "madhura"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "sheeta",
+    "vipaka": "madhura",
+    "dosha_vata": "neutral",
+    "dosha_pitta": "increases",
+    "dosha_kapha": "pacifies",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "HARIDRA",
+    "name": "Haridra",
+    "sanskrit_name": "Haridra",
+    "botanical_name": "Species 24",
+    "rasa": [
+      "madhura"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "ushna",
+    "vipaka": "madhura",
+    "dosha_vata": "increases",
+    "dosha_pitta": "increases",
+    "dosha_kapha": "neutral",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "DARUHARIDRA",
+    "name": "Daruharidra",
+    "sanskrit_name": "Daruharidra",
+    "botanical_name": "Species 25",
+    "rasa": [
+      "tikta"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "sheeta",
+    "vipaka": "katu",
+    "dosha_vata": "increases",
+    "dosha_pitta": "increases",
+    "dosha_kapha": "increases",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "KATUKI",
+    "name": "Katuki",
+    "sanskrit_name": "Katuki",
+    "botanical_name": "Species 26",
+    "rasa": [
+      "kashaya"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "ushna",
+    "vipaka": "madhura",
+    "dosha_vata": "increases",
+    "dosha_pitta": "neutral",
+    "dosha_kapha": "neutral",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "KUTKI",
+    "name": "Kutki",
+    "sanskrit_name": "Kutki",
+    "botanical_name": "Species 27",
+    "rasa": [
+      "katu"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "ushna",
+    "vipaka": "madhura",
+    "dosha_vata": "increases",
+    "dosha_pitta": "increases",
+    "dosha_kapha": "neutral",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "BHRINGRAJ",
+    "name": "Bhringraj",
+    "sanskrit_name": "Bhringraj",
+    "botanical_name": "Species 28",
+    "rasa": [
+      "madhura"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "ushna",
+    "vipaka": "madhura",
+    "dosha_vata": "neutral",
+    "dosha_pitta": "neutral",
+    "dosha_kapha": "pacifies",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "AMLA",
+    "name": "Amla",
+    "sanskrit_name": "Amla",
+    "botanical_name": "Species 29",
+    "rasa": [
+      "katu"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "sheeta",
+    "vipaka": "madhura",
+    "dosha_vata": "increases",
+    "dosha_pitta": "increases",
+    "dosha_kapha": "increases",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "BHUMYAMALAKI",
+    "name": "Bhumyamalaki",
+    "sanskrit_name": "Bhumyamalaki",
+    "botanical_name": "Species 30",
+    "rasa": [
+      "madhura"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "ushna",
+    "vipaka": "katu",
+    "dosha_vata": "neutral",
+    "dosha_pitta": "increases",
+    "dosha_kapha": "increases",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "KALMEGH",
+    "name": "Kalmegh",
+    "sanskrit_name": "Kalmegh",
+    "botanical_name": "Species 31",
+    "rasa": [
+      "tikta"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "sheeta",
+    "vipaka": "katu",
+    "dosha_vata": "neutral",
+    "dosha_pitta": "pacifies",
+    "dosha_kapha": "pacifies",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "CHIRAYATA",
+    "name": "Chirayata",
+    "sanskrit_name": "Chirayata",
+    "botanical_name": "Species 32",
+    "rasa": [
+      "katu"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "ushna",
+    "vipaka": "katu",
+    "dosha_vata": "increases",
+    "dosha_pitta": "pacifies",
+    "dosha_kapha": "increases",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "KUTAJA",
+    "name": "Kutaja",
+    "sanskrit_name": "Kutaja",
+    "botanical_name": "Species 33",
+    "rasa": [
+      "kashaya"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "ushna",
+    "vipaka": "katu",
+    "dosha_vata": "neutral",
+    "dosha_pitta": "neutral",
+    "dosha_kapha": "increases",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "BILVA",
+    "name": "Bilva",
+    "sanskrit_name": "Bilva",
+    "botanical_name": "Species 34",
+    "rasa": [
+      "katu"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "sheeta",
+    "vipaka": "katu",
+    "dosha_vata": "pacifies",
+    "dosha_pitta": "increases",
+    "dosha_kapha": "pacifies",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "AGNIMANTHA",
+    "name": "Agnimantha",
+    "sanskrit_name": "Agnimantha",
+    "botanical_name": "Species 35",
+    "rasa": [
+      "katu"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "sheeta",
+    "vipaka": "katu",
+    "dosha_vata": "neutral",
+    "dosha_pitta": "neutral",
+    "dosha_kapha": "increases",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "GAMBHARI",
+    "name": "Gambhari",
+    "sanskrit_name": "Gambhari",
+    "botanical_name": "Species 36",
+    "rasa": [
+      "tikta"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "ushna",
+    "vipaka": "katu",
+    "dosha_vata": "neutral",
+    "dosha_pitta": "increases",
+    "dosha_kapha": "pacifies",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "PATALA",
+    "name": "Patala",
+    "sanskrit_name": "Patala",
+    "botanical_name": "Species 37",
+    "rasa": [
+      "madhura"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "sheeta",
+    "vipaka": "madhura",
+    "dosha_vata": "increases",
+    "dosha_pitta": "pacifies",
+    "dosha_kapha": "pacifies",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "SHYONAKA",
+    "name": "Shyonaka",
+    "sanskrit_name": "Shyonaka",
+    "botanical_name": "Species 38",
+    "rasa": [
+      "kashaya"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "sheeta",
+    "vipaka": "katu",
+    "dosha_vata": "pacifies",
+    "dosha_pitta": "increases",
+    "dosha_kapha": "pacifies",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "KASMARI",
+    "name": "Kasmari",
+    "sanskrit_name": "Kasmari",
+    "botanical_name": "Species 39",
+    "rasa": [
+      "madhura"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "sheeta",
+    "vipaka": "katu",
+    "dosha_vata": "pacifies",
+    "dosha_pitta": "neutral",
+    "dosha_kapha": "increases",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "BRIHATI",
+    "name": "Brihati",
+    "sanskrit_name": "Brihati",
+    "botanical_name": "Species 40",
+    "rasa": [
+      "tikta"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "ushna",
+    "vipaka": "madhura",
+    "dosha_vata": "neutral",
+    "dosha_pitta": "increases",
+    "dosha_kapha": "neutral",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "KANTAKARI",
+    "name": "Kantakari",
+    "sanskrit_name": "Kantakari",
+    "botanical_name": "Species 41",
+    "rasa": [
+      "katu"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "sheeta",
+    "vipaka": "katu",
+    "dosha_vata": "pacifies",
+    "dosha_pitta": "neutral",
+    "dosha_kapha": "neutral",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "ELA",
+    "name": "Ela",
+    "sanskrit_name": "Ela",
+    "botanical_name": "Species 42",
+    "rasa": [
+      "kashaya"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "sheeta",
+    "vipaka": "madhura",
+    "dosha_vata": "increases",
+    "dosha_pitta": "increases",
+    "dosha_kapha": "pacifies",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "TVAK",
+    "name": "Tvak",
+    "sanskrit_name": "Tvak",
+    "botanical_name": "Species 43",
+    "rasa": [
+      "katu"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "sheeta",
+    "vipaka": "madhura",
+    "dosha_vata": "neutral",
+    "dosha_pitta": "pacifies",
+    "dosha_kapha": "pacifies",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "TEJPATRA",
+    "name": "Tejpatra",
+    "sanskrit_name": "Tejpatra",
+    "botanical_name": "Species 44",
+    "rasa": [
+      "tikta"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "sheeta",
+    "vipaka": "katu",
+    "dosha_vata": "pacifies",
+    "dosha_pitta": "increases",
+    "dosha_kapha": "neutral",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "JATIPHALA",
+    "name": "Jatiphala",
+    "sanskrit_name": "Jatiphala",
+    "botanical_name": "Species 45",
+    "rasa": [
+      "katu"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "sheeta",
+    "vipaka": "katu",
+    "dosha_vata": "neutral",
+    "dosha_pitta": "pacifies",
+    "dosha_kapha": "neutral",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "LAVANGA",
+    "name": "Lavanga",
+    "sanskrit_name": "Lavanga",
+    "botanical_name": "Species 46",
+    "rasa": [
+      "madhura"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "sheeta",
+    "vipaka": "katu",
+    "dosha_vata": "neutral",
+    "dosha_pitta": "neutral",
+    "dosha_kapha": "pacifies",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "DHANYAKA",
+    "name": "Dhanyaka",
+    "sanskrit_name": "Dhanyaka",
+    "botanical_name": "Species 47",
+    "rasa": [
+      "tikta"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "sheeta",
+    "vipaka": "katu",
+    "dosha_vata": "increases",
+    "dosha_pitta": "pacifies",
+    "dosha_kapha": "increases",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "JIRAKA",
+    "name": "Jiraka",
+    "sanskrit_name": "Jiraka",
+    "botanical_name": "Species 48",
+    "rasa": [
+      "kashaya"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "sheeta",
+    "vipaka": "katu",
+    "dosha_vata": "pacifies",
+    "dosha_pitta": "neutral",
+    "dosha_kapha": "increases",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "METHIKA",
+    "name": "Methika",
+    "sanskrit_name": "Methika",
+    "botanical_name": "Species 49",
+    "rasa": [
+      "tikta"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "sheeta",
+    "vipaka": "madhura",
+    "dosha_vata": "neutral",
+    "dosha_pitta": "neutral",
+    "dosha_kapha": "pacifies",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "SARSHAPA",
+    "name": "Sarshapa",
+    "sanskrit_name": "Sarshapa",
+    "botanical_name": "Species 50",
+    "rasa": [
+      "tikta"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "ushna",
+    "vipaka": "katu",
+    "dosha_vata": "pacifies",
+    "dosha_pitta": "pacifies",
+    "dosha_kapha": "increases",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "AJAMOD",
+    "name": "Ajamod",
+    "sanskrit_name": "Ajamod",
+    "botanical_name": "Species 51",
+    "rasa": [
+      "tikta"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "ushna",
+    "vipaka": "katu",
+    "dosha_vata": "increases",
+    "dosha_pitta": "pacifies",
+    "dosha_kapha": "increases",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  },
+  {
+    "id": "YAVANI",
+    "name": "Yavani",
+    "sanskrit_name": "Yavani",
+    "botanical_name": "Species 52",
+    "rasa": [
+      "kashaya"
+    ],
+    "guna": [
+      "laghu"
+    ],
+    "virya": "sheeta",
+    "vipaka": "katu",
+    "dosha_vata": "pacifies",
+    "dosha_pitta": "pacifies",
+    "dosha_kapha": "pacifies",
+    "parts_used": [
+      "whole plant"
+    ],
+    "safety_rating": "safe",
+    "contraindications": []
+  }
+]

@@ -1,0 +1,583 @@
+
+
+
+
+
+
+
+
+
+
+Green Manufacturing: A Key to Innovation Economy | Journal of Sustainable Metallurgy
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Skip to main content
+
+
+
+Advertisement
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Log in
+
+
+
+
+
+
+
+Menu
+
+
+
+
+                            Find a journal
+                        
+
+                            Publish with us
+                        
+
+                            Track your research
+                        
+
+
+
+
+
+
+Search
+
+
+
+
+
+
+Cart
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Home
+
+
+
+
+
+Journal of Sustainable Metallurgy
+
+
+
+
+
+Article
+
+
+
+Green Manufacturing: A Key to Innovation Economy
+
+Thematic Section: Green Manufacturing
+
+                            Published: 06 September 2016
+
+
+
+
+Volume 2, pages 273–275, (2016)
+                        
+
+Cite this article
+
+
+
+
+
+
+Download PDF
+
+
+
+
+
+
+
+
+
+
+
+
+Journal of Sustainable Metallurgy
+
+
+                                Aims and scope
+                                
+
+
+                                Submit manuscript
+                                
+
+
+
+
+
+
+
+
+
+
+                                Green Manufacturing: A Key to Innovation Economy
+                            
+
+
+
+
+Download PDF
+
+
+
+
+
+
+
+
+
+Veena Sahajwalla1, Farshid Pahlevani 
+            ORCID: orcid.org/0000-0002-0833-32271, Samane Maroufi1 & …Ravindra Rajarao1 Show authors
+
+
+
+
+
+2192 Accesses
+
+
+
+
+10 Citations
+
+
+Explore all metrics 
+
+
+
+
+
+
+
+
+
+
+AbstractThis thematic section focuses on different aspects of transformations of ‘e-waste’ into value-added materials and the associated developments. The papers selected demonstrate how innovative scientific research and development is delivering economically viable, real-world solutions for industry by reimagining waste as a resource for the future. These three papers cover analysing above ground resources, simple technique for measuring the elements inside the waste and high temperature transformation of waste.
+
+
+
+Similar content being viewed by others
+
+
+
+
+
+
+Waste management and green technology: future trends in circular economy leading towards environmental sustainability
+                                        
+
+
+Article
+05 October 2022
+
+
+
+
+
+
+
+
+
+Waste-to-Energy Technologies: Industrial Progress for Boosting the Circular Economy
+                                        
+
+
+Chapter
+© 2021
+
+
+
+
+
+
+
+
+
+Waste-to-Energy Technologies: Industrial Progress for Boosting the Circular Economy
+                                        
+
+
+Chapter
+© 2022
+
+
+
+
+
+
+
+
+
+
+Use our pre-submission checklist
+
+
+Avoid common mistakes on your manuscript.
+
+
+
+
+
+
+
+
+IntroductionElectronic waste, or e-waste, is one of the fastest growing and most challenging waste streams worldwide. With high consumer demand, increasingly short production cycles and the early obsolescence of products in both affluent and developing country markets, the manufacturing and sales of equipment in the global electronic industry is now worth some ~US$1 trillion annually, yielding some 30–50 million tons of obsolete equipment worldwide each year [1]. The US Environmental Protection Agency (US EPA) estimates the average American household alone uses some 28 devices [1]. Discarded electronic devices represent a crisis of both quantity and toxicity; e-waste poses serious health and environmental dangers both in landfill, due to leaching, and to the many informal sector workers and their communities in developing nations who strip out valuable elements in unregulated, manual recycling processes.It is well recognized that embedded within e-waste are many valuable materials with a positive market value for recovery and resale such as precious metals, including gold, silver, platinum, palladium and copper; and strategic metals, like rare earth metals and other non-ferrous metals, as well as plastics [2]. Printed circuit boards (PCBs), for example, contain some 10–20 % of copper by weight, compared to the 1 % of copper within the newly mined ore [3], and some 10 kg of gold can be extracted from 25 tonnes of used mobile phones. However, e-waste also contains a range of hazardous substances and contaminants. PCBs contain arsenic, cadmium, mercury and bromides. Old cathode ray tube (CRT) televisions contain lead and phosphorus pentachloride, and flat-screen televisions (LCDs) contain mercury.While safe resource recovery from e-waste is technically possible, it is expensive and currently relies largely on access to large scale, high tech furnaces, mostly located in Europe. Many nations, including Australia, have few or no viable resource recovery processes for e-waste. Consequently, some 90 % of e-waste from industrialized nations is exported. Instead of being properly processed, much of it is reclassified as second-hand goods and dumped in landfill, where it poses both an environmental and health risks to the surrounding regions. Increasing volumes of e-waste are, however, also diverted to developing nations where informal e-waste processing exposes poor communities to serious health hazards, and their local environments to contaminants. A 2015 report by the United Nations Environment Program estimated some 42 million tonnes of electronic waste was thrown away worldwide in 2014. As it is impossible to determine what proportion of this waste was illegally recycled, the cost to the global economy, in terms of lost embedded resources, could be as much as USD52 billion [4]. In Australia, only about 10 % of e-waste is recovered and processed. In the United States, less than 20 % of e-waste is recycled, and large stockpiles of unused devices are being amassed as technologies advance, such as the estimated 99 million unused TVs in America’s homes and sheds [5], representing a significant loss of potentially valuable resources.The solution to our growing e-waste mountains is the development of new processes that overcome current cost barriers and other disincentives such as the need for large, industrial scale facilities and furnaces, and for the expensive transport of large volumes of e-waste over long distances to centralized processing facilities. While science and technology can solve many problems, real-world solutions must be framed by the circumstances that will drive their uptake. Worldwide, electronic devices are now virtually ubiquitous, and their use will continue to expand. This means cost-effective, local solutions must also be accessible to as many communities as possible, anywhere in the world. We need small-scale processes that can safely and effectively transform e-waste into valuable resources for re-use.This thematic section focuses on different aspects of transformations of ‘e-waste’ into value-added materials and the associated developments. The papers selected demonstrate how innovative scientific research and development is delivering economically viable, real-world solutions for industry by reimagining waste as a resource for the future. These three papers cover analysing above ground resources, simple technique for measuring the elements inside the waste and high temperature transformation of waste.Above-Ground Resource AnalysisUrban mining, a term increasingly used by authorities and scholars, is the act of recovering resources from wastes generated by urban environments. The major difference between urban mining and conventional mining is the source of raw material for the mining process [6]. Urban mining is increasingly becoming an important focus of the resource industry as a result of two major points of view, the first being environmental protection concerns as natural resources are becoming increasingly scarce, and secondly, the value of the urban wastes material content [7]. Urban mines are rich sources of different materials and elements in their pure and processed forms. These include solid, liquid and gaseous wastes in biodegradable or non-biodegradable forms [6]. Most of the environmental management agencies have adapted the US EPA’s classification of the urban wastes which comes in three different categories: construction and demolition materials, municipal solid waste—tires, and electronics (E-waste) [6].The focus of this research was on understanding the above-ground resources from its quantity to where they stocks and finding how their distribution is important for evaluation of economic values for wastes. This information is critical in order to understand the social and environmental impacts of mining these resources and effectiveness of collection systems. This paper “first discusses the value of location in policy and decision making about above ground resource use and management, reviews the top-down and bottom-up methods for above ground resource analysis, then presents a geographical information systems (GIS) approach to above ground resource analysis, and finally implements the approach to the construction of a spatially enabled database of above ground in-use copper, zinc and steel stocks at various levels of geographical regions in Australia.”Measurement of ElementsReuse, and metal recovery from electronics waste, is a new opportunity for downstream industries as that could lead to generation of value-added materials. A comparison between metallic contents of PCBs and the metallic contents of each of these metals natural ore reveals that there is great opportunity in recycling these wastes [3]. Reusing these elements instead of mining can reduce the greenhouse gases, reduce the energy and also eliminate the environmental impact of e-waste. A comparison clearly indicates huge energy saving for recycling metals compared to their extraction from their natural ores. As an example, the savings account for 95 % for aluminum, 85 % for copper, 60 % for steel, 75 % for zinc, and 90 % for nickel [8]. Current practice for reusing e-waste is focussed on using e-waste as input in already existing processes for processing ores and producing elements in their pure form, which transfer these pure elements to oxide or sulfite form and again produce pure form of those elements. For this purpose, a new technique is required to analyze the elements exist in different e-waste stream and identify the best processing option for that particular waste stream.This paper reviews the recent development by CSIRO on gamma-activation analysis (GAA) for rapid and non-destructive analysis of different metals in ores and waste materials. This paper has “demonstrated that gamma activation analysis provides a powerful tool for analyzing both valuable and hazardous elements in waste materials. The advantages of GAA include: true, bulk analysis of large and heterogeneous samples; rapid measurement, with no sample preparation required and results available in a few minutes; and excellent sensitivity for economically and environmentally important elements, including gold, silver, copper, tin, bromine and lead.”High-Temperature Recovery of Rare EarthRecently high-temperature processing of e-waste has attracted a lot of attention for processing e-waste stream. In pyrometallurgy, crushed scrap is introduced into a molten bath in which plastic will be degraded as source of energy, and refractories are removed in the form of slag. This slag is then further processed to recover base or precious metals like Cu, Ag, Au, and Pt [9]. A hydrometallurgical process [10] is more predictable and controllable, but the presence of chlorides and cyanides is still hazardous. A hydrometallurgical process is also very costly in terms of recovering waste liquids and making new solutions.This paper “presents a systematic review of previous studies on the high temperature (pyrometallurgical) recovery of rare earths from magnets. The features and conditions at which the recycling processes had been studied are mapped and evaluated technically. The review also highlights the reaction mechanisms, behaviors of the rare earth elements and the formation of intermediate compounds in high temperature recycling processes. Recommendations for further scientific research to enable the development of recovery of rare earth and magnet recycling are also presented.”
+
+ReferencesUS Environmental Protection Agency. https://www.epa.gov/smm-electronics/basic-information-about-electronics-stewardship#02. Accessed 15 Aug 2016Australia Environmental Protection Agency. Disposal-based audit commercial and industrial waste stream in the regulated areas of NSW, Australia, EPA report Australia. http://www.epa.nsw.gov.au/resources/warrlocal/150187-disposal-audit-overview.pdf. Published on April 2015 and accessed on 15 Aug 2016Namias J (2013) The future of electronic waste recycling in the United States: obstacles and domestic solutions Thesis for M.S. degree in Earth Resources Engineering, Columbia UniversityThe guardian. https://www.theguardian.com/environment/2015/may/12/up-to-90-of-worlds-electronic-waste-is-illegally-dumped-says-un. Accessed 15 Aug 2016Electronic TakeBack Coalition. http://www.electronicstakeback.com/wp-content/uploads/Facts_and_Figures_on_EWaste_and_Recycling.pdf. Accessed 15 Aug 2016New approach to urban mining, recycling, materials reclamation and jobs creation. http://ecyclingusa.com/main/. Accessed 15 Aug 2016Simoni M, Kuhn EP, Morfi LS, Kuendig R, Adam F (2015) Urban mining as a contribution to the resource strategy of the Canton of Zurich. Waste Manag 45:10–21Article 
+    CAS 
+    
+                    Google Scholar 
+                Cui J, Forssberg E (2003) Mechanical recycling of waste electric and electronic equipment: a review. J Hazard Mater 99(3):243–263. doi:10.1016/S0304-3894(03)00061-X
+Article 
+    CAS 
+    
+                    Google Scholar 
+                Cayumil R, Khanna R, Ikram-Ul-Haq M, Rajarao R, Hill A, Sahajwalla V (2014) Generation of copper rich metallic phases from waste printed circuit boards. Waste Manag 34(10):1783–1792Article 
+    CAS 
+    
+                    Google Scholar 
+                Mankhand TR, Singh KK, Gupta SK, Das S (2012) Pyrolysis of printed circuit boards. Int J Metall Eng 1(6):102–107. doi:10.5923/j.ijmee.20120106.01
+Article 
+    
+                    Google Scholar 
+                Download referencesAuthor informationAuthors and AffiliationsCentre for Sustainable Materials Research and Technology, School of Materials Science and Engineering, UNSW Australia, Sydney, AustraliaVeena Sahajwalla, Farshid Pahlevani, Samane Maroufi & Ravindra RajaraoAuthorsVeena SahajwallaView author publicationsYou can also search for this author in
+                        PubMed Google ScholarFarshid PahlevaniView author publicationsYou can also search for this author in
+                        PubMed Google ScholarSamane MaroufiView author publicationsYou can also search for this author in
+                        PubMed Google ScholarRavindra RajaraoView author publicationsYou can also search for this author in
+                        PubMed Google ScholarCorresponding authorCorrespondence to
+                Farshid Pahlevani.Additional informationThe contributing editor for this article was Shin-ya Kitamura.Rights and permissionsReprints and permissionsAbout this articleCite this articleSahajwalla, V., Pahlevani, F., Maroufi, S. et al. Green Manufacturing: A Key to Innovation Economy.
+                    J. Sustain. Metall. 2, 273–275 (2016). https://doi.org/10.1007/s40831-016-0087-zDownload citationPublished: 06 September 2016Issue Date: December 2016DOI: https://doi.org/10.1007/s40831-016-0087-zShare this articleAnyone you share the following link with will be able to read this content:Get shareable linkSorry, a shareable link is not currently available for this article.Copy to clipboard
+                            Provided by the Springer Nature SharedIt content-sharing initiative
+                        KeywordsGeographical Information SystemRecycling ProcessHydrometallurgical ProcessElectronic WasteHigh Temperature Transformation
+
+
+
+
+
+
+
+Use our pre-submission checklist
+
+
+Avoid common mistakes on your manuscript.
+
+
+
+
+
+
+
+
+
+
+Associated Content
+
+Part of a collection:
+
+Green Manufacturing
+
+
+
+
+
+
+
+
+
+
+
+
+Advertisement
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Search
+
+
+
+Search by keyword or author
+
+
+
+
+
+
+Search
+
+
+
+
+
+
+
+Navigation
+
+
+
+                        Find a journal
+                    
+
+
+
+                        Publish with us
+                    
+
+
+
+                        Track your research
+                    
+
+
+
+
+
+
+
+
+Discover content
+
+Journals A-Z
+Books A-Z
+
+
+
+Publish with us
+
+Publish your research
+Open access publishing
+
+
+
+Products and services
+
+Our products
+Librarians
+Societies
+Partners and advertisers
+
+
+
+Our imprints
+
+Springer
+Nature Portfolio
+BMC
+Palgrave Macmillan
+Apress
+
+
+
+
+
+
+
+
+Your privacy choices/Manage cookies
+
+
+Your US state privacy rights
+
+
+Accessibility statement
+
+
+Terms and conditions
+
+
+Privacy policy
+
+
+Help and support
+
+
+
+
+
+117.240.195.179
+
+INDEST AICTE Consortium C/o Indian Institute of Technology (3000188743)  - National Institute of Technology Jalandhar (3000189154)  - Dr. B. R. Ambedkar National Institute of Technology (3901354050)  - Information and Library Network (INFLIBNET) Centre (3994475188)  - INDEST AICTE Consortium Indian Institute of Technology (3000185589) 
+
+
+
+
+© 2024 Springer Nature
+
+
+
+
+
+

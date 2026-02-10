@@ -1,0 +1,3848 @@
+
+
+
+
+
+
+
+
+Nutrients | Free Full-Text | Curcumin in Metabolic Health and Disease
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Next Article in Journal
+Protective Effect of Lactiplantibacillus plantarum 1201 Combined with Galactooligosaccharide on Carbon Tetrachloride-Induced Acute Liver Injury in Mice
+
+
+
+
+
+
+
+Previous Article in Journal
+Mindful Eating Proficiency and Healthy Eating Literacy among Japanese Mothers: Associations with Their Own and Their Children’s Eating Behavior
+Previous Article in Special Issue
+Body Composition and Its Impact on the Hormonal Disturbances in Women with Polycystic Ovary Syndrome
+
+
+
+
+
+
+
+
+Journals
+
+
+
+
+Active Journals
+Find a Journal
+Proceedings Series
+
+
+
+
+
+Topics
+
+
+
+Information
+
+
+
+
+For Authors
+For Reviewers
+For Editors
+For Librarians
+For Publishers
+For Societies
+For Conference Organizers
+
+
+Open Access Policy
+Institutional Open Access Program
+Special Issues Guidelines
+Editorial Process
+Research and Publication Ethics
+Article Processing Charges
+Awards
+Testimonials
+
+
+
+
+
+Author Services
+
+
+
+Initiatives
+
+
+
+
+Sciforum
+MDPI Books
+Preprints.org
+Scilit
+SciProfiles
+Encyclopedia
+JAMS
+Proceedings Series
+
+
+
+
+
+
+About
+
+
+
+
+Overview
+Contact
+Careers
+News
+Press
+Blog
+
+
+
+
+
+
+Sign In / Sign Up
+
+
+
+
+
+Notice
+
+
+
+
+
+You can make submissions to other journals
+here.
+
+
+
+
+clear
+
+
+
+
+
+Notice
+
+You are accessing a machine-readable page. In order to be human-readable, please install an RSS reader.
+
+
+
+
+
+Continue
+Cancel
+
+
+
+clear
+
+
+
+
+All articles published by MDPI are made immediately available worldwide under an open access license. No special
+permission is required to reuse all or part of the article published by MDPI, including figures and tables. For
+articles published under an open access Creative Common CC BY license, any part of the article may be reused without
+permission provided that the original article is clearly cited. For more information, please refer to
+https://www.mdpi.com/openaccess.
+
+
+
+
+Feature papers represent the most advanced research with significant potential for high impact in the field. A Feature
+Paper should be a substantial original Article that involves several techniques or approaches, provides an outlook for
+future research directions and describes possible research applications.
+
+
+Feature papers are submitted upon individual invitation or recommendation by the scientific editors and must receive
+positive feedback from the reviewers.
+
+
+
+
+Editor’s Choice articles are based on recommendations by the scientific editors of MDPI journals from around the world.
+Editors select a small number of articles recently published in the journal that they believe will be particularly
+interesting to readers, or important in the respective research area. The aim is to provide a snapshot of some of the
+most exciting work published in the various research areas of the journal.
+
+
+
+
+
+
+
+
+Original Submission Date Received: .
+
+
+
+
+
+                        You seem to have javascript disabled. Please note that many of the page functionalities won't work as expected without javascript enabled.
+                    
+
+
+
+
+
+
+
+
+
+
+
+
+clear
+
+
+zoom_out_map
+
+
+search
+
+
+menu
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Journals
+
+
+
+
+
+
+
+Active Journals
+
+
+
+
+Find a Journal
+
+
+
+
+Proceedings Series
+
+
+
+
+
+
+
+
+
+Topics
+
+
+Information
+
+
+
+
+
+
+For Authors
+
+
+For Reviewers
+
+
+For Editors
+
+
+For Librarians
+
+
+For Publishers
+
+
+For Societies
+
+
+For Conference Organizers
+
+
+
+
+
+
+Open Access Policy
+
+
+Institutional Open Access Program
+
+
+Special Issues Guidelines
+
+
+Editorial Process
+
+
+Research and Publication Ethics
+
+
+Article Processing Charges
+
+
+Awards
+
+
+Testimonials
+
+
+
+
+
+
+
+
+Author Services
+
+
+Initiatives
+
+
+
+
+
+
+
+Sciforum
+
+
+
+
+MDPI Books
+
+
+
+
+Preprints.org
+
+
+
+
+Scilit
+
+
+
+
+SciProfiles
+
+
+
+
+Encyclopedia
+
+
+
+
+JAMS
+
+
+
+
+Proceedings Series
+
+
+
+
+
+
+
+
+
+About
+
+
+
+
+
+
+
+Overview
+
+
+
+
+Contact
+
+
+
+
+Careers
+
+
+
+
+News
+
+
+
+
+Press
+
+
+
+
+Blog
+
+
+
+
+
+
+
+
+
+
+
+
+Sign In / Sign Up
+Submit
+
+
+
+
+ 
+
+
+
+
+
+ 
+
+Search for Articles:
+
+
+
+
+Title / Keyword
+
+
+
+
+
+Author / Affiliation / Email
+
+
+
+
+
+Journal
+
+
+All Journals
+
+Acoustics
+
+
+Acta Microbiologica Hellenica (AMH)
+
+
+Actuators
+
+
+Administrative Sciences
+
+
+Adolescents
+
+
+Advances in Respiratory Medicine (ARM)
+
+
+Aerobiology
+
+
+Aerospace
+
+
+Agriculture
+
+
+AgriEngineering
+
+
+Agrochemicals
+
+
+Agronomy
+
+
+AI
+
+
+Air
+
+
+Algorithms
+
+
+Allergies
+
+
+Alloys
+
+
+Analytica
+
+
+Analytics
+
+
+Anatomia
+
+
+Anesthesia Research
+
+
+Animals
+
+
+Antibiotics
+
+
+Antibodies
+
+
+Antioxidants
+
+
+Applied Biosciences
+
+
+Applied Mechanics
+
+
+Applied Microbiology
+
+
+Applied Nano
+
+
+Applied Sciences
+
+
+Applied System Innovation (ASI)
+
+
+AppliedChem
+
+
+AppliedMath
+
+
+Aquaculture Journal
+
+
+Architecture
+
+
+Arthropoda
+
+
+Arts
+
+
+Astronomy
+
+
+Atmosphere
+
+
+Atoms
+
+
+Audiology Research
+
+
+Automation
+
+
+Axioms
+
+
+Bacteria
+
+
+Batteries
+
+
+Behavioral Sciences
+
+
+Beverages
+
+
+Big Data and Cognitive Computing (BDCC)
+
+
+BioChem
+
+
+Bioengineering
+
+
+Biologics
+
+
+Biology
+
+
+Biology and Life Sciences Forum
+
+
+Biomass
+
+
+Biomechanics
+
+
+BioMed
+
+
+Biomedicines
+
+
+BioMedInformatics
+
+
+Biomimetics
+
+
+Biomolecules
+
+
+Biophysica
+
+
+Biosensors
+
+
+BioTech
+
+
+Birds
+
+
+Blockchains
+
+
+Brain Sciences
+
+
+Buildings
+
+
+Businesses
+
+
+C
+
+
+Cancers
+
+
+Cardiogenetics
+
+
+Catalysts
+
+
+Cells
+
+
+Ceramics
+
+
+Challenges
+
+
+ChemEngineering
+
+
+Chemistry
+
+
+Chemistry Proceedings
+
+
+Chemosensors
+
+
+Children
+
+
+Chips
+
+
+CivilEng
+
+
+Clean Technologies (Clean Technol.)
+
+
+Climate
+
+
+Clinical and Translational Neuroscience (CTN)
+
+
+Clinics and Practice
+
+
+Clocks & Sleep
+
+
+Coasts
+
+
+Coatings
+
+
+Colloids and Interfaces
+
+
+Colorants
+
+
+Commodities
+
+
+Complications
+
+
+Compounds
+
+
+Computation
+
+
+Computer Sciences & Mathematics Forum
+
+
+Computers
+
+
+Condensed Matter
+
+
+Conservation
+
+
+Construction Materials
+
+
+Corrosion and Materials Degradation (CMD)
+
+
+Cosmetics
+
+
+COVID
+
+
+Crops
+
+
+Cryptography
+
+
+Crystals
+
+
+Current Issues in Molecular Biology (CIMB)
+
+
+Current Oncology
+
+
+Dairy
+
+
+Data
+
+
+Dentistry Journal
+
+
+Dermato
+
+
+Dermatopathology
+
+
+Designs
+
+
+Diabetology
+
+
+Diagnostics
+
+
+Dietetics
+
+
+Digital
+
+
+Disabilities
+
+
+Diseases
+
+
+Diversity
+
+
+DNA
+
+
+Drones
+
+
+Drugs and Drug Candidates (DDC)
+
+
+Dynamics
+
+
+Earth
+
+
+Ecologies
+
+
+Econometrics
+
+
+Economies
+
+
+Education Sciences
+
+
+Electricity
+
+
+Electrochem
+
+
+Electronic Materials
+
+
+Electronics
+
+
+Emergency Care and Medicine
+
+
+Encyclopedia
+
+
+Endocrines
+
+
+Energies
+
+
+Eng
+
+
+Engineering Proceedings
+
+
+Entropy
+
+
+Environmental Sciences Proceedings
+
+
+Environments
+
+
+Epidemiologia
+
+
+Epigenomes
+
+
+European Burn Journal (EBJ)
+
+
+European Journal of Investigation in Health, Psychology and Education (EJIHPE)
+
+
+Fermentation
+
+
+Fibers
+
+
+FinTech
+
+
+Fire
+
+
+Fishes
+
+
+Fluids
+
+
+Foods
+
+
+Forecasting
+
+
+Forensic Sciences
+
+
+Forests
+
+
+Fossil Studies
+
+
+Foundations
+
+
+Fractal and Fractional (Fractal Fract)
+
+
+Fuels
+
+
+Future
+
+
+Future Internet
+
+
+Future Pharmacology
+
+
+Future Transportation
+
+
+Galaxies
+
+
+Games
+
+
+Gases
+
+
+Gastroenterology Insights
+
+
+Gastrointestinal Disorders
+
+
+Gastronomy
+
+
+Gels
+
+
+Genealogy
+
+
+Genes
+
+
+Geographies
+
+
+GeoHazards
+
+
+Geomatics
+
+
+Geometry
+
+
+Geosciences
+
+
+Geotechnics
+
+
+Geriatrics
+
+
+Glacies
+
+
+Gout, Urate, and Crystal Deposition Disease (GUCDD)
+
+
+Grasses
+
+
+Hardware
+
+
+Healthcare
+
+
+Hearts
+
+
+Hemato
+
+
+Hematology Reports
+
+
+Heritage
+
+
+Histories
+
+
+Horticulturae
+
+
+Hospitals
+
+
+Humanities
+
+
+Humans
+
+
+Hydrobiology
+
+
+Hydrogen
+
+
+Hydrology
+
+
+Hygiene
+
+
+Immuno
+
+
+Infectious Disease Reports
+
+
+Informatics
+
+
+Information
+
+
+Infrastructures
+
+
+Inorganics
+
+
+Insects
+
+
+Instruments
+
+
+International Journal of Environmental Research and Public Health (IJERPH)
+
+
+International Journal of Financial Studies (IJFS)
+
+
+International Journal of Molecular Sciences (IJMS)
+
+
+International Journal of Neonatal Screening (IJNS)
+
+
+International Journal of Plant Biology (IJPB)
+
+
+International Journal of Topology
+
+
+International Journal of Translational Medicine (IJTM)
+
+
+International Journal of Turbomachinery, Propulsion and Power (IJTPP)
+
+
+International Medical Education (IME)
+
+
+Inventions
+
+
+IoT
+
+
+ISPRS International Journal of Geo-Information (IJGI)
+
+
+J
+
+
+Journal of Ageing and Longevity (JAL)
+
+
+Journal of Cardiovascular Development and Disease (JCDD)
+
+
+Journal of Clinical & Translational Ophthalmology (JCTO)
+
+
+Journal of Clinical Medicine (JCM)
+
+
+Journal of Composites Science (J. Compos. Sci.)
+
+
+Journal of Cybersecurity and Privacy (JCP)
+
+
+Journal of Developmental Biology (JDB)
+
+
+Journal of Experimental and Theoretical Analyses (JETA)
+
+
+Journal of Functional Biomaterials (JFB)
+
+
+Journal of Functional Morphology and Kinesiology (JFMK)
+
+
+Journal of Fungi (JoF)
+
+
+Journal of Imaging (J. Imaging)
+
+
+Journal of Intelligence (J. Intell.)
+
+
+Journal of Low Power Electronics and Applications (JLPEA)
+
+
+Journal of Manufacturing and Materials Processing (JMMP)
+
+
+Journal of Marine Science and Engineering (JMSE)
+
+
+Journal of Market Access & Health Policy (JMAHP)
+
+
+Journal of Molecular Pathology (JMP)
+
+
+Journal of Nanotheranostics (JNT)
+
+
+Journal of Nuclear Engineering (JNE)
+
+
+Journal of Otorhinolaryngology, Hearing and Balance Medicine (JOHBM)
+
+
+Journal of Personalized Medicine (JPM)
+
+
+Journal of Pharmaceutical and BioTech Industry (JPBI)
+
+
+Journal of Respiration (JoR)
+
+
+Journal of Risk and Financial Management (JRFM)
+
+
+Journal of Sensor and Actuator Networks (JSAN)
+
+
+Journal of Theoretical and Applied Electronic Commerce Research (JTAER)
+
+
+Journal of Vascular Diseases (JVD)
+
+
+Journal of Xenobiotics (JoX)
+
+
+Journal of Zoological and Botanical Gardens (JZBG)
+
+
+Journalism and Media
+
+
+Kidney and Dialysis
+
+
+Kinases and Phosphatases
+
+
+Knowledge
+
+
+Laboratories
+
+
+Land
+
+
+Languages
+
+
+Laws
+
+
+Life
+
+
+Limnological Review
+
+
+Lipidology
+
+
+Liquids
+
+
+Literature
+
+
+Livers
+
+
+Logics
+
+
+Logistics
+
+
+Lubricants
+
+
+Lymphatics
+
+
+Machine Learning and Knowledge Extraction (MAKE)
+
+
+Machines
+
+
+Macromol
+
+
+Magnetism
+
+
+Magnetochemistry
+
+
+Marine Drugs
+
+
+Materials
+
+
+Materials Proceedings
+
+
+Mathematical and Computational Applications (MCA)
+
+
+Mathematics
+
+
+Medical Sciences
+
+
+Medical Sciences Forum
+
+
+Medicina
+
+
+Medicines
+
+
+Membranes
+
+
+Merits
+
+
+Metabolites
+
+
+Metals
+
+
+Meteorology
+
+
+Methane
+
+
+Methods and Protocols (MPs)
+
+
+Metrology
+
+
+Micro
+
+
+Microbiology Research
+
+
+Micromachines
+
+
+Microorganisms
+
+
+Microplastics
+
+
+Minerals
+
+
+Mining
+
+
+Modelling
+
+
+Molbank
+
+
+Molecules
+
+
+Multimodal Technologies and Interaction (MTI)
+
+
+Muscles
+
+
+Nanoenergy Advances
+
+
+Nanomanufacturing
+
+
+Nanomaterials
+
+
+NDT
+
+
+Network
+
+
+Neuroglia
+
+
+Neurology International
+
+
+NeuroSci
+
+
+Nitrogen
+
+
+Non-Coding RNA (ncRNA)
+
+
+Nursing Reports
+
+
+Nutraceuticals
+
+
+Nutrients
+
+
+Obesities
+
+
+Oceans
+
+
+Onco
+
+
+Optics
+
+
+Oral
+
+
+Organics
+
+
+Organoids
+
+
+Osteology
+
+
+Oxygen
+
+
+Parasitologia
+
+
+Particles
+
+
+Pathogens
+
+
+Pathophysiology
+
+
+Pediatric Reports
+
+
+Pets
+
+
+Pharmaceuticals
+
+
+Pharmaceutics
+
+
+Pharmacoepidemiology
+
+
+Pharmacy
+
+
+Philosophies
+
+
+Photochem
+
+
+Photonics
+
+
+Phycology
+
+
+Physchem
+
+
+Physical Sciences Forum
+
+
+Physics
+
+
+Physiologia
+
+
+Plants
+
+
+Plasma
+
+
+Platforms
+
+
+Pollutants
+
+
+Polymers
+
+
+Polysaccharides
+
+
+Poultry
+
+
+Powders
+
+
+Proceedings
+
+
+Processes
+
+
+Prosthesis
+
+
+Proteomes
+
+
+Psychiatry International
+
+
+Psychoactives
+
+
+Psychology International
+
+
+Publications
+
+
+Quantum Beam Science (QuBS)
+
+
+Quantum Reports
+
+
+Quaternary
+
+
+Radiation
+
+
+Reactions
+
+
+Real Estate
+
+
+Receptors
+
+
+Recycling
+
+
+Religions
+
+
+Remote Sensing
+
+
+Reports
+
+
+Reproductive Medicine (Reprod. Med.)
+
+
+Resources
+
+
+Rheumato
+
+
+Risks
+
+
+Robotics
+
+
+Ruminants
+
+
+Safety
+
+
+Sci
+
+
+Scientia Pharmaceutica (Sci. Pharm.)
+
+
+Sclerosis
+
+
+Seeds
+
+
+Sensors
+
+
+Separations
+
+
+Sexes
+
+
+Signals
+
+
+Sinusitis
+
+
+Smart Cities
+
+
+Social Sciences
+
+
+Société Internationale d’Urologie Journal (SIUJ)
+
+
+Societies
+
+
+Software
+
+
+Soil Systems
+
+
+Solar
+
+
+Solids
+
+
+Spectroscopy Journal
+
+
+Sports
+
+
+Standards
+
+
+Stats
+
+
+Stresses
+
+
+Surfaces
+
+
+Surgeries
+
+
+Surgical Techniques Development
+
+
+Sustainability
+
+
+Sustainable Chemistry
+
+
+Symmetry
+
+
+SynBio
+
+
+Systems
+
+
+Targets
+
+
+Taxonomy
+
+
+Technologies
+
+
+Telecom
+
+
+Textiles
+
+
+Thalassemia Reports
+
+
+Therapeutics
+
+
+Thermo
+
+
+Time and Space
+
+
+Tomography
+
+
+Tourism and Hospitality
+
+
+Toxics
+
+
+Toxins
+
+
+Transplantology
+
+
+Trauma Care
+
+
+Trends in Higher Education
+
+
+Tropical Medicine and Infectious Disease (TropicalMed)
+
+
+Universe
+
+
+Urban Science
+
+
+Uro
+
+
+Vaccines
+
+
+Vehicles
+
+
+Venereology
+
+
+Veterinary Sciences
+
+
+Vibration
+
+
+Virtual Worlds
+
+
+Viruses
+
+
+Vision
+
+
+Waste
+
+
+Water
+
+
+Wind
+
+
+Women
+
+
+World
+
+
+World Electric Vehicle Journal (WEVJ)
+
+
+Youth
+
+
+Zoonotic Diseases
+
+
+
+
+
+Article Type
+
+
+All Article Types
+Article
+Review
+Communication
+Editorial
+Abstract
+Book Review
+Brief Report
+Case Report
+Comment
+Commentary
+Concept Paper
+Conference Report
+Correction
+Creative
+Data Descriptor
+Discussion
+Entry
+Essay
+Expression of Concern
+Extended Abstract
+Guidelines
+Hypothesis
+Interesting Images
+Letter
+New Book Received
+Obituary
+Opinion
+Perspective
+Proceeding Paper
+Project Report
+Protocol
+Registered Report
+Reply
+Retraction
+Short Note
+Study Protocol
+Systematic Review
+Technical Note
+Tutorial
+Viewpoint
+
+
+
+ 
+
+
+
+ 
+Advanced Search
+
+
+
+
+
+ 
+
+
+Section
+
+
+
+
+
+
+
+Special Issue
+
+
+
+
+
+
+Volume
+
+
+
+Issue
+
+
+
+Number
+
+
+
+Page
+
+
+
+
+
+
+
+
+
+
+ 
+
+Logical OperatorOperator
+
+AND
+OR
+
+
+
+Search Text
+
+
+
+Search Type
+
+All fields
+Title
+Abstract
+Keywords
+Authors
+Affiliations
+Doi
+Full Text
+References
+
+
+
+ 
+
+
+add_circle_outline
+
+
+
+
+remove_circle_outline
+
+
+
+
+ 
+
+
+
+
+
+
+
+ 
+
+
+Journals
+
+
+Nutrients
+
+
+Volume 13
+
+
+Issue 12
+
+
+10.3390/nu13124440
+
+
+
+
+
+
+
+
+
+
+
+
+Submit to this Journal
+
+
+Review for this Journal
+
+
+Propose a Special Issue
+
+
+
+
+►
+▼
+Article Menu
+
+
+
+
+Article Menu
+
+
+
+Academic Editor
+
+
+
+
+
+Roberta Masella
+
+
+
+
+
+
+Subscribe SciFeed
+
+
+Recommended Articles
+
+
+Related Info Links
+
+
+
+PubMed/Medline
+
+
+Google Scholar
+
+
+
+
+
+More by Authors Links
+
+
+
+on DOAJ
+
+
+
+
+Jabczyk, M.
+
+
+
+Nowak, J.
+
+
+
+Hudzik, B.
+
+
+
+Zubelewicz-Szkodzińska, B.
+
+
+
+
+
+on Google Scholar
+
+
+
+
+Jabczyk, M.
+
+
+
+Nowak, J.
+
+
+
+Hudzik, B.
+
+
+
+Zubelewicz-Szkodzińska, B.
+
+
+
+
+
+on PubMed
+
+
+
+
+Jabczyk, M.
+
+
+
+Nowak, J.
+
+
+
+Hudzik, B.
+
+
+
+Zubelewicz-Szkodzińska, B.
+
+
+
+
+
+
+
+
+
+/ajax/scifeed/subscribe
+
+
+
+
+
+
+
+Article Views
+
+
+
+
+
+
+
+Citations
+-
+
+
+
+
+
+
+
+
+
+Table of Contents
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Altmetric
+
+
+share
+Share
+
+
+announcement
+Help
+
+
+format_quote
+Cite
+
+
+question_answer
+Discuss in SciProfiles
+
+
+thumb_up
+
+...
+
+Endorse
+
+
+textsms
+
+...
+
+Comment
+
+
+
+
+
+Need Help?
+
+
+Support
+
+Find support for a specific problem in the support section of our website.
+
+
+Get Support
+
+
+
+Feedback
+
+Please let us know what you think of our products and services.
+
+
+Give Feedback
+
+
+
+Information
+
+Visit our dedicated information section to learn more about MDPI.
+
+
+Get Information
+
+
+
+
+clear
+
+
+
+
+
+
+
+JSmol Viewer
+
+
+
+
+
+
+
+clear
+
+
+
+
+
+
+
+
+first_page
+
+
+
+Download PDF
+
+
+settings
+
+
+Order Article Reprints
+
+
+
+
+
+
+
+Font Type:
+
+
+Arial
+Georgia
+Verdana
+
+
+
+
+
+Font Size:
+
+Aa
+Aa
+Aa
+
+
+
+
+
+
+
+Line Spacing:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Column Width:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Background:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Open AccessReview
+
+Curcumin in Metabolic Health and Disease 
+
+by
+
+Marzena JabczykMarzena Jabczyk
+SciProfiles
+
+Scilit
+
+Preprints.org
+
+Google Scholar
+ 1, 
+Justyna NowakJustyna Nowak
+SciProfiles
+
+Scilit
+
+Preprints.org
+
+Google Scholar
+ 2,*, 
+Bartosz HudzikBartosz Hudzik
+SciProfiles
+
+Scilit
+
+Preprints.org
+
+Google Scholar
+ 2,3 and 
+Barbara Zubelewicz-SzkodzińskaBarbara Zubelewicz-Szkodzińska
+SciProfiles
+
+Scilit
+
+Preprints.org
+
+Google Scholar
+ 1 
+
+
+
+
+
+
+1
+Department of Nutrition-Related Disease Prevention, Faculty of Health Sciences in Bytom, Medical University of Silesia, Piekarska 18 Street, 41-902 Bytom, Poland
+
+
+2
+Department of Cardiovascular Disease Prevention, Faculty of Health Sciences in Bytom, Medical University of Silesia, Piekarska 18 Street, 41-902 Bytom, Poland
+
+
+3
+Silesian Center for Heart Diseases, Third Department of Cardiology, Faculty of Medical Science in Zabrze, Medical University of Silesia, 41-800 Zabrze, Poland
+
+
+*
+Author to whom correspondence should be addressed. 
+
+
+
+
+Nutrients 2021, 13(12), 4440; https://doi.org/10.3390/nu13124440
+
+
+Submission received: 24 September 2021
+/
+Revised: 8 December 2021
+/
+Accepted: 9 December 2021
+/
+Published: 11 December 2021
+
+
+(This article belongs to the Special Issue Interdisciplinary Approach to Nutrition in Cardiometabolic Health and Disease)
+
+
+
+
+Download keyboard_arrow_down
+
+
+Download PDF
+
+Download PDF with Cover
+
+Download XML
+
+Download Epub
+
+
+
+Browse Figure
+
+
+
+
+
+Versions Notes
+
+
+
+
+
+
+
+
+Abstract:
+In recent years, epidemiological studies have suggested that metabolic disorders are nutritionally dependent. A healthy diet that is rich in polyphenols may be beneficial in the treatment of metabolic diseases such as polycystic ovary syndrome, metabolic syndrome, non-alcoholic fatty liver disease, cardiovascular disease, and, in particular, atherosclerosis. Curcumin is a polyphenol found in turmeric and has been reported to have antioxidant, anti-inflammatory, hepatoprotective, anti-atherosclerotic, and antidiabetic properties, among others. This review summarizes the influence of supplementation with curcumin on metabolic parameters in selected metabolic disorders.
+
+
+Keywords: curcumin; nanocurcumin; metabolic diseases; polycystic ovary syndrome; metabolic syndrome; non-alcoholic fatty liver syndrome; atherosclerosis
+
+
+
+
+
+
+
+
+
+
+
+
+ 1. IntroductionCurcumin (1,7-bis(4-hydroxy-3-methoxy phenol)-1,6-heptadiene-3,5-dione) is a lipophilic polyphenol classified as a curcuminoid. It has, among others, antioxidant, anti-inflammatory, and anticancer effects [1,2]. Indeed, today, its use is being explored in the course of many diseases; however, the history of the use of curcumin dates back several thousand years [3] due to its culinary use and health-promoting properties. The source of curcumin is turmeric (Curcuma longa), a plant from the ginger family that grows in Asia, particularly in India. There, turmeric is often used as a spice due to its intense yellow color, aroma, and flavor [1]. Unfortunately, the curcumin content in turmeric is only a few percent, and it has very low bioavailability [3]. For this reason, the use of curcumin for therapeutic purposes occurs through standardized supplements, which have an increased bioavailability of curcumin by up to 2000% [3]. Hence, there is another limitation in establishing a proper therapeutic dosage of curcumin. Curcumin metabolism may be different from person to person due to the variety of microbiota [4]. One of the methods of enhancing the biological and pharmacological activity of curcumin is nanoencapsulation. Over recent years, many formulations of curcumin have been developed in order to increase its bioavailability and solubility and to shield it from inactivation through hydrolysis [5,6,7,8,9,10,11,12,13].The most beneficial nanoformulations of curcumin are with liposomes, polymers, gold nanoparticles, magnetic nanoparticles, solid lipid nanoparticles (SLNs), conjugates, cyclodextrins, solid dispersions, micelles, nanospheres, nanogels, and nanodisks. Each of these confirms its usefulness in the diagnosis of various diseases due to the very different outcomes. For example, liposomes have the ability to control the release of drugs with an optimal molecular ratio; they reduce side effects and toxicity in cells, and despite their short half-life, are rapidly removed by the reticuloendothelial system or due to their poor stability [6]. In turn, polymers (polymeric nanoparticles) are safe, effective, and biocompatible due to their small size, and thus have the ability to circulate in the blood for a long time [5,7]. Gold nanoparticles are useful in prostate and colorectal cancer cell models [8] due to their optical, catalytic, and non-toxic properties [5]. Magnetic nanoparticles also have some advantages. Their low production cost and the sustainable delivery of thiolated starch-coated iron oxide may indicate the compatibility of this system with lymphocyte cells. Additionally, magnetic nanoparticles may by manipulated in terms of their forms, shapes, sizes, and chemical properties [9]. To date, magnetic nanoparticles with curcumin (MNP@PEG-Cur) have been established as a recommendation for drug carriers for antitumor medicines due to their high biocompatibility [10]. SLNs may also be useful for cancer treatment [5]. It has been shown that they enhance the solubility compared to that of native curcumin and have the ability to reduce the activity of lipopolysaccharides (LPSs) [11]. Two or more molecules may be formed into conjugates [5]. Conjugation of curcumin with molecules and hydrophilic polymers is efficient due to the increase in solubility and oral bioavailability. This formulation may be a potential treatment for Alzheimer’s disease [12]. Cyclodextrins are used to enhance drug stability and solubility and to deliver drugs to cancer cells in their active form. These forms have the ability to bear non-covalently bound drugs [5]. Other forms such as solid dispersions may decrease the particle size to the nano range with improved wettability, pharmacokinetic properties, and oral biodistribution of the drugs [5]. Micelles are widely used with curcumin to deliver poorly water-soluble drugs [13]. Curcumin formulations with nanospheres may present better cytotoxic effects against cancer cells and improve the solubility and stability in comparison to native curcumin, and they may also have great potential as a treatment for Alzheimer’s disease [5]. Various other nanoformulations (nanogels, nanodisks) enhance curcumin’s biological activity. These methods may be beneficial in controlling drug release and circulation and improving anticancer activity [5]. So far, nanocurcumin has been confirmed to have better bioavailability, chelating properties, and retention time in comparison to curcumin [5], and also seems to have the best effects on gut microbiota [4]. However, this conclusion has been assessed in a limited number of clinical trials [5]. Curcumin has exhibited promising capabilities in both preclinical and clinical studies. Curcumin is now in human trials for various diseases such as polycystic ovary syndrome (PCOS), metabolic syndrome, non-alcoholic fatty liver disease, atherosclerosis, and many more including neurodegenerative conditions [14]. Partial mechanisms of curcumin’s regulation of metabolic properties are shown in Figure 1 [15,16,17,18,19,20,21]. The aim of this paper is to provide an overview of the role of curcumin in some metabolic diseases such as polycystic ovary syndrome, metabolic syndrome, non-alcoholic fatty liver disease, cardiovascular disease, and atherosclerosis. The data from recent years were reviewed, but most of the studies discussed here were conducted within the last two years. In September 2021, on Clinicaltrials.gov, we found 270 records that included curcumin, five studies that included the keyword “nanocurcumin”, and three records with “nano-curcumin”. 1.1. Curcumin for Treatment of Polycystic Ovary Syndrome (PCOS)Polycystic ovary syndrome is one of the major metabolic diseases in women worldwide, particularly in developing countries. This endocrine disorder is associated with insulin resistance, obesity, hypertension, and dyslipidemia as well as with non-metabolic disorders such as cardiovascular diseases and disorders in the reproductive organs, which may occur in the form of infertility, hyperandrogenism, and hirsutism [22]. According to the Androgen Excess and PCOS Society, the following are used to diagnose PCOS: the presence of clinical and/or biochemical hyperandrogenism, ovarian dysfunction (menstrual abnormalities), and the presence of the polycystic ovary morphology [23]. Additionally, PCOS is characterized by intrinsic insulin resistance, which may lead to the occurrence of metabolic syndrome and, as a consequence, to the development of type 2 diabetes mellitus (T2DM). Disturbed carbohydrate metabolism in PCOS patients may occur through insulin-dependent mechanisms [24]. The increase in plasma glucose stimulates insulin secretion via pancreatic beta cells. This may result in the suppression of lipolysis and a decrease in the rate of lipid oxidation. Simultaneously, glucose is stimulated by insulin for uptake in skeletal muscle, thus increasing the glucose outflow [24]. The latest systematic review and meta-analysis of randomized-control trials investigated a significant improvement in fasting glucose, fasting insulin, the homeostasis model assessment measuring insulin resistance (HOMA-IR), and the quantitative insulin sensitivity check index (QUICKI) in women with PCOS who took curcumin in comparison with a placebo group. Improvements in high-density lipoprotein (HDL) and total cholesterol (TC) have also been reported in patients taking curcumin supplements. In the control group, there were no significant differences in low-density lipoprotein (LDL) and triglyceride (TG) levels between curcumin-taking patients and those taking a placebo [25]. Ultimately, the meta-analysis included only three studies, which are discussed later in this paper. The results obtained from the meta-analysis of Chien et al. are summarized in Table 1. Jamilian et al. [26] found that administration of curcumin for 12 weeks in women with PCOS had beneficial effects on glycemic control, among other things. The researchers reported that reduced fasting glucose (p = 0.002) significantly increased insulin sensitivity (p = 0.02), and positive alterations in serum lipids (i.e., a decrease in total cholesterol (p = 0.001) and LDL cholesterol (p = 0.001) and an increase in HDL cholesterol levels (p = 0.01)) in comparison to patients taking a placebo; in addition, curcumin supplements decreased the weight of women suffering from PCOS. Other researchers who have looked at the effects of curcumin on glycemic status, lipid profile, and high-sensitivity C-reactive protein (hs-CRP) levels in overweight/obese women with PCOS found that serum insulin, QUICKI (p < 0.05), and HOMA-IR (p = 0.067) were significantly improved in the group treated with curcumin. In contrast, the differences in lipid parameters and hs-CRP levels were not statistically significant in the curcumin-treated group [27].Curcumin may stimulate insulin-mediated glucose uptake through the phosphatidylinositol 3-kinsase (PI3K)/Akt pathway, which, in turn, upregulates glucose transporter 4 (GLUT4) in the adipocyte and skeletal muscle, leading to an increase in glucose levels. Additionally, curcumin may also enhance GLUT4 and glucose uptake in adipocytes [25]. Curcumin has been shown to inhibit liver gluconeogenesis through modulation of 5’AMP-activated protein kinase (AMPK), thus reducing blood glucose levels [15]. Moreover, the lipid-lowering potential of curcumin may be a consequence of curcumin’s ability to decrease the circulatory levels of lipid peroxides and total serum cholesterol (TC), or to increase the levels of high-density lipoprotein (HDL). There are some potential mechanisms that may be responsible for the beneficial influence of curcumin on lipid profile; for example, curcumin may suppress the expression of Niemen-Pick C1-like (NPC1) protein in the intestine, which mediates the cholesterol absorption of hepatocytes [19]. Curcumin also ameliorates dyslipidemia and activates the lipid metabolism pathway, which elevates lipoprotein lipase activity to decrease triglyceride levels [26]. The hypothesis about the beneficial impact of curcumin supplementation on women with PCOS is because curcumin may support the improvement in complications of PCOS by regulating gene expression—that is, by increasing the gene expression of superoxide dismutase (SOD) and glutathione peroxidase enzymes (GPx)—and cellular signaling [15].However, one of the first studies on the effects of curcumin on postprandial glucose and insulin response, which was conducted in 2010 by Wickenberg et al. [29], only showed the possible effects of curcumin on postprandial insulin levels (after 30 min, p = 0.003; after 60 min, p = 0.041; after OGTT including C. longa). There were no statistically significant differences in the response to glucose. However, the main weakness of the study was the small sample of patients (the group of respondents consisted of only 14 patients; half of them were in the placebo group) as well as the dose (6 g of C. longa); moreover, the form of curcumin used, according to the current state of knowledge, is a form of curcumin with poor bioavailability. Tablets containing either a placebo or C. longa were administered together with a 75 g oral glucose tolerance test.Insulin resistance is one of the main mechanisms of PCOS. Curcumin is generally assumed to improve the body’s antioxidant enzymes by impacting related gene expression in patients with PCOS. In a randomized and double-blinded clinical trial involving 67 overweight or obese female patients with PCOS, the effects of curcumin on gene expression of peroxisome proliferator-activated receptor γ coactivator-1α (PGC-1α) (p = 0.011) and silent information regulator 1 (SIRT1) were reported [15]. SIRT1 contributes to the deacetylation of the PGC-1α gene, thereby increasing the rate of thermogenesis and oxidation of lipids, and is also an NAD+-dependent histone deacetylase in the pathway of insulin secretion [15]. These results would seem to suggest that curcumin may improve hormonal profiles in patients with PCOS due to its support of ovarian function by reducing inflammation and oxidative stress.Interestingly, Sohrevardi et al. [30] reported that curcumin has a synergistic effect with metformin in the improvement of insulin resistance and lipid profiles in patients with PCOS. The researchers evaluated the effects of metformin with and without curcumin nano-micelles in the treatment of women with PCOS. Their study showed that the hormonal parameter of total testosterone levels and the biochemical parameters of triglycerides, HDL, and total cholesterol were significantly improved in the group taking curcumin together with metformin after three months in comparison to the group treated with only metformin. HOMA-IR and the insulin sensitivity check index (QUICKI) were also assessed.The anti-inflammatory properties of curcumin may mitigate hyperandrogenism due to its possible role in glucose and lipid metabolism. Moreover, curcumin has the ability to lower circulating tumor necrosis factor alpha (TNF-α) and interleukin 6 (IL-6) concentration. Proinflammatory cytokines such as TNF-α have been found to be significantly higher in PCOS patients [25]. Moreover, curcumin may exert anti-diabetic effects by increasing the gene expression of PPAR-γ, which has a pleiotropic impact on glucose homeostasis and insulin sensitivity and controls gene expression in lipid and glucose metabolism [26]. Heshmati et al. [28] reported not only reduced glucose and insulin plasma levels, but also significantly reduced serum dehydroepiandrosterone (DHEA) levels (−26.53 μg/dL; p = 0.035) in patients with PCOS who took curcumin supplements for 12 weeks in doses of 1500 mg per day in comparison to the placebo patients. To date, there are few studies that have assessed the influence of curcumin on the sex hormones in women with PCOS.Regarding proinflammatory cytokines, Mohammadi et al. [31] investigated the therapeutic effects of curcumin on TNF-α, IL-6, and C-reactive protein (CRP) in rats with PCOS. The difference between the curcumin-treated group and the non-curcumin-treated rats with PCOS was significant. The results showed decreased IL-6 and CRP, and interestingly, they observed decreased expression of tumor necrosis factor alpha (TNF-α) in the granulosa layer and follicular fluid of follicles and ovarian cysts in the PCOS group treated with curcumin. In a recent study by Abuelezz et al. [32], it was found that nanocurcumin significantly improved oxidative markers, glucose indices, insulin resistance, and TNF-α levels in a PCOS-induced animal model. The CRP and IL-6 levels were also decreased in other studies [33].Turning to the experimental evidence on a mouse model of PCOS, Abhari et al. [34] found that ovarian injures and DHEA-induced apoptosis were efficiently suppressed by curcumin. These results suggest that curcumin may indicate the protective properties of nanoparticles of curcumin against PCOS.Most studies of curcumin and PCOS were only carried out among a small number of respondents. Therefore, there is still a need for larger randomized clinical trials to determine the possible beneficial effects of curcumin on PCOS. 1.2. Curcumin for Treatment of Metabolic SyndromeMetabolic syndrome (MS) is a highly prevalent and complex metabolic disorder that includes central obesity, dyslipidemia, elevated blood glucose levels, hypertension, and insulin resistance [35]. MS is currently estimated to affect approximately 20% of the global population. In diagnosing MS, there are some variations in the metabolic components thought to comprise it depending on (e.g., sex or ethnicity). Overall, the following are commonly recognized: impaired glucose tolerance or diabetes, obesity, hypertension, and/or dyslipidemia [36]. Curcumin has been shown to have a role in decreasing angiogenesis and adipogenesis by suppressing CCAAT/enhancer-binding protein alpha and PPAR expression and by lowering cholesterol levels. Moreover, curcumin has the ability to upregulate the gene expression of pancreatic glucose transporter 2 (GLUT2), GLUT3, and GLUT4, thus stimulating insulin secretion [16]. In a randomized and double-blinded clinical trial, Bateni et al. [37] investigated the effects of curcumin nano-micelles in patients with metabolic syndrome. The study demonstrated that supplementation with 80 mg/day of curcumin nano-micelles for 12 weeks significantly reduced the plasma TG levels in comparison to those of the placebo group (p = 0.03) as well as the homeostasis model assessment of ß-cell dysfunction (HOMA-ß). However, there were no beneficial effects on insulin, HOMA-IR, glycosylated hemoglobin (HbA1c), or fasting blood sugar (FBS). Moreover, no changes in anthropometric indices or blood pressure were reported. These results must be approached with some caution because of the limitations of the study. First of all, the inability to measure plasma levels of curcumin in patients, which can be different due to the large range of body mass indices (BMIs), may have been a factor in the different responses to curcumin. Second, the long-term effects of consumption of nano-curcumin formulations remain unknown. Furthermore, it is crucial to pay attention to the dose of nano-curcumin supplements. In another study, it was observed that using 200 mg/kg of nano-curcumin had a greater therapeutic effect in diabetic rat samples in comparison to using 100 mg/kg of nano-curcumin [38].The interesting results presented by Kheiripour et al. [35] suggest that supplementation with nano-curcumin in doses of 80 mg/per day for two months may be beneficial in patients diagnosed with MS. They reported that after treatment with nano-curcumin, the values of FPG, insulin, HOMA-IR, and afamin were decreased (p = 0.047). Afamin is a glycoprotein, and has been shown to have a relation to obesity, PCOS, type 2 diabetes, high blood pressure, and dyslipidemia. Moreover, further analysis showed that there was also a significant negative correlation between afamin and HDL levels (p = 0.044). The effects of nano-curcumin therapy on metabolic parameters in two clinical trials and in one study of patients with metabolic syndrome and type 2 diabetes mellitus are presented in Table 2. The statistically significant results are highlighted.Diabetes mellitus is defined as a metabolic disease related to hyperglycemia, and it results from insulin resistance or problems with insulin action or insulin secretion. The influence of nano-curcumin on type 2 diabetic patients was the foundation of the study by Rahimi et al. [39]. The researchers investigated the effects of nano-curcumin on parameters such as HbA1C, fat, and blood glucose, and lipid profiles in a diabetic group. The results of the three-month double-blind randomized clinical trial with a dosage of 80 mg/day of curcumin in the form of nano-micelles confirmed that there were significant differences in HbA1c and LDL-C levels and BMI, but there were no statistical differences in fasting glucose levels, TC, HDL-C levels, or TG levels. Now, the EPICURO study has begun, which aims to demonstrate the beneficial effects of a 6-month dietary supplement of turmeric with an improved bioavailability (MERIVA®) on inflammatory, oxidative, and metabolic parameters as well as cognitive performance in patients with metabolic syndrome (NCT04705220). 1.3. Curcumin for Non-Alcoholic Fatty Liver Disease (NAFLD)Non-alcoholic fatty liver disease (NAFLD)—the nomenclature of which was recently updated to metabolic-associated fatty liver disease (MAFLD)—is the most common chronic liver disease worldwide [40]. It is characterized by excessive fat accumulation that is greater than 5% of the total weight of the liver. The development of liver disease—and, in particular, NAFLD—involves oxidative stress processes and damage to lipids, proteins, and DNA as well as changes in functional signaling pathways [18]. Curcumin and related phenolics have been linked with the inhibition of lipid peroxidation, free radical formation (e.g., neutralization of superoxide, peroxyl, and hydroxyl radicals (ROSs), nitric oxide, and peroxynitrite (RNS)) and DNA damage. Despite obesity [17] and hyperlipidemia [18], it is also known that patients with type 2 diabetes have a high prevalence of NAFLD (up to 70%). The above diseases share multiple cardiometabolic risk factors and proinflammatory pathways [18]. Różański et al. [1] analyzed databases and publications that have described the effects of using curcumin supplementation on biochemical parameters in MAFLD. They concluded that curcumin may have therapeutic potential in MAFLD patients; however, the analyzed studies did not allow them to clearly determine its positive effects. In a similar case, Jalali et al. [41] included nine relevant randomized controlled trials (RCTs) in their meta-analysis in order to study the effects of curcumin supplements on metabolic markers and anthropometric parameters in patients with NAFLD. As shown in Table 3, the study reported a significant decrease not only in alanine transaminase (ALT) (p = 0.049) and aspartate transaminase (AST) (p = 0.032) activity, but also in serum total cholesterol (TC), LDL, FBS (p = 0.027), HOMA-IR (p = 0.031), serum insulin, and waist circumference (WC). No significant reductions in the biochemical parameters of TG, HDL, HbA1c, body weight, or, therefore, BMI following curcumin supplementation were observed. However, after a meta-regression analysis of the duration and a dosage-based analysis, a significant change in BMI was indicated, and a subgroup analysis (age-based and TC-based) also indicated a significant decrease in TG. The study investigated changes in two-month and three-month supplementation with curcumin. The authors concluded that the use of curcumin in the analyzed studies had a beneficial effect on both metabolic and anthropometric parameters in patients with NAFLD. Ultimately, more research is needed with larger groups of patients and adequate durations in order to establish efficient curcumin therapies to improve liver function.Currently, there is a study underway (in the recruitment phase) at the Columbia University Medical Center to evaluate the effects of curcumin supplementation on NAFLD in pediatric patients (NCT04109742). 1.4. Curcumin for Treatment of AtherosclerosisInflammatory responses, oxidative stress, lipid deregulation, and epigenetic disorders may derive from chronic problems in arteries, defined as atherosclerosis [19,20,42]. Curcumin limits the risk of lipid peroxidation, which triggers inflammatory responses that may lead to cardiovascular disease (CVD) and atherosclerosis, due to its ability to scavenge reactive oxygen forms. Moreover, curcumin and statins influence the same mediators of plasma lipid changes [19]. Ashtary-Larky et al. [33], in their meta-analysis of clinical trials, determined risk factors for cardiovascular disease after nano-curcumin supplementation. The meta-analysis showed that nano-curcumin may demonstrate anti-inflammatory effects; thus, it decreases CRP and IL-6 levels (p < 0.001). According to the results of the study, there were improvements in the glycemic profile as a result of lowering the fasting blood glucose (p < 0.001) and increasing the HDL (p < 0.001) due to nano-curcumin supplementation. Interestingly, the levels of other lipid profile markers—LDL, TC, and TG—were subject to more beneficial effects in patients with dyslipidemia at baseline. Table 4 presents the results obtained from the meta-analysis of nano-curcumin with respect to the metabolic parameters. The statistically significant results are highlighted.Turning now to experimental studies on atherosclerosis, in their meta-analysis, Lin et al. [43] concluded that the positive effects of curcumin on atherosclerosis were associated with the dose of curcumin, and a medium dosage of curcumin (100–200 mg/kg body weight) was confirmed to have better results than the predicted dosage, which was above 200 mg/kg body weight per day. Additionally, curcumin has the ability to prevent endothelial dysfunction and smooth muscle cell proliferation and migration. It also modulates macrophage polarization and counteracts inflammatory response, which may be beneficial in the treatment of atherosclerosis [20]. By scavenging and presenting antigens, monocyte-derived macrophages contribute to the immune and inflammatory response and, as a consequence, play a role in the initiation and progression of atherosclerosis [21,44]. These properties of curcumin are responsible for skewing macrophage polarization from M1 to M2, regulating TLR4/MAPK/NF-κB pathways in macrophages (which induce M2 polarization) and secreting interleukins (IL-4 and/or IL-13). Moreover, curcumin may indirectly maintain cell homeostasis by regulating the expression and activity of lipid transporter, which is responsible for cholesterol uptake and efflux [20]. Zhou et al. [21] suggested that curcumin could be used as a therapeutic supplement in atherosclerosis due to its ability to modulate macrophage polarization through the inhibition of the toll-like receptor (TL4)-mediated signaling pathway. This indicates that curcumin is related to anti-inflammatory and atheroprotective effects. TL4 is a signaling receptor that plays a key role in the pathogenesis of plaque formation and the development of atherosclerosis. Activation of TL4 leads to the activation of NF-κB and MPK, and thus triggers nuclear transduction, which simultaneously propels the gene expression profile of an inflammatory response. This is a cause of the increased ROS production and the expression of inflammation [20,45]. Zhang et al. [45] investigated the potential suppression of atherosclerosis development by curcumin in ApoE-knockout mice by inhibiting TLR4 expression in an animal model. Mice were fed a high-fat diet supplemented with curcumin for 16 weeks and compared to a control group (without curcumin supplementation). The results indicated that, in vitro, curcumin at least partially inhibited TLR4 expression, inhibited NF-κB activation in macrophages, and, indeed, influenced the inflammatory reaction. The causal role of curcumin in inhibiting TLR4 expression was also demonstrated by Meng et al. [46], who indicated that its mechanism may be related to the blocking of NADPH-mediated intracellular ROS production.Comprehensively, the treatment of atherosclerosis and other cardiovascular diseases with curcumin was shown to be effective in many studies. Given the positive potential of curcumin supplementation, it is necessary to carry out many other high-quality studies and to gain clinical evidence based on randomized clinical trials on populations with atherosclerosis. This would be helpful in establishing dietary supplementation in a reliable therapeutic schedule [43].  2. SummaryCurcumin supplementation in metabolic disorders has been the subject of many clinical studies in recent years. The results presented in this review suggest its beneficial effects on metabolic parameters in some metabolic diseases such as polycystic ovary syndrome, metabolic syndrome, glycemic disorders, non-alcoholic fatty liver disease, and cardiovascular disease—particularly atherosclerosis. Mostly, improvements have been observed in fasting glucose, fasting insulin, HOMA-IR, and lipid profiles, which may be the result of curcumin’s ability to mediate many signaling pathways, decrease inflammatory response, or indirectly maintain cell homeostasis. Recent studies have found that the effects of nano-curcumin on serum lipid profiles are more effective than those of curcumin. A possible explanation for these results may be the increased solubility and bioavailability of nano-curcumin, which are probably dose-dependent. However, the limitations of curcumin supplementation prevent the establishment of therapeutic dosages of curcumin in the treatment of metabolic diseases due to the poor bioavailability and rapid metabolism of curcumin.Several limitations of the present studies should be mentioned. First, most of the results included had a small number of participants, and the number of studies was limited. Second, all studies lasted three months or less; as such, it is not possible to present the long-term effects of curcumin and nano-curcumin supplementation on metabolic diseases and overall health. Third, a relatively high number of the studies included were conducted in Iran, and there was notable heterogeneity among the studies. Fourth, various dosages and sources of curcumin and nano-curcumin were used in the included studies. Among the studies, the curcumin dosages ranged from 40 mg of nano-curcumin to 1500 mg of curcumin per day, and the treatment periods ranged from two to three months.There is a problem with establishing doses of formulations that would induce side effects due to the lack of studies of the long-term effects of curcumin supplementation. Researchers who analyzed the curcumin supplementation in PCOS patients concluded that curcumin may improve glycemic and lipid metabolism in patients with PCOS without adverse effects. The studies analyzed here concluded that curcumin supplementation mostly has advantages (all studies presented several significant improvements in the study area), while the disadvantages were omitted or relatively limited, which may be the consequence of the short-time periods of these studies in the area of curcumin supplementation, especially for metabolic disorders.In conclusion, it is recommended that the most available form of curcumin (e.g., nano-curcumin) be used to obtain the best therapeutic results, especially with metabolic and hormonal diseases. Another possible area of future research would be to investigate the most optimal doses of curcumin supplements in order to establish the ranges for therapeutic and preventive effects. 
+
+
+Author ContributionsConceptualization, J.N. and M.J.; Methodology, M.J.; Data curation, M.J., B.H., and B.Z.-S.; Writing—original draft preparation, M.J. and J.N.; Writing—review and editing, J.N. and B.H.; Visualization, M.J. and B.H.; Supervision, B.H. and B.Z.-S.; Project administration, M.J. and J.N.; Funding acquisition, J.N. and B.Z.-S. All authors have read and agreed to the published version of the manuscript.FundingThis work was supported by a grant from the Medical University of Silesia (KNW-2-K16/D/9/N).Institutional Review Board StatementNot applicable.Informed Consent StatementNot applicable.Conflicts of InterestThe authors declare that they have no conflicts of interest.ReferencesRóżański, G.; Kujawski, S.; Newton, J.L.; Zalewski, P.; Słomko, J. Curcumin and Biochemical Parameters in Metabolic-Associated Fatty Liver Disease (MAFLD)-A Review. Nutrients 2021, 13, 2654. [Google Scholar] [CrossRef]Chang, G.-R.; Hsieh, W.-T.; Chou, L.-S.; Lin, C.-S.; WU, C.-F.; Lin, J.-W.; Lin, W.-L.; Lin, T.-C.; Liao, H.-J.; Kao, C.-Y.; et al. Curcumin Improved Glucose Intolerance, Renal Injury, and Nonalcoholic Fatty Liver Disease and Decreased Chromium Loss through Urine in Obese Mice. Processes 2021, 9, 1132. [Google Scholar] [CrossRef]Hewlings, S.J.; Kalman, D.S. Curcumin: A Review of Its Effects on Human Health. Foods 2017, 6, 92. [Google Scholar] [CrossRef] [PubMed]Jabczyk, M.; Nowak, J.; Hudzik, B.; Zubelewicz-Szkodzińska, B. Curcumin and Its Potential Impact on Microbiota. Nutrients 2021, 13, 2004. [Google Scholar] [CrossRef]Karthikeyan, A.; Senthil, N.; Min, T. Nanocurcumin: A promising Candidate for Therapeutic Applications. Front. Pharmacol. 2020, 11, 487. [Google Scholar] [CrossRef] [PubMed]Nasery, M.M.; Abadi, B.; Poormoghadam, D.; Zarrabi, A.; Keyhanvar, P.; Khanbabaei, H.; Ashrafizadeh, M.; Mohammadinejad, R.; Tavakol, S.; Sethi, G. Curcumin Delivery Mediated by Bio-Based Nanoparticles: A Review. Molecules 2020, 25, 689. [Google Scholar] [CrossRef] [Green Version]Ferrari, R.; Sponchioni, M.; Morbidelli, M.; Moscatelli, D. Polymer nanoparticles for the intravenous delivery of anticancer drugs: The checkpoints on the road from the synthesis to clinical translation. Nanoscale 2018, 10, 22701–22719. [Google Scholar] [CrossRef]Nambiar, S.; Osei, E.; Fleck, A.; Darko, J.; Mutsaers, A.J.; Wettig, S. Synthesis of curcumin-functionalized gold nanoparticles and cytotoxicity studies in human prostate cancer cell line. Appl. Nanosci. 2018, 8, 347–357. [Google Scholar] [CrossRef]Roacho-Pérez, J.A.; Ruiz-Hernandez, F.G.; Chapa-Gonzalec, C.; Martinez-Rodriguez, H.G.; Flores-Urquizo, I.A.; Pedroza-Montoya, F.E.; Garza-Treviño, E.N.; Bautista-Villareal, M.; García-Casillas, P.E.; Sánchez-Domínguez, C.N. Magnetite Nanoparticles Coated with PEG 3350-Tween 80: In Vitro Characterization Using Primary Cell Cultures. Polymers 2020, 12, 300. [Google Scholar] [CrossRef] [Green Version]Ayubi, M.; Karimi, M.; Abdpour, S.; Rostamizadeh, K.; Parsa, M.; Zamanic, M.; Saedia, A. Magnetic nanoparticles decorated with PEGylated curcumin as dual targeted drug delivery: Synthesis, toxicity and biocompatibility study. Mater. Sci. Eng. C 2019, 104, 109810. [Google Scholar] [CrossRef]Nahar, P.P.; Slitt, A.L.; Seeram, N.P. Anti-Inflammatory Effects of Novel Standarized Solid Lipid Curcumin Formulations. J. Med. Food 2015, 18, 786–792. [Google Scholar] [CrossRef] [PubMed] [Green Version]Brahmkhatri, V.P.; Sharna, N.; Sunanda, P.; D’Suoza, A.; Raghothama, S.; Atreya, H.S. Curcumin nanoconjugate inhibits aggregation of N-terminal region (Aβ-16) of an amyloid beta peptide. New J. Chem. 2018, 42, 19881–19892. [Google Scholar] [CrossRef]Rana, S.; Bhattacharjee, J.; Barick, K.C.; Verma, G.; Hassan, P.A.; Yakhmi, J.V. Interfacial engineering of nanoparticles for cancer therapeutics. In Nanostructures for Cancer Therapy; Ficai, A., Grumezescu, A.M., Eds.; Elsevier: Amsterdam, The Netherlands, 2017; pp. 177–209. [Google Scholar]Akaberi, M.; Sahebkar, A.; Emami, A.A. Turmeric and Curcumin: From Traditional to Modern Medicine. Adv. Exp. Med. Biol. 2021, 1291, 15–39. [Google Scholar] [CrossRef] [PubMed]Heshmati, J.; Golab, F.; Morvaridzadeh, M.; Potter, E.; Akbar-Fakhrabadi, M.; Farsi, F.; Tanbakooei, S.; Shidfar, F. The effects of curcumin supplementation on oxidative stress, Sirtuin-1 and peroxisome proliferator activated receptor γ coactivator 1α gene expression in polycystic ovarian syndrome (PCOS) patients: A randomized placebo-controlled clinical trial. Diabetes Metab. Syndr. Clin. Res. Rev. 2020, 14, 77–82. [Google Scholar] [CrossRef]Shehzad, A.; Qureshi, M.; Anwar, M.N.; Lee, Y.S. Multifunctional Curcumin Mediate Multitherapeutic Effects. J. Food Sci. 2017, 82, 2006–2015. [Google Scholar] [CrossRef] [PubMed] [Green Version]Mantovani, A.; Byrne, C.D.; Bonora, E.; Targher, G. Nonalcoholic Fatty Liver Disease and Risk of Incident Type 2 Diabetes: A Meta-analysis. Diabetes Care 2018, 41, 372–382. [Google Scholar] [CrossRef] [PubMed] [Green Version]Farzaei, M.H.; Zobeiri, M.; Parvizi, F.; El-Senduny, F.F.; Marmouzi, I.; Coy-Barrera, E.; Naseri, R.; Nabavi, S.M.; Rahimi, R.; Abdollahi, M. Curcumin in Liver Diseases: A systematic Review of the Cellular Mechanisms of Oxidative Stress and Clinical Perspective. Nutrients 2018, 10, 855. [Google Scholar] [CrossRef] [Green Version]Panahi, Y.; Ahmadi, Y.; Teymouri, M.; Johnston, T.P.; Sahebkar, A. Curcumin as a potential candidate for treating hyperlipidemia: A review of cellular and metabolic mechanisms. J. Cell. Physiol. 2018, 233, 142–152. [Google Scholar] [CrossRef] [PubMed]Singh, L.; Sharma, S.; Xu, S.; Tewari, D.; Fang, J. Curcumin as a Natural Remedy for Atherosclerosis: A pharmacological Review. Molecules 2021, 26, 4036. [Google Scholar] [CrossRef]Zhou, Y.; Zhang, T.; Wang, X.; Chen, Y.; Guo, L.; Zhang, J.; Wang, C. Curcumin Modulates Macrophage Polarization Through the Inhibition of the Toll-like Receptor 4 Expression and its Signaling Pathways. Cell. Physiol. Biochem. 2015, 36, 631–641. [Google Scholar] [CrossRef]Bannigida, D.M.; Nayak, S.; Vijayaraghavan, R. Insulin resistance and oxidative marker in women with PCOS. Arch. Physiol. Biochem. 2020, 126, 183–185. [Google Scholar] [CrossRef] [PubMed]Rajska, A.; Buszewska-Forajta, M.; Rachoń, D.; Markuszoewaki, M.J. Metabolomic Insgiht into Polycystic Ovary Syndrome–An Overview. Int. J. Mol. Sci. 2020, 21, 1853. [Google Scholar] [CrossRef]Dantas, W.S.; Gualano, B.; Rocha, M.P.; Barcellos, C.R.G.; Yance, V.D.R.V.; Marcondes, J.A.M. Metabolic Disturbance in PCOS: Clinical and Molecular Effects on Skeletal Muscle Tissue. Sci. World J. 2013, 2014, 178364. [Google Scholar] [CrossRef] [Green Version]Chien, Y.-J.; Chang, C.-Y.; Wu, M.-Y.; Chen, C.-H.; Horng, Y.-S.; Wu, H.-C. Effects of Curcumin on Glycemic Control and Lipid Profile in Polycystic Ovary Syndrome: Systematic Review with Meta-Analysis and Trial Sequential Analysis. Nutrients 2021, 13, 684. [Google Scholar] [CrossRef]Jamilian, M.; Foroozanfard, F.; Kavossian, E.; Aghadavod, E.; Shafabakhsh, R.; Hoseini, A.; Asemi, Z. Effects of curcumin on body weight, glycemic control and serum lipids in women with polycystic ovary syndrome: A randomized, double-blind, placebo-controlled trial. Clin. Nutr. ESPEN 2020, 36, 128–133. [Google Scholar] [CrossRef]Sohaei, S.; Amani, R.; Tarrahi, M.J.; Ghasemi-Tehrani, H. The effects of curcumin supplementation on glycemic status, lipid profile and hs-CRP levels in overweight/obese women with polycystic ovary syndrome: A randomized, double-blind, placebo-controlled clinical trial. Complement. Ther. Med. 2019, 47, 102201. [Google Scholar] [CrossRef]Heshmati, J.; Moini, A.; Sepidarkish, M.; Morvaridzadeh, M.; Salehi, M.; Palmowski, A.; Mojathedi, M.F.; Shidfar, F. Effects of curcumin supplementation on blood glucose, insulin resistance and androgens in patients with polycystic ovary syndrome: A randomized double-blind placebo-controlles clinical trial. Phytomedicine 2021, 80, 153395. [Google Scholar]Wickenberg, J.; Ingemansson, S.L.; Hlebowicz, J. Effects of Curcuma longa (turmeric) on postprandial plasma glucose and insulin in healthy subjects. Nutr. J. 2010, 9, 43. [Google Scholar]Sohrevardi, S.M.; Heydari, B.; Azarpazhooh, M.R.; Teymourzadeh, M.; Simental-Mendia, L.E.; Atkin, S.L.; Sahebkar, A.; Karimi-Zarchi, M. Therapeutic Effect of Curcumin in Women with Polycystic Ovary Syndrome Receiving Metformin: A Randomized Controlled Trial. Adv. Exp. Med. Biol. 2021, 1308, 109–117. [Google Scholar] [PubMed]Mohammadi, S.; Kayedpoor, P.; Karimzadeh-Bardei, L.; Nabiuni, M. The Effect of Curcumin on TNF-α, IL-6 and CRP Expression in a Model of Polycsystic Ovary Syndrome as an Inflammation State. J. Reprod. Infertil. 2017, 18, 352–360. [Google Scholar]Abuelezz, N.Z.; Shabana, M.E.; Abdel-Mageed, H.M.; Rashed, L.; Morcos, G.N. Nanocurcumin alleviates insulin resistance and pancreatic deficits in polycystic ovary syndrome rats: Insights on PI3K/AkT/mTOR and TNF-α modulations. Life Sci. 2020, 256, 11800. [Google Scholar] [CrossRef] [PubMed]Ashtary-Larky, D.; Jelishadi, M.R.; Bagheri, R.; Moosavian, S.; Wong, A.; Davoodi, S.; Khalili, P.; Dutheil, F.; Suzuki, K.; Asbaghi, O. The Effects of Nano-Curcumin Supplementation on Risk Factors for Cardiovascular Disease: A GRADE-Assessed Systematic Review and Meta-Analysis of Clinical Trials. Antioxidants 2021, 10, 1015. [Google Scholar] [CrossRef]Abhari, S.M.F.A.; Khanbabaei, R.; Roodbari, N.H.; Parivar, K.; Yaghmaei, P. Curcumin-loaded super-paramagnetic iron oxide nanoparticle affects on apoptotic factors expression and histological changes in a prepubertal mouse model of polycystic ovary syndrome-induced by—A molecular and stereological study. Life Sci. 2020, 249, 117515. [Google Scholar] [CrossRef]Kheiripour, N.; Khodamoradi, Z.; Ranjbar, A.; Borzouei, S. The positive effect of short-term nano-curcumin therapy on insulin resistance and serum levels of afamin in patients with metabolic syndrome. Avicenna J. Phytomedicine 2021, 11, 146–153. [Google Scholar]Rojas, E.; Castro, A.; Manzano, A.; Suarez, M.K.; Lameda, V.; Carrasquero, R.; Nava, M.; Bermudez, V. Diagnostic criteria and management of metabolic syndrome: Evolution overtime. Gac Méd Caracas 2020, 128, 480–504. [Google Scholar] [CrossRef]Bateni, Z.; Rahimi, H.R.; Hadeyati, M.; Afsharian, S.; Goudarzi, R.; Sohrab, G. The effects of nano-curcumin supplementation on glycemic control, blood pressure, lipid profile, and insulin resistance in patients with the metabolic syndrome: A randomized, double-blind clinical trial. Phytother Res. 2021, 35, 3945–3953. [Google Scholar] [CrossRef]Shamsi-Goushki, A.; Mortazavi, Z.; Mirshekar, M.A.; Mohammadi, M.; Moradi-Kor, N.; Jafari-Maskouni, S.; Shahraki, M. Comparative effects of curcumin versus nano-curcumin on insulin resistance, serum levels of apelin and lipid profile in type 2 diabetic rats. Diabetes Metab. Syndr. Obes. Targets Ther. 2020, 13, 2337–2346. [Google Scholar] [CrossRef]Rahimi, H.R.; Mohammadpour, A.H.; Dastani, M.; Jaafari, M.R.; Abnous, K.; Mobarham, M.G.; Oskuee, R.K. The effect of nano-curcumin on HbA1c, fasting glucose, and lipid profile in diabetic subjects: A randomized clinical trial. Avicenna J. Phytomedicine 2016, 6, 567–577. [Google Scholar]Eslam, M.; Sanyal, A.J.; George, J. MAFLD: A Consensus-Driven Proposed Nomenclature for Metabolic Associated Fatty Liver Disease. Gastroenterology 2020, 158, 1999–2014. [Google Scholar] [CrossRef] [PubMed]Jalali, M.; Mahmoodi, M.; Mosallanezhad, Z.; Jalali, R.; Imanieh, M.H.; Moosavian, S.P. The effects of curcumin supplementation on liver function, metabolic profile and body composition in patients with non-alcoholic fatty liver disease: A systematic review and meta-analysis of randomized controlled trials. Complement. Ther. Med. 2020, 48, 102283. [Google Scholar] [CrossRef]Li, H.; Sureda, A.; Devkota, H.P.; Pittalà, V.; Barreca, D.; Silva, A.S.; Tewari, D.; Xu, S.; Nabavi, S.M. Curcumin, the golden spice in treating cardiovascular diseases. Biotechnol. Adv. 2020, 38, 107343. [Google Scholar] [CrossRef]Lin, K.; Chen, H.; Chen, X.; Qian, J.; Huang, S.; Huang, W. Efficacy of Curcumin on Aortic Atherosclerosis: A Systematic Review and Meta-Analysis in Mouse Studies and Insights into Possible Mechanisms. Oxidative Med. Cell. Longev. 2020, 2020, 1520747. [Google Scholar] [CrossRef] [PubMed]Pello, O.M.; Silvestre, C.; De Pizzol, M.; Andres, V. A glimpse on the phenomenon of macrophage polarization during atherosclerosis. Immunobiology 2011, 216, 1172–1176. [Google Scholar] [CrossRef] [PubMed]Zhang, S.; Zou, J.; Li, P.; Zheng, X.; Feng, D. Curcumin Protects against Atherosclerosis in Apolipoprotein E-Knockout Mice by Inhibiting Toll-like Receptor 4 Expression. J. Agric. Food. Chem. 2018, 66, 449–456. [Google Scholar] [CrossRef] [PubMed]Meng, Z.; Yan, C.; Deng, Q.; Gao, D.F.; Niu, X.L. Curcumin inhibits LPS-induced inflammation in rat vascular smooth muscle cells in vitro via ROS-relative TLR4-MAPK/NF- κB pathways. Acta Pharmacol. Sin. 2013, 34, 901–911. [Google Scholar] [CrossRef] [Green Version]
+
+
+
+
+
+
+
+Figure 1.
+Partial mechanisms of curcumin’s regulation of metabolic properties [15,16,17,18,19,20,21]. SOD—superoxide dismutase; GPx—glutathione enzyme peroxidase; PGC-1 α—peroxisome proliferator-activated receptor γ coactivator-1α; SIRT1—silent information regulator 1; AMPK—5’AMP-activated protein kinase; TL4—toll-like receptor 4; M1—M1 macrophage; M2—M2 macrophage; TLR4/MAPK/NF-κB—toll-like receptor 4/mitogen-activated protein kinase/nuclear factor kappa light chain enhancer of activated B cell pathway; ROS—reactive oxygen species; RNS—reactive nitrogen species; PPAR—peroxisome proliferator-activated receptor; GLUT2—glucose transporter 2; GLUT3—glucose transporter 3; GLUT4—glucose transporter 4.
+
+
+
+
+ Figure 1.
+Partial mechanisms of curcumin’s regulation of metabolic properties [15,16,17,18,19,20,21]. SOD—superoxide dismutase; GPx—glutathione enzyme peroxidase; PGC-1 α—peroxisome proliferator-activated receptor γ coactivator-1α; SIRT1—silent information regulator 1; AMPK—5’AMP-activated protein kinase; TL4—toll-like receptor 4; M1—M1 macrophage; M2—M2 macrophage; TLR4/MAPK/NF-κB—toll-like receptor 4/mitogen-activated protein kinase/nuclear factor kappa light chain enhancer of activated B cell pathway; ROS—reactive oxygen species; RNS—reactive nitrogen species; PPAR—peroxisome proliferator-activated receptor; GLUT2—glucose transporter 2; GLUT3—glucose transporter 3; GLUT4—glucose transporter 4.
+
+
+
+
+
+
+
+
+
+Table 1.
+The results of curcumin supplementation in PCOS.
+
+
+
+Table 1.
+The results of curcumin supplementation in PCOS.
+
+Characteristics of Study and Dose of CurcuminImpact on Parameters in PCOSResults (Curcumin-Placebo)pReferencesMeta-analysis of three random-ized-control trials (168 patients)500–1500 mg per day 6–12 weeksFasting glucose −2.77 0.001[25,26,27,28]Fasting insulin−1.330.002HOMA-IR−0.320.002QUICKI0.0100.005TC−12.450.011HDL−1.920.018LDL−6.020.567TG8.220.639
+
+PCOS—polycystic ovary syndrome; HOMA-IR—homeostasis model assessment measuring insulin resistance; QUICKI—quantitative insulin sensitivity check index; TC—total cholesterol, HDL—high-density lipoprotein; LDL—low density lipoprotein; TG—triglyceride.
+
+
+
+
+
+
+
+
+Table 2.
+The results of supplementation nano-curcumin on metabolic parameters in metabolic syndrome and diabetes mellitus.
+
+
+
+Table 2.
+The results of supplementation nano-curcumin on metabolic parameters in metabolic syndrome and diabetes mellitus.
+
+Characteristics of the Study and Dose of Nano-CurcuminImpact on Parameters in Metabolic SyndromeResultspReferences(Nano-Curcumin-Placebo)Randomized double-blind clinical trial(43 patients);80 mg per day of nanocur-cumin;3 monthsFasting glucose−6.9 ± 55.20.642[37]Fasting insulin−1.1 ± 5.60.253HbA1c−0.05 ± 1.590.124HOMA-IR0.3 ± 1.90.309HOMA-ß−5.7 ± 48.20.882TC−5.1 ± 37.40.356HDL3.2 ± 13.070.142LDL1.6 ± 42.90.218TG−60.5 ± 121.70.024Randomized clinical trial(70 type 2 diabetic patients);80 mg per day of nano-curcumin (SinaCur-cumin®);3 monthsFasting glucose−17.12 ± 40.380.657[39]HbA1c−0.91 ± 1.110.013TC−15.45 ± 44.750.889HDL-C1.83 ± 13.110.952LDL-C−16.41 ± 30.930.046TG−6.7 ± 67.520.772BMI−1.34 ± 1.880.001(30 patients);80 mg per day nano-curcumin;2 monthsFasting glucose 0.016[35]Fasting insulin-0.017HOMA-IR-0.006TC190.06 ± 32.890.786HDL-C40.52 ± 9.080.15LDL-C108.23 ± 20.460.459TG176.30 ± 11.340.32BMI32.07 ± 4.150.816Afamin-0.047
+
+BMI—body mass index; HbA1c—glycated hemoglobin A1c; HOMA-ß—homeostasis model assessment of ß-cell dysfunction; HOMA-IR—homeostasis model assessment measuring insulin resistance; HOMA-TC—total cholesterol; HDL—high-density lipoprotein; LDL—low-density lipoprotein; TG—triglyceride.
+
+
+
+
+
+
+
+
+Table 3.
+The results of curcumin supplementation in nine randomized trials on metabolic parameters in NAFLD.
+
+
+
+Table 3.
+The results of curcumin supplementation in nine randomized trials on metabolic parameters in NAFLD.
+
+Characteristics of the Study and Dose of Curcumin Impact on Metabolic Parameters in NAFLDResultspReferences(Curcumin-Placebo)Meta-analysis of nine ran-domized controlled trials;500–1500 mg per day 2–3 monthsFasting glucose0.2210.027[41]Fasting insulin−0.4870.003HbA1c−0.1590.213HOMA-IR0.3650.031TC0.6450.002HDL0.880.139LDL−1.0280.028TG0.6080.065ALT−0.4580.049AST−0.7840.032BMI−0.1790.058
+
+HbA1c—glycated hemoglobin A1c; HOMA-IR—homeostasis model assessment measuring insulin resistance; TC—total cholesterol; HDL—high-density lipoprotein; LDL—low -density lipoprotein; TG—triglyceride; ALT—alanine transaminase; AST—aspartate transaminase; BMI—body mass index.
+
+
+
+
+
+
+
+
+Table 4.
+The results of nano-curcumin supplementation in nine randomized controlled trials on metabolic parameters predicting risk for cardiovascular disease.
+
+
+
+Table 4.
+The results of nano-curcumin supplementation in nine randomized controlled trials on metabolic parameters predicting risk for cardiovascular disease.
+
+Characteristics of the Study and Dose of Nano-CurcuminImpact on Metabolic ParametersResultspReferences(Curcumin-Placebo)Meta-analysis of nine random-ized control trials GRADE(510 patients);6–12 weeks40–120 mg per dayFasting glucose221,218.10.001[33]Fasting insulin22,121.21<0.001HbA1c22,120.660.081HOMA-IR22,120.28<0.001QUCIKI22,123.340.554TC overall22,120.530.945TC < 200221,210.9<0.001TC ≥ 2005.77<0.001HDL overall2.010.028HDL < 407.61<0.001HDL ≥ 4022,123.590.562LDL overall22,120.140.986LDL < 100221,213.7<0.001LDL ≥ 10022,129.760.404TG overall25.530.29TG < 150 mg/dL221,224.9<0.001TG ≥ 150 mg/dL22,122.740.858BMI: 25–29.9221,227.20.002BMI > 30221,218.10.001CRP22,121.290.003IL-622,122.78<0.0001
+
+GRADE—Grading of Recommendations Assessment of Development and Evolution Working Groups guidelines. BMI—body mass index; CRP—C-reactive protein; IL-6—interleukin-6; HbA1c—glycated hemoglobin A1c; HOMA-ß—homeostasis model assessment of ß-cell dysfunction; HOMA-IR—homeostasis model assessment measuring insulin resistance; TC—total cholesterol; HDL—high-density lipoprotein; LDL—low density lipoprotein; TG—triglyceride; QUICKI—quantitative insulin sensitivity check index.
+Publisher’s Note: MDPI stays neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+© 2021 by the authors. Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (https://creativecommons.org/licenses/by/4.0/).
+
+
+
+Share and Cite
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+MDPI and ACS Style
+
+Jabczyk, M.; Nowak, J.; Hudzik, B.; Zubelewicz-Szkodzińska, B.
+Curcumin in Metabolic Health and Disease. Nutrients 2021, 13, 4440.
+https://doi.org/10.3390/nu13124440
+
+
+AMA Style
+
+Jabczyk M, Nowak J, Hudzik B, Zubelewicz-Szkodzińska B.
+Curcumin in Metabolic Health and Disease. Nutrients. 2021; 13(12):4440.
+https://doi.org/10.3390/nu13124440
+
+Chicago/Turabian Style
+
+Jabczyk, Marzena, Justyna Nowak, Bartosz Hudzik, and Barbara Zubelewicz-Szkodzińska.
+2021. "Curcumin in Metabolic Health and Disease" Nutrients 13, no. 12: 4440.
+https://doi.org/10.3390/nu13124440
+
+
+
+
+Note that from the first issue of 2016, this journal uses article numbers instead of page numbers. See further details here.
+
+Article Metrics
+
+
+No
+
+No
+
+
+
+
+Article Access Statistics
+
+For more information on the journal statistics, click here.
+
+Multiple requests from the same IP address are counted as one view.
+
+
+
+
+
+
+
+
+
+
+Zoom
+|
+ Orient 
+|
+ As Lines 
+|
+ As Sticks 
+|
+ As Cartoon 
+|
+ As Surface 
+|
+Previous Scene
+|
+Next Scene
+
+
+
+
+
+
+
+
+
+
+Cite
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Export citation file:
+BibTeX |
+EndNote |
+RIS
+
+
+
+
+MDPI and ACS Style
+
+Jabczyk, M.; Nowak, J.; Hudzik, B.; Zubelewicz-Szkodzińska, B.
+Curcumin in Metabolic Health and Disease. Nutrients 2021, 13, 4440.
+https://doi.org/10.3390/nu13124440
+
+
+AMA Style
+
+Jabczyk M, Nowak J, Hudzik B, Zubelewicz-Szkodzińska B.
+Curcumin in Metabolic Health and Disease. Nutrients. 2021; 13(12):4440.
+https://doi.org/10.3390/nu13124440
+
+Chicago/Turabian Style
+
+Jabczyk, Marzena, Justyna Nowak, Bartosz Hudzik, and Barbara Zubelewicz-Szkodzińska.
+2021. "Curcumin in Metabolic Health and Disease" Nutrients 13, no. 12: 4440.
+https://doi.org/10.3390/nu13124440
+
+
+
+
+Note that from the first issue of 2016, this journal uses article numbers instead of page numbers. See further details here.
+
+
+
+
+clear
+
+
+
+
+
+
+
+
+
+
+Nutrients,
+EISSN 2072-6643,
+Published by MDPI
+
+
+
+RSS
+
+
+Content Alert
+
+
+
+
+
+
+Further Information
+
+
+Article Processing Charges
+
+
+Pay an Invoice
+
+
+Open Access Policy
+
+
+Contact MDPI
+
+
+Jobs at MDPI
+
+
+
+
+Guidelines
+
+
+For Authors
+
+
+For Reviewers
+
+
+For Editors
+
+
+For Librarians
+
+
+For Publishers
+
+
+For Societies
+
+
+For Conference Organizers
+
+
+
+
+MDPI Initiatives
+
+
+Sciforum
+
+
+MDPI Books
+
+
+Preprints.org
+
+
+Scilit
+
+
+SciProfiles
+
+
+Encyclopedia
+
+
+JAMS
+
+
+Proceedings Series
+
+
+
+
+Follow MDPI
+
+
+LinkedIn
+
+
+Facebook
+
+
+Twitter
+
+
+
+
+
+
+
+Subscribe to receive issue release notifications and newsletters from MDPI journals
+
+
+Acoustics
+Acta Microbiologica Hellenica
+Actuators
+Administrative Sciences
+Adolescents
+Advances in Respiratory Medicine
+Aerobiology
+Aerospace
+Agriculture
+AgriEngineering
+Agrochemicals
+Agronomy
+AI
+Air
+Algorithms
+Allergies
+Alloys
+Analytica
+Analytics
+Anatomia
+Anesthesia Research
+Animals
+Antibiotics
+Antibodies
+Antioxidants
+Applied Biosciences
+Applied Mechanics
+Applied Microbiology
+Applied Nano
+Applied Sciences
+Applied System Innovation
+AppliedChem
+AppliedMath
+Aquaculture Journal
+Architecture
+Arthropoda
+Arts
+Astronomy
+Atmosphere
+Atoms
+Audiology Research
+Automation
+Axioms
+Bacteria
+Batteries
+Behavioral Sciences
+Beverages
+Big Data and Cognitive Computing
+BioChem
+Bioengineering
+Biologics
+Biology
+Biology and Life Sciences Forum
+Biomass
+Biomechanics
+BioMed
+Biomedicines
+BioMedInformatics
+Biomimetics
+Biomolecules
+Biophysica
+Biosensors
+BioTech
+Birds
+Blockchains
+Brain Sciences
+Buildings
+Businesses
+C
+Cancers
+Cardiogenetics
+Catalysts
+Cells
+Ceramics
+Challenges
+ChemEngineering
+Chemistry
+Chemistry Proceedings
+Chemosensors
+Children
+Chips
+CivilEng
+Clean Technologies
+Climate
+Clinical and Translational Neuroscience
+Clinics and Practice
+Clocks & Sleep
+Coasts
+Coatings
+Colloids and Interfaces
+Colorants
+Commodities
+Complications
+Compounds
+Computation
+Computer Sciences & Mathematics Forum
+Computers
+Condensed Matter
+Conservation
+Construction Materials
+Corrosion and Materials Degradation
+Cosmetics
+COVID
+Crops
+Cryptography
+Crystals
+Current Issues in Molecular Biology
+Current Oncology
+Dairy
+Data
+Dentistry Journal
+Dermato
+Dermatopathology
+Designs
+Diabetology
+Diagnostics
+Dietetics
+Digital
+Disabilities
+Diseases
+Diversity
+DNA
+Drones
+Drugs and Drug Candidates
+Dynamics
+Earth
+Ecologies
+Econometrics
+Economies
+Education Sciences
+Electricity
+Electrochem
+Electronic Materials
+Electronics
+Emergency Care and Medicine
+Encyclopedia
+Endocrines
+Energies
+Eng
+Engineering Proceedings
+Entropy
+Environmental Sciences Proceedings
+Environments
+Epidemiologia
+Epigenomes
+European Burn Journal
+European Journal of Investigation in Health, Psychology and Education
+Fermentation
+Fibers
+FinTech
+Fire
+Fishes
+Fluids
+Foods
+Forecasting
+Forensic Sciences
+Forests
+Fossil Studies
+Foundations
+Fractal and Fractional
+Fuels
+Future
+Future Internet
+Future Pharmacology
+Future Transportation
+Galaxies
+Games
+Gases
+Gastroenterology Insights
+Gastrointestinal Disorders
+Gastronomy
+Gels
+Genealogy
+Genes
+Geographies
+GeoHazards
+Geomatics
+Geometry
+Geosciences
+Geotechnics
+Geriatrics
+Glacies
+Gout, Urate, and Crystal Deposition Disease
+Grasses
+Hardware
+Healthcare
+Hearts
+Hemato
+Hematology Reports
+Heritage
+Histories
+Horticulturae
+Hospitals
+Humanities
+Humans
+Hydrobiology
+Hydrogen
+Hydrology
+Hygiene
+Immuno
+Infectious Disease Reports
+Informatics
+Information
+Infrastructures
+Inorganics
+Insects
+Instruments
+International Journal of Environmental Research and Public Health
+International Journal of Financial Studies
+International Journal of Molecular Sciences
+International Journal of Neonatal Screening
+International Journal of Plant Biology
+International Journal of Topology
+International Journal of Translational Medicine
+International Journal of Turbomachinery, Propulsion and Power
+International Medical Education
+Inventions
+IoT
+ISPRS International Journal of Geo-Information
+J
+Journal of Ageing and Longevity
+Journal of Cardiovascular Development and Disease
+Journal of Clinical & Translational Ophthalmology
+Journal of Clinical Medicine
+Journal of Composites Science
+Journal of Cybersecurity and Privacy
+Journal of Developmental Biology
+Journal of Experimental and Theoretical Analyses
+Journal of Functional Biomaterials
+Journal of Functional Morphology and Kinesiology
+Journal of Fungi
+Journal of Imaging
+Journal of Intelligence
+Journal of Low Power Electronics and Applications
+Journal of Manufacturing and Materials Processing
+Journal of Marine Science and Engineering
+Journal of Market Access & Health Policy
+Journal of Molecular Pathology
+Journal of Nanotheranostics
+Journal of Nuclear Engineering
+Journal of Otorhinolaryngology, Hearing and Balance Medicine
+Journal of Personalized Medicine
+Journal of Pharmaceutical and BioTech Industry
+Journal of Respiration
+Journal of Risk and Financial Management
+Journal of Sensor and Actuator Networks
+Journal of Theoretical and Applied Electronic Commerce Research
+Journal of Vascular Diseases
+Journal of Xenobiotics
+Journal of Zoological and Botanical Gardens
+Journalism and Media
+Kidney and Dialysis
+Kinases and Phosphatases
+Knowledge
+Laboratories
+Land
+Languages
+Laws
+Life
+Limnological Review
+Lipidology
+Liquids
+Literature
+Livers
+Logics
+Logistics
+Lubricants
+Lymphatics
+Machine Learning and Knowledge Extraction
+Machines
+Macromol
+Magnetism
+Magnetochemistry
+Marine Drugs
+Materials
+Materials Proceedings
+Mathematical and Computational Applications
+Mathematics
+Medical Sciences
+Medical Sciences Forum
+Medicina
+Medicines
+Membranes
+Merits
+Metabolites
+Metals
+Meteorology
+Methane
+Methods and Protocols
+Metrology
+Micro
+Microbiology Research
+Micromachines
+Microorganisms
+Microplastics
+Minerals
+Mining
+Modelling
+Molbank
+Molecules
+Multimodal Technologies and Interaction
+Muscles
+Nanoenergy Advances
+Nanomanufacturing
+Nanomaterials
+NDT
+Network
+Neuroglia
+Neurology International
+NeuroSci
+Nitrogen
+Non-Coding RNA
+Nursing Reports
+Nutraceuticals
+Nutrients
+Obesities
+Oceans
+Onco
+Optics
+Oral
+Organics
+Organoids
+Osteology
+Oxygen
+Parasitologia
+Particles
+Pathogens
+Pathophysiology
+Pediatric Reports
+Pets
+Pharmaceuticals
+Pharmaceutics
+Pharmacoepidemiology
+Pharmacy
+Philosophies
+Photochem
+Photonics
+Phycology
+Physchem
+Physical Sciences Forum
+Physics
+Physiologia
+Plants
+Plasma
+Platforms
+Pollutants
+Polymers
+Polysaccharides
+Poultry
+Powders
+Proceedings
+Processes
+Prosthesis
+Proteomes
+Psychiatry International
+Psychoactives
+Psychology International
+Publications
+Quantum Beam Science
+Quantum Reports
+Quaternary
+Radiation
+Reactions
+Real Estate
+Receptors
+Recycling
+Religions
+Remote Sensing
+Reports
+Reproductive Medicine
+Resources
+Rheumato
+Risks
+Robotics
+Ruminants
+Safety
+Sci
+Scientia Pharmaceutica
+Sclerosis
+Seeds
+Sensors
+Separations
+Sexes
+Signals
+Sinusitis
+Smart Cities
+Social Sciences
+Société Internationale d’Urologie Journal
+Societies
+Software
+Soil Systems
+Solar
+Solids
+Spectroscopy Journal
+Sports
+Standards
+Stats
+Stresses
+Surfaces
+Surgeries
+Surgical Techniques Development
+Sustainability
+Sustainable Chemistry
+Symmetry
+SynBio
+Systems
+Targets
+Taxonomy
+Technologies
+Telecom
+Textiles
+Thalassemia Reports
+Therapeutics
+Thermo
+Time and Space
+Tomography
+Tourism and Hospitality
+Toxics
+Toxins
+Transplantology
+Trauma Care
+Trends in Higher Education
+Tropical Medicine and Infectious Disease
+Universe
+Urban Science
+Uro
+Vaccines
+Vehicles
+Venereology
+Veterinary Sciences
+Vibration
+Virtual Worlds
+Viruses
+Vision
+Waste
+Water
+Wind
+Women
+World
+World Electric Vehicle Journal
+Youth
+Zoonotic Diseases
+
+
+Subscribe
+
+
+
+
+
+
+
+© 1996-2024 MDPI (Basel, Switzerland) unless otherwise stated
+
+
+
+Disclaimer
+
+
+Disclaimer/Publisher’s Note: The statements, opinions and data contained in all publications are solely
+those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or
+the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas,
+methods, instructions or products referred to in the content.
+
+
+Terms and Conditions
+
+
+Privacy Policy
+
+
+
+
+
+
+
+We use cookies on our website to ensure you get the best experience.
+Read more about our cookies here.
+
+
+Accept
+
+
+
+
+
+
+Share Link
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Copy
+
+
+
+clear
+
+
+
+
+
+Share
+
+
+
+
+
+https://www.mdpi.com/1400944
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+clear
+
+
+Back to TopTop
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

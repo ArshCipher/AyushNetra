@@ -1,0 +1,480 @@
+
+
+
+
+
+
+The cell as secret agent—autonomy and intelligence of the living cell: driving force of development - Academia.edu
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      Skip to main content
+    
+
+Academia.edu no longer supports Internet Explorer.To browse Academia.edu and the wider internet faster and more securely, please take a few seconds to upgrade your browser.
+ArticlesSectionsFundamentalAquatic ScienceBiochemistryBiophysicsCell BiologyDevelopmental BiologyEcologyEcology, Evolution, Behavior and SystematicsGeneticsInsect ScienceMicrobiologyMolecular BiologyParasitologyPlant ScienceStructural BiologyVirologyTranslationalImmunologyMolecular MedicineNeuroscienceAppliedAgricultural SciencesAnimal Science and ZoologyBiotechnologySoil ScienceSpecial IssuesEditorial BoardMoreAbout the JournalAbout the JournalAuthor GuidelinesEditorial ProcessEditorial PoliciesEditor GuidelinesPeer Review GuidelinesSpecial Issues GuidelinesStyle GuideAPC Fee & Waiver PolicyOpen Access PolicyStatement on Controversial ArticlesContact Editorial OfficeView All Academia.edu JournalsAbout Academia.eduAcademia Biology is part of Academia.edu263M registered users55M papers uploadedUsed by academics at top universitiesShare your research and track your impact with Academia.eduSUBMIT AN ARTICLEArticlesSectionsSpecial IssuesEditorial BoardAbout the JournalSUBMIT AN ARTICLEBackAbout the JournalAuthor GuidelinesEditorial ProcessEditorial PoliciesEditor GuidelinesPeer Review GuidelinesSpecial Issues GuidelinesStyle GuideAPC Fee & Waiver PolicyOpen Access PolicyStatement on Controversial ArticlesContact Editorial OfficeView All Academia.edu JournalsAbout Academia.eduAcademia Biology is part of Academia.edu263M registered users55M papers uploadedUsed by academics at top universitiesShare your research and track your impact with Academia.eduSUBMIT AN ARTICLEBackFundamentalAquatic ScienceBiochemistryBiophysicsCell BiologyDevelopmental BiologyEcologyEcology, Evolution, Behavior and SystematicsGeneticsInsect ScienceMicrobiologyMolecular BiologyParasitologyPlant ScienceStructural BiologyVirologyTranslationalImmunologyMolecular MedicineNeuroscienceAppliedAgricultural SciencesAnimal Science and ZoologyBiotechnologySoil ScienceSUBMIT AN ARTICLE
+
+
+
+3832 Views888 Downloads11 PagesDownload PDFTOCTable of Contents
+
+
+Table of Contents
+
+
+
+Ford and van Wijnen: The cell as secret agent—autonomy and intelligence of the living cell: driving force of development
+
+
+
+Review articleThe cell as secret agent—autonomy and intelligence of the living cell: driving force of development
+
+Brian J. Ford [1]
+
+
+Author Affiliations
+
+
+1Hon FRMS, Hon FLS, Fellow of Cardiff University, Cambridge, England.
+
+
+Academic Editor(s):
+
+Andre J. van Wijnen
+
+
+
+
+
+Cite paper Ford BJ. The cell as secret agent—autonomy and intelligence of the living cell: driving force of development. Academia Biology 2023;1. https://doi.org/10.20935/AcadBiol6132
+
+DOI: https://doi.org/10.20935/AcadBiol6132
+
+
+
+Received: 11 Jul 2023, 
+Accepted: 25 Aug 2023, 
+Published: 11 Oct 2023
+
+
+Open Access
+© 2023 copyright by the authors. This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY). https://creativecommons.org/licenses/by/4.0/
+
+
+
+
+
+Abstract
+The related disciplines of ecology and evolution pay little heed to the essential driver of development, the single living cell. We cannot comprehend the realities of population dynamics and evolutionary impetus without the cell being at the heart of our considerations. Biologists emphasize the importance of the organism, and imperatives derived from Cartesian reductionism underpin contemporary interpretations of multicellular organisms and the manifestation of life in protists. We search for increased resolution and greater magnification; however, the crucial contribution of the entire single living cell is conventionally overlooked. Our failure to elucidate the mechanisms underpinning the phenomenology of response in the living cell is seen as a failure to interpret the physics of metabolic and sensory processes, but life transcends physics. The responsive behavior of living cells and their ability to solve novel problems have not been resolved, and our standard model physics is itself not up to the task. It is here posited that living organisms survive and proliferate through complex mechanisms inimical to conventional scientific analysis. To watch life at work it is the lower-power lens we need, not the high-resolution microscope.
+
+
+
+1. Introduction
+The related disciplines of ecology and evolution pay little heed to the essential driver of development, the single living cell. Much attention has been paid to communities of cells, and even more to the minuscule components that drive the genetics and physiology of cells [1]; but the functioning of the entire cell, and how it responds to its immediate environment, is missing. We cannot comprehend the realities of population dynamics and evolutionary impetus without the cell being at the heart of our considerations. Biologists emphasize the importance of the organism and imperatives derived from Cartesian reductionism underpin contemporary interpretations of multicellular organisms and the manifestation of life in protists. We search for increased resolution and greater magnification; However, the crucial contribution of the entire single living cell is conventionally overlooked. Our failure to elucidate the mechanisms underpinning the phenomenology of response in the living cell is seen as a failure to interpret the physics of metabolic and sensory processes; but life transcends physics [2]. Cells are inherently autonomous, intelligent, and heuristic. The responsive behavior of living cells and their ability to solve novel problems have not been resolved and our standard model physics is itself not up to the task. It is here posited that living organisms survive and proliferate through complex mechanisms inimical to conventional scientific analysis. To watch life at work it is the lower-power lens we need, not the high-resolution microscope.
+
+
+2. Post Darwinian evolution
+At the core of living communities, and impelling the momentum of evolution, is the response of the individual living cell. We have become transfixed by Darwinian evolution—indeed, Charles Darwin (1809–1882) has been widely hailed as the greatest of all Victorian scientists [3] even though his essential concept of natural selection cannot account for the development of organs like the eyes, and the origin of iridescent color in butterflies and birds is predicated, not on the activity of the creature, but on the individual adaptation of single cells that create the chitinous nanostructures which will reflect light at specific wavelengths. Natural selection ignores the crucial component—the living cells whose choreographed community creates the evolved whole part.
+The role of Charles Darwin in advancing our understanding of organic evolution has been overstated. Darwinian evolution was a late arrival on the scene, and it accounts for little. The phrase “survival of the fittest” was not coined by Charles Darwin, but by Herbert Spencer; years before Darwin wrote his book; and “natural selection” was a mechanism borrowed from Darwin’s correspondent Patrick Matthew. The word “evolution” is hardly ever mentioned in any of Charles Darwin’s writings. To comprehend evolution and the interrelationships that give us the fluctuating equilibrium of living communities of disparate organisms we must consider living cells—not the minuscule components of which they are comprised, but the whole cell as an entity.
+
+
+3. The mechanistic imperative
+Our era of Cartesian reductionism belies the true nature of life. Standard model physics and its satellite sciences have been dignified as a Theory of Everything [4], more recently also known as the Final Theory, Master Theory, or Ultimate Theory. A recent article assures readers that “Physicists are on the hunt for a “theory of life” that explains why life can exist” [5] which reinterprets the principle that “life is physics” previously expounded in 2010 [6] and expanded the following year [7]. The physical propensities of matter are regularly cited as underpinning living systems [8] to such an extent that physics is construed as accounting for the meaning of life [9] and the behavior of people is dismissed as a flow system that is essentially the same as that of a river, the bizarre principle of “constructal law” which shows that all living systems are subject to the “law of physics of evolutionary design” [10]. Bejan called this a new law of nature: “For a finite-size system to persist in time (to live), it must evolve in such a way that it provides easier access to the imposed currents that flow through it” [11]. We can only admire the remarkable progress that the principles of physics have brought to bear on genetics and gene sequencing, but we must not get above ourselves. The intricate mechanisms of life within the whole cell are far above physics.
+For over a decade, we have been informed by the repeated insistence that computers will equate to the human brain [12] although the organic functionality of the living neuron has nothing in common with the limited digital prescription of a computer driven by algorithms that have been coded by youngsters. These current concepts have acquired an internal self-referential validity, but they concern trite and superficial manifestations of a living system and fail to comprehend its complexity. The self-regulation and capacity for adaptability manifested by each living cell are far beyond the reach of digital computation.
+
+
+4. A delusion of physics
+To me as a biologist, the outstanding conundrums of life are not those that seek to reconcile our understanding of entropy with metabolism, or to construe a digital model that regulates evolutionary adaptation; they are how organisms behave, and interact, and resolve problems as essentially autonomous organisms. The unimpeded drive toward the equivalence of life with digital models was launched by the Hungarian mathematician and polymath Neumann János Lajos, later automatopon that the human brain, essentially, functioned as a digital computer [13] and from this an idea was developed that, at a hypothetical juncture, computers would equate to, and thereafter supersede, human abilities in an event termed the “technological singularity” [14]. These ideas stemmed from early work on robotics which, like our present-day preoccupations, fail to comprehend the majestic complexities of the living cell [15].
+As early as 1949 the American-born inventor W. Grey Walter (1910–1977) manufactured autonomous robot-like battery-powered machines that used reflective signals detected by rotating photoelectric cells to avoid obstacles. Walter claimed that they were as intelligent as a two-celled microorganism. This preposterous presumption went further; he gave them a binomial name as if they were a life-form, Machina spectulatrix [16]. He wrote about his little models as if they were close to life and in some ways superior (Figure 1):
+
+
+Figure 1
+W. Grey Walter and his wife in Bristol, England, demonstrate Machina spectulatrix, a photocell-oriented battery-powered a automaton which he claimed had the capacity of a two-celled organism. Such hubris has marked out the failure to comprehend the complexity of living organisms since the time of Descartes.
+
+
+
+The machines are fitted with a small flash-lamp bulb in the head which is turned off automatically whenever the photocell receives an adequate light signal. When a mirror or white surface is encountered the reflected light from the head-lamp is sufficient to operate the circuit controlling the robot’s response to light, so that the machine makes for its own reflection; but as it does so, the light is extinguished, which means that the stimulus is cut off—but removal of the stimulus restores the light, which is again seen as a stimulus, and so on. The creature therefore lingers before a mirror, flickering, twittering, and jigging like a clumsy Narcissus. The behavior of a creature thus engaged with its own reflection is quite specific, and on a purely empirical basis, if it were observed in an animal, might be accepted as evidence of some degree of self-awareness. In this way the machine is superior to many quite “high” animals who usually treat their reflection as if it were another animal, if they accept it at all. [17]
+
+This grossly overstated interpretation of the response of a simply designed photoreceptor-controlled automaton reinforced the notion that humans were no more than machines. In a pre-electronic era, the notion of life as a mechanical contrivance had been cultivated for centuries and is rich in resonances of the teachings of René Descartes (1596–1650), the seventeenth-century philosopher who had written of animals as organic automata incapable of thought [18]. His view popularized the bête-machine (animal mechanism) which, with the dogma of cogito ergo sum (I think, therefore I am), set philosophers thinking instinctually of life as a mechanical process. Surprisingly, neither of these suppositions was invented by Descartes. The notion of animals as primarily mechanical has its roots in antiquity, with the concept of the influences of the four humors, and the dawn of medical materialism lay, not just with Descartes, but was later to emerge with the lesser-known French philosopher Julien Offray de La Mettrie (1709–1751) who first coined the term l’homme machine (machine man) [19]. Descartes’ most familiar coinage is widely expressed in scholarly Latin as cogito ergo sum, although (in order to make it more assimilable to his readers) Descartes has published the same phrase in French as: je pense, donc je suis. The original coinage of the truism “I think, therefore I am” lay not with Descartes but with Gómez Pereira (1500–1567), a Spanish physician and philosopher [20] who, in arguing for the introduction of empiricism into medical practice, proposed the phrase. His words were adopted 83 years later by Descartes and have ever since been attributed to him, “Cogito ergo sum”—although they were not, after all, published by him.
+
+
+5. Pioneering microscopists witness the cell
+For almost four centuries our thinking has originated from this mechanistic interpretation of life. During the Victorian era, microscopists were diverted by the study of the living cell, and cell behavior became a popular topic for scholarly investigation. Most of the unprecedented, revelatory observations in the seventeenth century of Antony van Leeuwenhoek (1632–1723) were founded on his study in real time of living cells, and his precise descriptions of the cells’ behavior are meticulously recorded, such as his detailed study of spermatozoa (Figure 2):
+
+
+Figure 2
+Antony van Leeuwenhoek’s painstaking observations of spermatozoa gave an insight into fertilization. The drawings he instructed his limner to obtain give an accurate representation of the microscopical appearance of these highly motile cells. The drawing was sent in a missive to Herman Boerhaave on August 26, 1717.
+
+
+
+I had seen such a multitude of live animalcules, more than a million having the size of a grain of sand and moving in a space. They … were equipped with a tail with five to six times the body length. They progressed in a snake-like motion helped by their tail. [21]
+
+Leeuwenhoek’s meticulous descriptions of the behavior of single cells allow us now to identify precisely which microorganisms he was describing. Similarly, his remarks on discovering motile cells of the protozoan Giardia are precise and accurate:
+I have sometimes also seen tiny creatures moving very prettily, some of them a bit bigger, others a bit less, than a blood-globule but all of one and the same make. Their bodies were somewhat longer than broad, and their belly, which was flattish, furnished with sundry little paws, wherewith they made such a stir in the clear medium and among the globules that you might even fancy you saw a woodlouse running up against a wall; and albeit they made a quick motion with their paws, yet for all that they made but slow progress. [22]
+During the Victorian era, observations of single living cells continued to preoccupy microscopists and the groundwork for our understanding of the nature of life was established. It is little known that Joseph Leidy (1823–1891) who was eminent as an American paleontologist specializing in dinosaurs, went on to produce some of the most vivid and accurate accounts of the behavior of amebas. On his fiftieth birthday, he was given a Hartnack microscope by his good friend Clarence S. Bement (1843–1923) and he abandoned his ongoing research in paleontology to devote himself henceforth to the microscope, publishing detailed and painstaking accounts for the editor of the U.S. Geological Survey, the journal in which he had previously published his dinosaur discoveries. His accounts of the behavior of these organisms were vivid (Figure 3):
+
+
+Figure 3
+Best known for his dinosaur discoveries, the American paleontologist Joseph Leidy (at the age of 50) devoted his life to microscopical research and his observations of the fluttering movements of a testate ameba appeared in his monograph of 1879. He named it Hyalosphenia papilio, an appropriate specific epithet.
+
+
+
+I have collected it from early spring to late autumn, and have retained it alive in sphagnum, in a glass case, through the winter. During the Christmas holidays, I have repeatedly exhibited it, under the living conditions, to the admiration of friends. From its delicacy and transparency and its bright colors and form, as it moves among the leaves of sphagnum, desmids, and diatoms, I have associated it with the idea of a butterfly hovering among flowers. I observed many individuals of the same singular animal above indicated, but now, understanding its nature, I described it as Difflugia (Hyalosphenia) papilio. [23].
+
+Meanwhile in Europe, two German microscopists, Oskar Hertwig (1849–1922) and his brother Richard (1850–1937), were using the microscope to investigate the embryology of the principal body cavity of multicellular animals, the celom. Oskar demonstrated the fertilization of ova by sperm, observed that a mitotic cell divides along its long axis (later known as Hertwig’s Rule), then wrote that nucleic acid, now identified as DNA, is crucial for inheritance, and further concluded that all the nuclei in an embryo originate from the zygotic nucleus [24]. The discovery of DNA had been made in Switzerland by Johannes Miescher (1844–1895) when he precipitated what he subsequently called “nuclein” from isolated cell nuclei with a 1:100,000 solution of Na2CO3 and observed its dissolution when the pH was subsequently lowered [25]. Hertwig was quick to concur that this was the substance that transmitted hereditable characteristics from one generation to the next. This opened the door to cell biology that was to re-emerge in the latter half of the twentieth century, successfully laid down by diligent Victorian investigators painstakingly observing living cells.
+
+
+6. Live cell imaging
+No longer do cell biologists painstakingly observe the behavior of single cells. They dissect the cell and study the details of genes, mitochondria, and the ribosomes; alternatively, they observe the behavior of cell communities in culture as they respond to stimuli en masse. Current research on the microscopy of the living cell does not concern itself with the way individual cells behave and interact, as individuals, but as mechanistic components of a system. Indeed, the term Live Cell Imaging is defined online as “the study of living cells using time-lapse microscopy” and present-day research centers on the movement and location of fluorescent proteins and synthetic fluorophores in flickering high-speed images that do not allow us to observe the methodical behavior and considered movements of each autonomous single cell [26].
+Similarly, research on brain function has focused on the neurons as a physical network of cells that communicate via the synapses through action potentials and chemical neurotransmitters. It can be shown that discrete neurons are far more complex than these simplistic, mechanically-based conventions. I have shown that neurons think for themselves. A neuron at rest generates a resting membrane potential of −50 mV between the interior and the exterior of the cell. When stimulated, an action potential can be generated at a synapse as the neuron releases a neurotransmitter that can either excite or inhibit its neighboring neuron from firing an action potential of its own. It is popularly said that “neurons are essentially electrical devices” [27] but this is misleading. An electrical signal in an electronic device appears as electrons travel through a conductor, whereas the electrical signals we detect from neurons are created as ions are transported across the neuronal membrane. This “electrical” interpretation fails to grasp the reality: shifts in ionic balance are the consequence of chemical changes within the neuron, and this results from the multifarious activities of the cell. We can measure electrical signals within striated muscle, but it would stretch a point to insist that an athlete runs because electrical devices within the legs caused them so to do. The race was run because of the subjective desire to partake and the seductive lure of competitiveness; the electrical signals are the downstream manifestation of invoking consciously controlled muscle contraction so, although we may detect electrical signals from the athlete’s working musculature, it does not imply that the legs of active athletes are electrical devices. W. Gray Walter attempted to harness such an analogy; he was wrong. This mechanistic approach stems from the insistence that living organisms are machines and this pervasive attitude diverts our attention from the majestic realities of life.
+
+
+7. The brain is not a computer
+Action potentials emitted by neurons can be detected as electrical signals with +30 mV and a frequency of ≈40 Hz which can be played back as audio. The result is an irregular buzzing sound. It is an irritating noise. Each peak in the trace corresponds to the discharge of a single action potential. Of particular interest to me is not the entire trace, as conventionally recorded, but the modulations within each neuron spike. These could be identified after adjusting the playback frequency to allow the perturbations within the high-amplitude region of the trace to emerge. Playing these recordings at greatly reduced speed reveals a distinct alteration between each of the spike signals: we can experience the language of neurons, rather than the mere cacophony [28]. It is clear that intraneuronal data-processing and decision-making are the key to comprehending the functioning of the brain: the simple findings of what happens at the synapses are remote from the processes that each neuron painstakingly conducts. It is not the brain that does the thinking; each neuron thinks for itself (Figure 4).
+
+Figure 4
+(a) Recordings made from SH-SY5Y neuroblastoma cells in vitro reveal the trace of the “neuron spike” recordings that may be detected at ≈40 Hz as the action potential increases the charge across the cell membrane from −50 mV to +30 mV. Played as an audio file, the impression is a buzzing sound approximating to mains frequency. (b) Increasing the temporal separation within each discrete spike reveals subtle modulations between each emission. As an audio file, the sound is reminiscent of seabirds calling as they roost on a cliff. The neurons are communicating no mere “go-” or “no-go” binary impulses, but are manifesting some of the basic subtleties of a language.
+
+
+We may gain an understanding of the uncomprehended complexity of each cell’s behavior through the consideration of the testate amebas that so preoccupied Leidy (supra). These single-celled organisms select species-specific building materials and cement them together to produce a protective shell. They were known in the 1830s and were described in meticulous detail by Christian Gottfried Ehrenberg (1795–1876) in a revolutionary book that emphasized the resonances between component cells and the multicellular organisms which they comprise [29]. Other creatures do this. The caddisflies of the Trichoptera similarly construct protective cases in which they live and are celebrated for their ingenuity in so doing [30] although the purpose remains unproven [31] (Figure 5).
+
+Figure 5
+(a) The elaborate nature of a caddisfly case is clearly exemplified in this artwork created for the Hitchcock Center for the Environment at Amherst, MA. These trichopterans are regarded as exhibiting remarkable manipulative abilities in performing this task, which clearly demonstrates the ingenuity of some sophistication. (b) Testate amebas, such as this Difflugia, construct similar protective theca utilizing species-specific raw materials (in this case grains of silica sand). Unlike the trichopteran larvae, we know of no relevant organelles or sensory systems in these organisms, yet they obtain results comparable to those of highly developed insect larvae.
+
+
+However, consider that the Trichopteran larva is well equipped with a brain and eyes, appendages with manipulative claws, and a muscular body with cement-secreting glands; it has evolved the functional infrastructure it needs to perform its task. The ameba, by contrast, is a formless cell without any such refinements, however, it manages to perform the same task as its arthropod descendant. This cell is autonomous and takes its own heuristic decisions. The ameba’s purpose-built home is more refined, for—unlike the caddisfly—it selects specific components from a confused substrate and assembles them with greater precision. The task performed by the single cell is superior in complexity to that undertaken by the insect larva. We may celebrate the caddisfly as a “stonemason” [30] but it is the single cell that is the architect of life.
+Certainly, if a testate ameba can select specific building materials and cement them together to produce an exquisitely shaped vase, it cannot be logically argued that the highly refined human neuron merely fires (or does not fire) an ionic signal in the “go-” or “no-go” manner of a transistor [2]. The ineffable complexity of the testate amebas was captured by the German microscopist Adolf Paul Schulze (1840–1891). Studies of the fine pseudopodia of these amebas, in which fine inclusions of bacterial dimensions travel ceaselessly up and down each cytoplasmic strand, seemingly with the intention of traffic on a distant highway and rapidly responding to microenvironmental contingency, emphasize the complexity and organizational refinement of organisms customarily regarded as “simple”. In truth, they are unfathomably complex. Schulze’s images were widely reproduced thereafter [32] (Figure 6).
+
+Figure 6
+The German microscopist Adolf Schulze produced detailed studies of testate protists, and this vivid portrayal of Gromia oviformis emphasizes the organizational complexity and the refinement of response exhibited by these single-celled organisms. The notion that the highly specialized neuron is merely “a transistor” cannot be substantiated.
+
+
+
+
+8. Cell intelligence
+Cells exhibit intelligence. The testate amebas are clearly ingenious, whereas the marine rhodophyte alga Antithamnion provides us with an extraordinary insight into the intelligence of the living cell [33]. Each algal cell displays a capacity for autonomous problem-solving. In this instance we can truly connote the behavior of the cell with intelligence. Self-repair of damaged Antithamnion filaments is known, and a healing response has been documented. A hormone-like glycoprotein with α-D-mannosyl residues acts as a signaling protein [34]. As we would expect, the problem has been viewed with Cartesian orthodoxy, and addressed by a reductive study of the biochemical markers that accompany the phenomenon. I am concerned with how each cell responds. What matters is not the chemistry, but what each living cell decides to do (Figure 7).
+
+Figure 7
+(a) Frame of an Antithamnion filament from a 16 mm cinemicrograph by Pickett-Heaps under phase-contrast illumination. The central cell has been disrupted with a steel needle rupturing the cell wall and causing the cytoplasmic contents to diffuse into the surrounding medium. The central cell has been destroyed by this intervention. (b) When 12 hours have elapsed, freshly secreted cellulose is sealing the wound between the ruptured cell walls. We have no knowledge of the mechanisms that could underpin such a process. The cytoplasmic contents of the depleted cell  is being reinstated and normal metabolism will shortly be restored. The scale bar represents 50 μm. (c) After 24 hours, the experimentally severed filament is restored close to its original state. The recognition of damage by a neighboring cell, and the institution of carefully choreographed procedures to restore the damaged cell to full functionality, reveals high order sensory and decision-making propensities.
+
+
+The response of Antithamnion to the destruction of a cell within the filament is astonishing. In these uniseriate ceramiacean rhodophytes, intercalary cells grow in a filamentous colony through the formation of new cells in transverse bands, a mode of asexual reproduction defined as “band growth”. Under real-world conditions, the breakage of a cell in the filament will result in the continued growth of both newly separated components into discrete colonies. The only situation in which the filamentous cells freshly separated from their neighbor can remain in apposition lies in the microscopist’s preparation. Were the filament to be broken by an onrush of water or being stepped upon by a passing prowler, the severed ends would inevitably become widely separated.
+In this case they are prevented from separation solely because they are constrained on the microscopist’s slide. How the cells react cannot be in a manner for which evolutionary adaptation has prepared them. When an intercalary cell is cut across with a steel needle, the cell wall is divided, and the contents of the disrupted cell lyse out into the surrounding medium. Within hours, we can witness the cell’s autonomous ability to diagnose the situation and seek to rectify it. The adjacent undamaged cells respond to their destroyed neighbor by cytoplasmic enlargement followed by mitosis and the expansion of new cytoplasm into the empty cell wall. This process completes over 24 hours. By the time 36 hours have elapsed, the previously ruptured cell has been restored to full function and, even more remarkably, the divided cell wall has been realigned and its structural integrity restored. This phenomenon has been captured on a 16 mm film by Pickett-Heaps and my subsequent examination of the film, frame by frame, eventually revealed that the repair and reinstatement of the ruptured cell can only be completed through unequivocal cell intelligence [35].
+The response is definitively intelligent—constructively rectifying an unforeseeable event. The adjacent cells have to recognize the problem (through senses of which we are unaware), decide upon a course of remedial action (using incomprehensible cell intelligence), initiate topographical realignment (without any template of which we can conceive), expand through mitotic divisions to produce fresh cell contents (utilizing system analysis, the nature of which we can only guess), re-create new cell wall material (secreted by organelles that have yet to be identified), and repair, in some inconceivable manner, the cell structures damaged in the laboratory. Intelligent decision-making and ingenious restitution allow the single cell to restore life to the remains of its vanquished neighbor. Such remarkable behavior by an ostensibly lowly alga is beyond our comprehension. However, nobody realizes the fact.
+Since our schooldays we have been instructed to regard an ameba as a lowly organism, formless, and without structure. However, they can adjust their rate of reproduction to the available food supply, and hunt and retrieve the food they need, and many (when their hospitable environment is compromised) can survive in a secure and resistant form until conditions improve. Amebas were a topic of philosophical inquiry for pioneering microscopists and the ineffable complexity of these seemingly simple cells, competently observed, can teach us much [36]. Although it is frequently asserted that a computer can closely approximate the capacity of the human brain, I here emphasize that single cells have capacities that no conceivable digital device could hope to model, let alone replicate. For a computer to show equivalence to a living cell like that of an Antithamnion colony I would propose the following test: Three computers on a local area network are situated side-by-side on the floor of the laboratory. On a Friday afternoon, the computer in the middle is cut apart with a blowtorch and the contents scattered nearby. The laboratory is then locked shut for the entire weekend. On the following Monday morning, if the damaged computer has been restored and is now functioning perfectly, then these computers are primitively modeling some aspects of a single living cell. If (as one suspects) they remain unchanged since their wrecked condition prior to the weekend, then the equivalence to a living cell has not been attained. Even if the experiment were induced to work, it would still not show mastery over the cell; living cells construct themselves by metabolic processes, using raw materials encountered through browsing, and fueling their activities through what they consume. Our computers need an elaborate factory staffed by humans for their manufacture, and they rely on an external source of electricity for their energy supply. Our hubris in assuming that even the most advanced digital systems can bear homologous comparison to primitive living cells is discomfiting and absurd. Likewise, the notion of artificial intelligence (AI) is fanciful. It is certainly artificial, although cannot be considered as intelligent [15]. Such systems are constrained by information that has been digitized, and the overwhelming majority of living phenomena are not amenable to current concepts of digitization. The proportion of human experience that is available through digital resources is a minute component of the whole [37]. The lowly algal cell can teach us much about the areas of ignorance that surround science still.
+
+
+9. Conclusions
+Life, physicists claim, is physics. Current scientific thinking tends fancifully to equate the propensities of living organisms with the facility of digital computing. This consideration of single cells reveals levels of ingenuity that transcend our understanding of evolution and how communities function, and greatly surpasses any foreseeable digital comprehension. Unambiguous signs of intelligence can be seen in the manner in which living cells recognize a serious situation and devise remedial responses that will rectify the damage. Only a consideration of the interaction and choreographed autonomy of the single living cell can give us a true understanding of the healing of our wounded bodies, when cells undertake to repair the microscopic plumbing of the peripheral vascular system and the reconstruction of healed skin. We praise the surgeon for their skill during an operation that leaves little scarring, heedless of the fact that the wound looked like a pasty crudely stapled together at the conclusion of the procedure. Unseen labors allow the cells to recognize and repair what the doctor’s knife has crudely inflicted upon the body. The smooth post-operative skin is rebuilt, the capillaries methodically reconstructed, and the five skin layers meticulously re-established. Similarly, the growth on the host of a parasitic plant like the dodder Cuscuta or the mistletoe Viscum involves precise sensory awareness, followed by the judicious alignment of replicating cells, the dissolution of the host xylem vessels and phloem tissue, enabling fusion of the vascular systems of the two genera. This is all reconstructed micro-anatomy in a sequence that is, in any given case, unique to that situation. The mastery of the cell dictates the result (Figure 8).
+
+Figure 8
+The complexity of the single cell is exemplified by this study of the aquatic ciliate Paraholosticha muscicola by my colleague Robert Berdan. We know little of its senses and heuristic potential. No digital model can address such structural and functional complexity.
+
+
+We should also envision the neuron as a discrete living cell, rather than the unitary component of a grander organ, for then we can see that somatic death cannot be instantaneously invoked even through decapitation. Most of the cerebral neurons following decapitation must remain unaware that anything has happened, until – in time – they run short of nutriment and oxygen and become inactivated through the accumulation of carbon dioxide and other metabolites [38]. The recent experiments involving the detection of neural activity of porcine brains have created an international sensation, with numerous published claims that this “revolutionizes our understanding” after the announcement in Nature [39]. Although these experiments created worldwide interest in academia and elsewhere, a vitalistic understanding of the single, living cell would account for the phenomenon. At the moment of our idea of death, all the cells of the body are in reality alive and brain cells can certainly survive for hours. Twenty years ago, Anna Bågenholm (1970–), a Norwegian medical student, fell and was trapped under the water of a freezing stream. After intensive treatment for almost four hours (during which time she was clinically dead) faint cardiac activity was detected, and she later recovered. The idea of a computer-like organ surviving for so long is difficult to comprehend, whereas the concept of individual neurons living on under conditions of metabolic stress is easier to grasp. At the moment when the body seems to die, all of its component cells remain viable. There is always life after death [38, 39]. Indeed, as this article goes to press Parnia et al. are reporting episodes where patients suffering cardiac arrest reported the recall of events up to an hour later, even with marked cerebral ischemia [40].
+
+
+10. Discussion
+Our fascination with abstruse mathematical modeling and the current preoccupation with physics beguiles us into a belief that we are close to embracing a “theory of everything” when, in reality, there are incomprehensibly large tracts of understanding that a few are troubling to embrace. Current philosophy admits that cells exhibit sentience and even consciousness [41] although these constructs assume that cellular function might be explained through biophysics, and they say nothing about the functional abilities of the living cell.
+I have demonstrated that cells are more than biochemistry and physics: they are intelligent. The single cell of a lowly rhodophyte alga reveals principles that are not amenable to digitization or through solution through physics, just as the single neuron will account for the continued functioning of the brain long after the “death” of the organism. There is clearly a need to embrace a concept of vitalism that can reveal more about our ignorance than the trivial achievements of the most sophisticated digital computer software. Living cells perform acts of unimaginable intricacy and we can evince ingenuity in so many simple microorganisms. We need to study what they do and probe the sheer vitalism of how they live their complex lives, for this is the driving force of evolutionary development. Cell intelligence will provide a revolution in understanding how the brain might function and shows us much of the unfathomable realms of biology with which we have yet to engage. Living organisms are themselves communities of curious, adaptable, and thoughtful living cells, and evolution can proceed only when cells change their ways. We will not resolve the existence of organisms in communities until we can comprehend the cellular community that lies within. For decades I have held that the living cell is intelligent. This is what we need to understand.
+
+
+
+
+Acknowledgments
+The author is grateful to Dr. Jeremy Pickett-Heaps, Mr. Robert Berdan, Dr. Dorian Aur, Prof. John Cairns jr, Sir Andrew Huxley, Dr. Walter McCrone, and Mr. Ted Hill for their advice over many decades.
+
+
+Funding
+The author declares no financial support for the research, authorship, or publication of this article.
+
+
+Author contributions
+The author confirms sole responsibility for this work. The author approves of this work and takes responsibility for its integrity.
+
+
+Conflict of interest
+The author declares no conflict of interest.
+
+
+Data availability statement
+Data supporting these findings are available within the article, at https://doi.org/10.20935/AcadBiol6132, or upon request.
+
+
+Institutional review board statement
+Not applicable.
+
+
+Informed consent statement
+The author declares that no human participants were involved in this study.
+
+
+Sample availability
+The author declares that no physical samples were used in this study.
+
+
+Publisher’s note
+Academia.edu stays neutral with regard to jurisdictional claims in published maps and institutional affiliations. All claims expressed in this article are solely those of the authors and do not necessarily represent those of their affiliated organizations, or those of the publisher, the editors, and the reviewers. Any product that may be evaluated in this article, or claim that may be made by its manufacturer, is not guaranteed or endorsed by the publisher.
+
+
+
+References
+
+
+1
+Siekevitz P. Powerhouse of the cell. Sci Am. 1957;197(1):131–44. Available from: https://www.jstor.org/stable/24940890
+
+
+2
+Ford BJ. On intelligence in cells: the case for whole cell biology. Interdiscip Sci Rev. 2009;34(4):350–65. doi: 10.1179/030801809X12529269201282
+
+
+3
+Ford BJ. Darwin, the microscopist who didn’t discover evolution. Microscope. 2011;59(3):129–37.
+
+
+4
+De Aquino F. TOE: Theory of everything. 1999. Available from: https://arxiv.org/ftp/gr-qc/papers/9910/9910036.pdf
+
+
+5
+Wright K. Life is physics. Physics. 2019;12(2). Available from: https://physics.aps.org/articles/v12/2
+
+
+6
+Goldenfeld N, Woese C. Life is physics: evolution as a collective phenomenon far from equilibrium. Quant Biol. 2010. Available from: arxiv.org/abs/1011.4125
+
+
+7
+Goldenfeld N, Woese C. Life is physics: evolution as a collective phenomenon far from equilibrium. Annu Rev Condens Matter Phys. 2011;2:375–99. doi: 10.1146/annurev-conmatphys-062910-140509
+
+
+8
+Kachman T, Owen JA, England JL. Self-organized resonance during search of a diverse chemical space. Phys Rev Lett. 2017;119:038001. doi: 10.1103/PhysRevLett.119.038001
+
+
+9
+Berlin J. What’s the meaning of life? Physics. National Geographic. 2016 May 31. Available from: https://www.nationalgeographic.com/science/article/physics-evolution-life-constructal-law-bejan-ngbooktalk
+
+
+10
+Bejan A. The physics of life: the evolution of everything. London: St Martin’s Press, 2016.
+
+
+11
+Bejan A. Constructal-theory network of conducting paths for cooling a heat generating volume. Int J Heat Mass Transf. 1997;40(4):799–816.
+
+
+12
+Connor S. Computers ‘to match human brains by 2030’. The Independent. 2008. Available from: https://www.independent.co.uk/life-style/gadgets-and-tech/news/computers-to-match-human-brains-by-2030-782978.html
+
+
+13
+von Neumann J. The computer and the brain. New Haven/London: Yale University Press, 1958.
+
+
+14
+Shanahan M. The technological singularity. Boston (MA): MIT Press, 2015.
+
+
+15
+Ford BJ. AI, artificial, yes. Intelligent, not. Microscope. 2018;66(2):71–83.
+
+
+16
+Walter WG. An imitation of life. Sci Am. 1950;182(5):42–45. Available from: https://www.jstor.org/stable/24967456
+
+
+17
+Walter WG. The living brain. New York: W. W. Norton & Company, 1953. p. 115.
+
+
+18
+Descartes R. Discours de la Méthode Pour bien conduire sa raison, et chercher la vérité dans les sciences (Discourse on the method to conduct reasoning well, and to seek truth in science). Leiden: Ian Maire, 1637.
+
+
+19
+La Mettrie JOD. L’Homme machine (Man-machine). Leiden: D’Elie Luzac Fils, 1748.
+
+
+20
+Martín-Araguz A, et al. Antoniana Margarita: Gómez Pereira, Francisco Lobato and the antecedents of cerebral mechanism during the Spanish renaissance. Rev Neurol. 2001;33(1):82–9, PMID: 11562865.
+
+
+21
+van Leeuwenhoek A. Letter to W. Brouncker, President of the Royal Society (1677). In: The collected letters of Antoni van Leeuwenhoek (1957). vol. 2. Amsterdam: Swets & Zeitlinger, 1957. p. 283–4.
+
+
+22
+Ford BJ. The discovery of Giardia. Microscope. 2005;53(4):147–53.
+
+
+23
+Hayden FV. Report of the United States geological survey. vol. XII. Washington (DC): Government Printing Office, 1879.
+
+
+24
+Hertwig O. Beiträge zur Kenntnis der Bildung, Befruchtung und Theilung des thierisches Eies (Contributions to the knowledge of formation, fertilization and division of animal ova). Morphols Jahrb. 1876;1:347–434.
+
+
+25
+Miescher F. Über die chemische Zusammensetzung der Eiterzellen (On the chemical composition of pus cells). Medizinisch-chemische Untersuchungen. 1871;4:441–60.
+
+
+26
+Jensen EC. Overview of live cell imaging. Anat Rec. 2013;296:1–8. doi: 10.1002/ar.22554
+
+
+27
+Anon. Action potentials. Queensland Brain Institute. 2019. Available from: https://qbi.uq.edu.au/brain-basics/brain/brain-physiology/action-potentials-and-synapses
+
+
+28
+Ford BJ. Are cells ingenious? Microscope. 2004;52(3/4):135–44.
+
+
+29
+Ehrenberg CG. Die Infusionsthierchen als vollkommene Organismen (Infusoria as perfect organisms). Leipzig: Verlag von Leopold Voss, 1838.
+
+
+30
+Chain L. The fly larva that thinks it’s a stonemason. Scientific American Blog. 2016 Aug 16. Available from: https://blogs.scientificamerican.com/observations/the-fly-larva-that-thinks-it-s-a-stonemason/
+
+
+31
+Ferry EE, et al. Do all portable cases constructed by caddisfly larvae function in defense? J Insect Sci. 2013;13:5. doi: 10.1673/031.013.0501
+
+
+32
+Hertwig O. Die Zelle und die Gewebe (the cell and the tissues). Grundzüge der Allgemeinen Anatomie und Physiologie. Jena: Gustav Fische, 1893.
+
+
+33
+Ford BJ. Cellular intelligence: microphenomenology and the realities of being. Prog Biophys Mol Biol. 2017;131:273–87. doi: 10.1016/j.pbiomolbio.2017.08.012
+
+
+34
+Kim GH, et al. The wound-healing responses of Antithamnion nipponicum and Griffithsia pacifica (Ceramiales, Rhodophyta) monitored by lectins. Phycol Res. 1955;43(3):161–6. doi: 10.1111/j.1440-1835.1995.tb00020.x
+
+
+35
+Ford BJ. A new era for whole cell biology. Biologist. 2010;57(1):9–11. Available from: http://www.brianjford.com/a-10-biol-cell.pdf
+
+
+36
+Reynolds A. Amebae as exemplary cells: the protean nature of an elementary organism. J Hist Biol. 2008;41(2):307–37, doi: 10.1007/s10739-007-9142-8
+
+
+37
+Ford BJ. Farewell reality, hello jellybeans. Microscope. 2023;70(1):35–47. doi: 10.59082/ZVPR7482
+
+
+38
+Ford BJ. There is always life after death. Microscope. 2014;62(1):16–25. Available from: https://www.academia.edu/7610063/There_is_always_life_after_death
+
+
+39
+Vrselja Z, et al. Restoration of brain circulation and cellular functions hours post-mortem. Nature. 2019;568:336–43. Available from: https://www.nature.com/articles/s41586-019-1099-1
+
+
+40
+Parnia S, et al. Awareness during resuscitation: a multi-center study of consciousness and awareness in cardiac arrest. Resuscitation. 2023. doi.org/10.1016/resuscitation.2023.109903
+
+
+41
+Baluška F, Reber A. Sentience and consciousness in single cells: how the first minds emerged in unicellular species. Bioessays. 2019;41(3):e1800229.
+
+
+
+
+
+
+
+
+
+
+
+×CloseLog InLog in with FacebookLog in with GoogleorEmailPasswordRemember me on this computeror reset passwordEnter the email address you signed up with and we'll email you a reset link.
+
+
+
+Need an account? Click here to sign up
+© 2024 Academia.eduAll rights reserved580 California St., Suite 400, San Francisco, CA, 94104Terms & Conditions
+
+
+
+
+
+
+

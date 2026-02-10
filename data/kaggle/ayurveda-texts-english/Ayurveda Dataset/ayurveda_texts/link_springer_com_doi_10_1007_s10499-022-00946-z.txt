@@ -1,0 +1,1298 @@
+
+
+
+
+
+
+
+
+
+
+Challenges in achieving an economically sustainable aquaponic system: a review | Aquaculture International
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Skip to main content
+
+
+
+Advertisement
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Log in
+
+
+
+
+
+
+
+Menu
+
+
+
+
+                            Find a journal
+                        
+
+                            Publish with us
+                        
+
+                            Track your research
+                        
+
+
+
+
+
+
+Search
+
+
+
+
+
+
+Cart
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Home
+
+
+
+
+
+Aquaculture International
+
+
+
+
+
+Article
+
+
+
+Challenges in achieving an economically sustainable aquaponic system: a review
+
+
+                            Published: 11 August 2022
+
+
+
+
+Volume 30, pages 3035–3066, (2022)
+                        
+
+Cite this article
+
+
+
+
+
+
+Download PDF
+
+
+
+
+
+
+                                Access provided by Dr. B. R. Ambedkar National Institute of Technology
+
+
+
+
+
+
+
+
+Aquaculture International
+
+
+                                Aims and scope
+                                
+
+
+                                Submit manuscript
+                                
+
+
+
+
+
+
+
+
+
+
+                                Challenges in achieving an economically sustainable aquaponic system: a review
+                            
+
+
+
+
+Download PDF
+
+
+
+
+
+
+
+
+
+Naveen Arakkal Thaiparambil1,2 & Vidya Radhakrishnan2 
+
+
+
+
+
+1525 Accesses
+
+
+
+
+6 Citations
+
+
+Explore all metrics 
+
+
+
+
+
+
+
+
+
+
+AbstractAquaponics, a combination of aquaculture and hydroponics, is a potential solution for the consequences of global warming and eventual food meagreness. Aquaponics is known to be an efficient method to deal with the wastewater problem associated with aquaculture and nutrient management issues in the hydroponic discipline. However, optimizing the process condition for aquaponics is frequently ambiguous and is often not economically feasible. Farmers face many constraints in maintaining the process. The main reason for this could be the limited scientific knowledge of various aspects of aquaponics. Through this review, we would like to put a limelight on various critical concerns that could be problematic to beginners in aquaponic farming. These could be from choosing the appropriate design of the system to thriving plants free of diseases. Henceforth, we identified research opportunities that have the potential to fill scientific gaps in this field. Our findings suggest that aquaponics could emerge as the future of agriculture if the discussed challenges are addressed appropriately.
+
+
+
+
+
+Similar content being viewed by others
+
+
+
+
+
+
+Aquaponics Production, Practices and Opportunities
+                                        
+
+
+Chapter
+© 2018
+
+
+
+
+
+
+
+
+
+Towards commercial aquaponics: a review of systems, designs, scales and nomenclature
+                                        
+
+
+Article
+03 March 2018
+
+
+
+
+
+
+
+
+
+Aquaponics as a Sustainable Food Production System with Promising Development Perspectives in Morocco
+                                        
+
+
+Chapter
+© 2023
+
+
+
+
+
+
+
+
+
+
+Use our pre-submission checklist
+
+
+Avoid common mistakes on your manuscript.
+
+
+
+
+
+
+
+
+Introduction
+Scientists coined the word “aquaponics” in the 1970s to give justice to the fact that the process is a combination of aquaculture and hydroponics (growing plants under nutrient supplementation without soil) (Mullins et al. 2015). Increasing human populations, pollution, climate change, water scarcity, and decline of arable land areas forced farmers to leave behind the conventional ways of agriculture (Wongkiew et al. 2017a). This paved the way for innovative ideas like hydroponics and aquaponics (Lakhiar et al. 2018). While hydroponics concentrate specifically on plants, aquaponics involves the farming of both fish and plants together (Effat 1885; Li et al. 2018). In the current scenario, aquaponics is considered profitable mainly in those areas where land and water are limited. The substantial initial investment could be the reason for its eccentricity among the farmers over the years. However, the low recurring costs and multiple yield returns in the form of fish and crops showcase its potential to become economically feasible (Somerville et al. 2014). As a result, aquaponics-based farming has started to become a focus all over the world. In the USA, aquaponic farms were already established in over 21 states as early as 2012 (Engle 2015). Suárez-Cáceres et al. (2021a, b) have discussed the superiority in the acceptance of aquaponics products in Spain and Latin America. Middle eastern countries such as Qatar are known for arid places and are prioritizing sustainable farming practices such as aquaponics (Abusin and Mandikiana 2020). In India, programs like NMPS (National mission for protein supplements) are promoting farming practices like aquaponics (Sharma et al. 2018).In aquaponic systems, plants, fish, and microbes live together in a symbiotic manner (Kledal and Thorarinsdottir 2018). Fish consumes the provided fish feed as food. It will absorb the nutrients required for the normal function of its metabolism. The excess nutrients consumed will be excreted out. This excreta along with the leftover fish feed in the tank becomes the nutrient source for plants (Effendi et al. 2015). The microbial community in the system plays a crucial role in fixing nutrients into available forms for plants (Kasozi et al. 2021a). Plants and microbes together reduce the nitrogenous compounds (main fish-toxic compound accumulating in an aquaculture system) along with other chemical compounds such as phosphates (Endut et al. 2011; Wahyuningsih et al. 2015). Thereby all living communities in the system could be mutually benefitted to each other. At the same time, a disruption in the growth environment (for example pH) or growth of any one community could adversely affect the growth of the others. These interrelations among the aquaponic components complexify the system. Therefore, the stable functioning of an aquaponic system involves closely monitoring each component of the system.Although the eventual invention of aquaponic systems can be considered a milestone in the history of agriculture, it has some obstacles to solve to be a profitable farming practice (Eck et al. 2019a). The design of the system, quality of water, and choice of fish, plants, and microbiota can all directly influence the normal functioning of the system. Various scientific reports suggested that these factors may influence the profitability of an aquaponic system (Lobillo-Eguíbar et al. 2020; Medina et al. 2015; Rizal et al. 2018; Yavuzcan and Bekcan 2019; Araújo et al. 2021). Therefore, each of these factors and their subdisciplines need to be surveilled and regulated for the stable functioning of the system.Therefore, addressing these challenges in a better way to help the beginners of aquaponic farming is essential. This review discusses various critical concerns to be addressed to make aquaponic farming ecologically and economically sustainable.The major factors affecting the economic sustainability of an aquaponic systemSeveral factors have to be considered important and addressed before starting an aquaponic business endeavour (Goddek et al 2019). Maintaining the ideal conditions for the system is essential for helping to ensure good yields of premium quality products. Hence, the farmer has to acquire accurate and reliable knowledge about these potential problems to resolve them appropriately in a profitable manner. Given below are the critical issues that may occur during the operation of an aquaponic system. Most of these issues are interconnected and are affected like a chain reaction under unfavourable circumstances (for example, the type of fish may influence the type of plant or fish feed selection). Therefore, a detailed discussion about these concerns will help farmers prepare for them. Moreover, it will also provide insight into these scenarios to the researchers in the field and pave directions for further research and real-world upscaling of production.Design of the systemDesigning the system is a crucial preliminary step when starting an aquaponic farm. Although it appears to be a simple process, choosing an appropriate design for your system can be strenuous. In most cases, the farmers themselves designed their aquaponic systems (Love et al. 2015a). A survey conducted by Love et al. in 2015 found that 71% of aquaponic farmers designed their systems themselves. Only 29% of the farmers consulted an expert to design the system. These facts imply that the farmers often go for simple aquaponic systems to reduce the initial investments. The indented use of the system, space availability, scale of the system, target crop, and climate are some of the other factors that directly influence the design of the system. Moreover, aquaponics can be an indoor and outdoor setup. The requirement for additional commodities varies according to this environmental change. For an indoor system, we may require an artificial light source, while for an outdoor system we may have to add a little pesticide or herbicide to the system depending upon the requirements (Khandaker and Kotzen 2018). The aeration unit, water circulatory system (pump), pH, and nitrogen test kits are some other utilities that are essential for an aquaponic system (Fang et al. 2017; Setiadi et al. 2018). The addition of these utilities complexifies the aquaponic system; therefore, an aquaponic expert can play an important role in designing the system (Love et al. 2015a).Aquaponic systems are categorized into two types based on the type of the design: (1) coupled and (2) decoupled (Fig. 1). In coupled aquaponic systems (also called 1-circle/loop systems), the process water is directed from the aquaculture unit to the hydroponic unit and back in a single closed-loop (Rakocy et al. 2004; Monsees et al. 2016). However, such systems require that the fish and plants to grow under the same quality of water. This could impose stress on either fish or plants and eventually reduce the system’s yield. As an alternative, a system that provides optimal species-specific rearing conditions called decoupled aquaponic systems are becoming popular. Decoupled aquaponics systems usually consist of a recirculating aquaculture unit (RAS) and a hydroponic unit. RAS and hydroponic sump are connected by a one-way water flow valve making the plant system and fish system separate from each other (Monsees et al. 2016). Other components (for example remineralization unit) could also be integrated into the system as required. Thus, it efficiently addresses the drawbacks of coupled aquaponic systems such as fulfilling the differential nutrient requirements and optimal water quality requirements of fish, bacteria, and plants (Goddek et al. 2016; Baganz et al. 2022). Suhl et al. (2019, 2018) stated that such systems can help in the intensive production of fish and plants.Fig. 1Difference between coupled and decoupled aquaponic systemFull size imageThe economic viability of the two discussed types of aquaponic systems is exclusively dependent on the circumstances in which it is implemented. These circumstances include the place of implementation, the choice of fishes and plants, the density of livestock, and the required quality of the yield. Single-loop or coupled aquaponics are hard to maintain and are often prone to economic loss. Hence, such systems are preferred for small-scale backyard farms (Palm et al. 2019). Technological commodities to control environmental conditions are a must in most geographical locations (relative humidity, constant temperature, etc.). For example, Gibbons (2020) reported that decoupled aquaponic systems are the best-suited system to use in Utah. However, such systems are only suitable for setting up a larger scale system (i.e., more than 1 hectare) (Goddek et al. 2019).A profitable aquaponic system may be designed in such a way that it should balance the growth of plants, fishes, and microbes (Bartelme et al. 2019; Vermeulen and Kamstra n.d). In other words, the attainment of optimal yields and profit is heavily dependent on the design of the system. Hence, it should be given the most priority when planning to build an aquaponic system.Hydroponic componentsAquaponics is a complex system that has been designed to focus upon either the aspects of aquaculture or the hydroponic setup. Generally, all types of aquaponic systems will have an ordinary fish tank as its design will only have a little influence on the functioning of the setup. However, the hydroponic part requires different aspects (Surnar et al. 2015). Media-filled plant growing-beds, nutrient film technique (NFT), and deep water culture (DWC) are the three main types of hydroponic setups (Fig. 2) that are usually preferred in an aquaponic system (Azad et al. 2016a, b; Maucieri et al. 2018). There are other hydroponic setups like dynamic root floating technique (DRF), grow pipes, and aeroponics which are less commonly used setups in aquaponics compared to the former three setups (Pasch et al. 2021). Each type has its pros and cons and they are used in specific conditions (Singh et al. 2021). NFT and DWC are hydroponic components without a substrate in which plants are allowed to grow by immersing the roots in the recirculating water (Oniga et al. 2018). The NFT is mostly preferred to grow herbs since it does not support large root development (Valdez-Sandoval et al. 2020). Whereas DWC has a large water volume which readily supports large root development (Thorarinsdottir et al. 2015). Hence, DWC is often preferred for large-scale aquaponics farms (Yep and Zheng 2019). However, both NFT and DWC require a sedimentation sump to remove the solid particles from the fish tank and an additional biofilter is needed for nitrification (Bandi et al. 2016; Palm et al. 2018). On the contrary, media-filled or substrate-filled aquaponics are sufficient for a simple backyard aquaponics setup since they do not necessarily require an additional biofilter as the plant growth medium functions as the biofilter (Azad et al. 2016a, b; Maucieri et al. 2018). Perlite, vermiculite, gravel, sand, expanded clay, peat, and sawdust are some of the media types used in media-filled plant growth beds (George and George 2016; Shukla et al. 2021). According to Maucieri et al. (2018), media-filled aquaponics have been tested for the largest number of plant species, followed by DWC and NFT. The ability of a media-filled plant growth bed in supporting root anchorage and microbial growth is the likely reason for this.Fig. 2Three main types of hydroponic setups used in aquaponicsFull size imagePlant to fish ratioPlant to fish ratio is a concept that farmers often neglect to think about, but is crucial to consider before designing an aquaponics system. In an efficient aquaponic system, the nutrients from the fish tank will fulfill the nutrient requirements of the plants (Thorarinsdottir et al. 2015). In other words, an appropriate ratio between plants and fishes will bring about a balanced aquaponic ecosystem. A balanced system will result in producing better yield and quality products. Hence, plants to fish ratio is a factor that will directly influence the economic sustainability of the system. This ratio is mainly influenced by fish feeding rate, selected plant species, selected fish species, and the system age (the longer the system is used, the more established the microbial colony, which influences the fish waste conversion efficiency of the system and eventually the number of plants) and plant types used.There are two scientifically validated methods to determine the plant to fish ratio: (1) the Rakocy approach and (2) the Lennard approach (Lennard 2012). Rakocy stated the feeding ratio as the grams of fish feed must be given to the system daily with respect to the plant growing area (expressed as grams of fish feed per square metres of plant growing area per day, or g/m2/day). A range from 60 to 100 g of fish feed per square metre of plants per day (60 to 100 g/m2/day) has been documented for production of tilapia species (Rakocy et al. 2006). This feeding rate is expressed over a wide range, as plants that feed lightly (lettuce, basil, etc.) may be grown at the lower extremity of the range (i.e. 60 g/m2/day) and plants that feed heavily (tomato, pepper, etc.) can be grown on the top edge of the range (i.e. 100 g/m2/day) (Rakocy et al. 2006; Lennard 2012). According to Lennard, in a rotational planting scheme for tilapia spp., 1 kg of fish feed will supply approximately 1500 lettuce plants. However, this is a newly developed approach and is very specific to tilapia spp. fishes and lettuce plants (Lennard 2012).An ideal aquaculture farm will produce around 30% of solid wastes (Miller and Semmens 2002). This solid waste includes uneaten feed and excreted faecal matter. This solid waste will potentially have all the nutrients to support the plant component in the system (Rakocy 2012). Somerville et al. (2014) documented that 40–50 g and 50–80 g of feed per square metre per day are appropriate for leafy vegetables and fruiting vegetables respectively. However, each plant species has different nutrient-level requirements. Vegetables like Lactuca sativa (lettuce), Spinacia oleracea (spinach), Allium schoenoprasum (chives), Ocimum basilicum (basil), Allium cepa (onion), Brassica oleracea (cabbage), Brassica oleracea (cauliflower), Allium sativum (garlic), and Pisum sativum (peas) can survive in less nutrient environments, while tomatoes (Solanum lycopersicum) and cucumbers (Cucumis sativus) have higher nutritional requirements (Azad et al. 2016a, b). Hence, the determination of feeding rate and selection of plants is an integral part to consider while deciding the plant to fish ratio.Fishes like trout need the water to be devoid of ammonia while fishes like tilapia can tolerate a great level (up to 2.4 mg per litre) of ammonium toxicity (Morrow 2009; Becke et al. 2019). Correlating this fact to the fact that plants and microbes take part in the nitrification process in the system proves that the type of fish influences the number of plants in the system. In this context, an ammonia-susceptible fish like trout would require a higher number of plants and an established microbiota in the system as it requires the ammonia to be removed from the waste. Similarly, ammonia-tolerant tilapia could survive under fewer number of plants in the system.In addition, the balance between fish and plants is easier to establish in an aged system compared to a newly established one (Buzby and Lin 2014). The well-established beneficial microbial community, the already accumulated nutrients in the system, etc. could be the reason for this. A typical aquaponic system consists of an equal fish tank and plant growth bed volume. Generally, in such a system, 1:1 fish to plant ratio will make the system sustainable (Bernstein 2011). However, a comparative aquaponic study involving mint and common carp suggested 1:2 is the best-suited ratio (Shete et al. 2015). This shows that the ratio can be heavily influenced by the fish tank and plant growth bed volume, and will have to optimized accordingly.Importance of power supplyAn aquaponic system relies heavily on the power supply as it is essential for aeration and water-circulating units (Baiyin et al. 2020). Moreover, for a large-scale aquaponics system, heaters, coolers, feeders, propagators, and lights could also consume electricity apart from the usual electricity consumption (Love et al. 2015b; Tolentino et al. 2017, 2019). Therefore, maintaining a reliable power supply is crucial for maintaining the functioning of an aquaponic system; therefore, the farmers should be prepared with a backup plan in case of a power outage emergency.The water pump is an important element in aquaponics, especially for media and NFT-based aquaponics, which require a water pump that constantly circulates the nutrient water. Plants are heavily dependent on this circulating water as it provides the required level of nutrients and oxygen for them (Shafeena 2016) . Hence, during an occasion of power outage, the plants could be subjected to stress. The scientific reports regarding the aftereffects of a power outage in an aquaponic system are very limited. However, it is known that NFT aquaponics could dry out if the water recirculation is disturbed, as it is not designed to hold water for plants. On the other hand, media and DWC-based aquaponics are designed to hold water for the plants. Hence, plants can survive a little longer in media and DWC-based aquaponics compared to NFT aquaponics (Yep and Zheng 2019).The power outage will also result in reduced dissolved oxygen in the fish tank, as aeration and water recirculation would instantly stop (Kloas et al. 2015). This will subject fishes to a stressful situation as they will lack normal body oxygen levels (Ngo Thuy Diem et al. 2017). It is at this point that they will try gasping for air at the surface of the water. However, this practice does not help them long, and eventually, they will suffocate (Kramer 1987; Abdel-Tawwab et al. 2019). The time taken for the reduction of oxygen in the fish tank is inversely proportional to the number of fishes in the tank.Nitrogen compounds, mainly ammonia and nitrite accumulation in the system, are another aftereffect of power outage (Wongkiew et al. 2017b). These compounds can be toxic to both fishes and plants (Yousefi et al. 2020; Moda et al. 2021). In aquaponics, ammonia is generated as waste excreted from fish and it is released to the tank along with faecal matter (Blidariu and Grozea 2011). A high concentration of ammonia in the tank will make it difficult for fishes to extract energy from the feed (Aly et al. 2016). This will force fish into a stressed situation (coma) and eventually death (Randall and Tsui 2002). Nitrite is formed by the conversion of ammonia by bacteria (Su et al. 2020). Nitrite when taken into the fish’s bodies will bind with haemoglobin and become methaemoglobin (Jensen 2003). This methaemoglobin does not carry oxygen across the body as haemoglobin does (Jensen and Nielsen 2018). Therefore, nitrite will suffocate fish even if there is enough oxygen in the tank. Even though plants use ammonia and nitrite as nitrogen sources, they can be toxic to them when their concentrations are too high (Hu et al. 2015). Ammonia and nitrite are documented to be phytotoxic compounds (Hachiya et al. 2016; Frerichs et al. 2020). A steady recirculation of water associated with a constant power supply will help to balance the threshold levels of these compounds which are non-toxic to plants and fishes. Under these conditions, microbes and plants play an important role in reducing the ammonia and nitrite levels in the system (Wongkiew et al. 2018).An ideal solution for power outages that is in practice currently is keeping a backup power supply that will automatically switch on during such unexpected events (Savidov et al. 2007; Hu et al. 2015). Though installation and working of such technology can be expensive, considering the benefits it is always advisable to incorporate it into the system. In addition, renewable energy sources (for example solar energy) may also be integrated into an aquaponic system for a sustainable constant power supply (Karimanzira and Rauschenbach 2018; Suárez-Cáceres et al. 2021a). A study by Baiyin et al. (2020) reported that a photovoltaic system could fulfill the power demand of an aquaponic system with the smallest net present cost (all costs the system incurs over its lifetime).The role of filtersAn efficiently designed aquaponic system would have only minimal waste deposition in it as the microbes and the plants in the system actively take part in the decomposition and consumption respectively (Eck et al. 2019a; Kasozi et al. 2021a). However, a large aquaponic system or an improperly maintained system could result in the deposition of waste in the system. These wastes are mainly the excess fish feed that is given or the fish faeces, unused by the plants. If these wastes are not removed in time, they can cause ammonia poisoning to fishes and plants as well (Yildiz et al. 2019). They will also reduce the level of dissolved oxygen in the system (Sallenave 2016).An effective method to remove these solid waste accumulations is using a filter (Mullins et al. 2015). Adding a filter to the aquaponic system helps in maintaining good water quality and improves the health of the fish and plants. The filters can be mechanical or biological (biofilters) or both (Estim et al. 2019). Mechanical filters are commonly used to remove large solid particles in the system. It can be from a simple sponge or screen to more sophisticated rotary drum filters (Monsees et al. 2017; Estim et al. 2019). The selection of mechanical filters is dependent on the degree of intensification of the system. For example, a small-scale system with smaller volume of water to be treated a cheaper sedimentation option with low maintenance could be used. On the contrary, for an intensified system (with high fish stockings and feeding rate) with a larger water volume, sophisticated mechanical filters like rotary drum could be more convenient (Thorarinsdottir et al. 2015). A biofilter is used when a beneficial bacterium is struggling to take part in the nitrification process. It is an add-on in the aquaponic system which will provide an environment for the bacteria to survive and take part in the ammonia conversion process (Rakocy). Hence, they will help to improve the aeration and nitrification process in the system (Zhang et al. 2020). Andriani et al. (2018) found that the use of silica sand, gravels, and active carbon are the most effective biofilter media that can be implemented in aquaponics.Stabilizing a biofilter can be difficult without proper knowledge about the maintenance of microbiota. This can be achieved by fish cycling or by ammonia cycling (Kasozi et al. 2021a, b). Fish cycling refers to the recirculation of water in aquaponics which contains low-density stocks of fishes as the only living component of the system (Brailo et al. 2019). The buildup of ammonia content of the system due to the accumulation of fish excreta induces the growth of microbiota in the biofilters. However, this is a slow process and could take a period of 6 weeks to attain the target (Sallenave 2016). As an alternative, ammonia cycling which is the addition of ammonium compounds like NH3, NH4Cl, and NH4NO2 at a level not more than 3 to 5 mg−l could be done to support the growth of microbiota on the biofilters. This method is much quicker and it is commonly used (Sallenave 2016; Brailo et al. 2019). During both processes, the total ammonia, nitrite, and nitrate have to be documented daily until the system starts accumulating nitrate. Planting should not be initiated unless the total ammonia and nitrite levels are below 0.5 mg−1 in the system (Kasozi et al. 2021a, b).Quality of waterWater is the medium of nutrient transportation for all living organisms in the aquaponic system. Plants, fishes, and microbes are all dependent upon the recirculation of water. It is important to maintain system’s water at a high quality (Yildiz et al. 2017). Five parameters define the quality of the water, namely dissolved oxygen (DO), pH, hardness, total nitrogen concentrations, and water temperature (Fao 2015).The pH and total nitrogen content of the water (or system) has to be kept in check regularly (detailed in the “pH” and “Importance of power supply” sections respectively). The dissolved oxygen level of 5 ppm or more is recommended for healthy growth of fish, plants, and beneficial bacteria in the system (Kumar et al. 2019;  Mullins et al. 2015). In an event of reduced dissolved oxygen in the system, the fishes become stressed, and are more vulnerable compared to the other two living components of the system (Mandap et al. 2019). However, the DO requirements differ from species to species among fishes (Franklin 2014). In general, cold-water fishes (salmonids) prefer DO above 4 ppm to warm water (Cyprinids) fishes above 3 ppm (Garcia et al. 2013; Akhter et al. 2021). Another parameter, the hardness of the water is associated with mineral content (mainly calcium and magnesium) of the water (Sallenave 2016). The DO in the system could always be maintained by aeration (addition of oxygen via air) or oxygenation (addition of pure oxygen) pumps. Generally, optimized aeration patterns could satisfy the DO needs in the system (Bodenmiller 2017; Fang et al. 2017). The aeration blowers are often a cost-effective addition to the aquaponic systems. Though the initial investment and the cost of constant power supply could seem to be a burden for the farmer, it does bring about a balance in the system (Yogev et al. 2016). The hardness of the water eventually results in alkaline pH, which will, in turn, affect the normal functioning of the system (Wurts and Durborow 1992; Shete et al. 2013). A hardness ranging from 50 to 150 ppm will support the normal growth and development of the fish (Swain et al. 2020). However, for an ideal aquaponics system, water should have sufficient calcium, magnesium, carbonate, and bicarbonates; in other words, slightly hard water is preferred (Yanes et al. 2020). The water temperature requirements of plants and fishes are entirely different. Generally, fishes (for example tilapia) and beneficial bacteria prefer a temperature of 25 to 30 °C for normal growth and development. Plants (crops), on the other hand, prefer a temperature range of 20 to 25 °C (Goddek et al 2019). Therefore, an ideal temperature for the system will be around 25 °C favouring fishes, beneficial bacteria, and plants. Hence, aquaponic systems are often used for crops with an optimum growth temperature around 25 °C, such as spinach, tomato, basil, and mint (Singh et al. 2015; Chitwood et al. 2016; Shamshiri et al. 2018; Walters and Currey 2019). Currently the water quality parameters like pH, temperature, and DO could be monitored and maintained by a web interface technology called IoT (Internet of Things). Though certain reports suggest IoT is a sustainable implantation in aquaponics, its cost effectiveness is not fully evaluated yet (Valiente et al. 2019; Farhan Mohd Pu’Ad et al. 2020; Yanes et al. 2020).pHMaintaining pH in a coupled aquaponic system is often difficult. Most plants grown in an aquaponic system require a pH range of 5–6.5 (Islam et al. 1980), while fishes and microbes in the system demand a higher-level pH, which ranges from 7 to 8 and 7.5 to 9 respectively (Wurts and Durborow 1992; Tyson et al. 2004). A coupled aquaponic system includes a permanent single loop of water transfer between the aquaculture unit and the hydroponic unit. Hence, pH should be maintained favouring all three living components of the system (Baganz et al. 2022). An ideal pH range for the coupled aquaponic could be in between these ranges; that is 6.8–7.2 (Pinho et al. 2017; Goddek et al 2019). However, separate pH levels could be maintained in a decoupled setup as the hydroponic and aquaculture units are separated (Baganz et al. 2022). Economically, decoupled aquaponic systems are generally picked for growing extreme pH required value added crops in the system (Yep and Zheng 2019). pH is the most variable factor affecting aquaponics since many factors like water quality, fish feed, and fish faeces can influence it or vice versa (Rakocy 2007). Therefore, it is important to monitor the pH of the system regularly.The variation in pH in the system can dramatically affect the system. The alkaline pH can influence the availability of certain nutrients to the plants (Cerozi and Fitzsimmons 2016a). For example, iron at a high pH will be sequestered and will become unavailable to plants (Mengel 1994; Hove et al. 2008; da Cerozi 2020). As a consequence, iron deficiency in the plants occurs. Foliar spray of iron could be a solution for this to a certain extent (Roosta and Mohsenian 2012). In the case of an acidic pH, the process of nitrification done by several beneficial bacteria is affected (Zou et al. 2016). Antoniou et al. (1990) reported that the best-suited pH for nitrifying bacteria is 7.8. Nitrosomonas, Nitrobacter, and Nitrospira, the three classes of nitrifying bacteria, demand a pH of 7.0–7.5, 7.5, and 8.0–8.3 respectively (Keen and Prosser 1987; Hatayama et al. 2000; Blackburne et al. 2007). These bacteria will be drastically inhibited at a pH of 5.5 or below (Rana et al. 2018). This will result in ammonia accumulation in the fish tank and eventually fish death (Rakocy 2007).It is crucial to regularly document the pH of a functioning system, to help to maintain optimum pH levels (Mori et al. 2021). There are several pH regulating buffers available on market exclusively for aquaponics (Lennard and Goddek 2019; Lennard 2021). pH in the system is often reduced rather than rising. Nitrification and other biological processes in the system are known to be the reason for this reduction (Frincu et al. 2016). On a technical note, if it is difficult to maintain the pH in the system, we can implement plants, microbes, or fishes that can adapt to the fluctuating pH (Derikvand et al. 2021).Selection of fish feedAll three living components in the aquaponic system are directly or indirectly dependent on the fish feed for survival. Therefore, maintaining a healthy and stable fish food level at an appropriate frequency is essential for gaining a better yield from the system (Palm et al. 2014). The fish feed should satisfy the needs of fishes primarily. However, the quantity of nutrient supplied through the fish feed will eventually affect the quantity of nutrient consumed by plants (Robaina et al. 2019). Moreover, it should minimize the fish feed wastage. However, it should not disrupt the chemistry of the water in the system (Pountney 2018). In aquaponic systems, solid fish wastes or “sludge” causes the loss of roughly half of the available input nutrients, mainly phosphorus that could be utilized by plants in the system (Delaide et al. 2017; Goddek et al. 2018). Hence, fish diets and feeding regimens should be carefully planned to give nutrients at the proper level and time to complement fish, bacteria, and plants in order to maximize the performance and cost-effectiveness of aquaponic production (Robaina et al. 2019). In addition, research on recycling of organic and inorganic nutrients in the system should be carried out since the undesirable compounds in raw materials of the fish feed could risk the health of the animals and eventually the economy of the system (Robaina et al. 2019).The selection of feed mainly depends upon the type and size of the fish in the system (El-Sayed 2006). In general, fish feeds can be fish-based, plant-based, terrestrial animal by-products (non-ruminant processed animal proteins or PAPs from poultry or pork)-based or even microbial (probiotics)-based (Joyce et al. 2019; Robaina et al. 2019) . However, these feeds when given separately do not always fulfill the needs of the fishes and plants together in the system. For example, the average calcium (Ca) content in a fish feed is approximately 8 g/kg of feed; this feed may not fulfill the needs of an aquaponic system that grows tilapia spp. (which needs 7 g/kg Ca) and lettuce (needs 80 ppm Ca) (Köprücü and Özdemir 2005; Antony Jesu Prabhu et al. 2016; Ocimum 2018). Therefore, species specifically customized fish feed which will benefit the choice of fish and eventually plants are advised (Robaina et al. 2019). Moringa leaf, soya bean, milk powder, egg yolk, dry shrimp meal, and wheat flour are some of the commonly used constituents of customized fish feed (Das and Saxena 2017) .Availability of nutrientsNutrient supplementation is a must in hydroponic farming, while aquaponic farms could survive without the addition of nutrients. Generally, necessary nutrients for the growth and development of plants in an aquaponic system are often met from the faeces and feed of fish (Robaina et al. 2019). Henceforth, the huge amount spent for costly nutrient supplements is minimized from the investments for operating an aquaponic system. The fish feed is often cheaper than that of such nutrient supplements (Eck et al. 2019a). However, additional nutrient supplementations are needed for large-scale aquaponic systems. The total number of plants or the nutritional requirements of the plants, in the hydroponic part, is the reason for this supplement requirement (Nozzi et al. 2018). Efficient management of mineral content in the fish feed may influence the rates of nutrients to build up in the system, reducing the need for external mineral supplementation (Robaina et al. 2019). However, for an unevenly managed system, nutrient supplementation is a necessity. Herbs like spinach (Spinacia oleracea), basil (Ocimum basilicum), and mint (Mentha piperita) could be preferred for both small-scale and large-scale aquaponics as it has fewer nutrient requirements. Tomato (Solanum lycopersicum), cabbage (Brassica oleracea), strawberry (Fragaria ananassa), lettuce (Lactuca sativa), etc. are often grown in aquaponics with an additional nutrient supplementation (Azad et al. 2016a, b; Goddek et al. 2019). Since the nutrient supplementation is in a minimal level when compared to a hydroponic system, the addition of certain nutrient does not change the economic viability of the system to an extent (Lennard and Goddek 2019). An economic analysis by Quagrainie et al. (2018) suggests that an aquaponics farm could become profitable if it is run as an organic production and the produce is sold at a 20% premium price.Certain nutrients, such as iron, zinc, and copper, are known to be scarce in most fish feeds (Table 1). Such nutrients may not be in adequate amounts altogether for all three components of the system. In addition, fish require certain nutrients in substantial amounts; therefore, they may deplete the available nutrients below the levels needed by the plants. For example, as per the table, fishes such as tilapia require most of the given minerals such as calcium, phosphorous, or potassium. Hence in such cases, certain plants which require a higher amount of these nutrients (for example flowering crops) may not be able to grow in aquaponics.Table 1 Distribution of nutrients in fish feed and their required amount for fishes 
+Full size tableCertain nutrient forms and solid particles in the system need to be mineralized through microbial interaction (Eck et al. 2019a). Moreover, there are occasions (pH extreme conditions) in which the plants in the system fail to absorb the nutrients as they are not in available form to be absorbed. Iron, potassium, magnesium, and calcium are the major nutrient deficiencies that have been documented in plants grown in aquaponics (Villarroel et al. 2011; Rakocy 2012). However, other nutrient deficiencies have also been reported in connection with aquaponics (Bittsánszky et al. 2016). Early diagnosis of these nutrient deficiencies is often difficult, since most deficiencies have similar symptoms (such as chlorosis) (Çelik et al. 2010; Vasconcelos and Grusak 2013). Hence, it is always advised to study the nutrient requirements of the plants and fishes of interest and to provide the supplements accordingly. The foliar nutrient spray is an effective method of nutrient supplementation in aquaponics (Gullian Klanian et al. 2018).In contrast to this, the nutrients in the system should not be above a threshold level (nitrogen — 2.5–4.5%; potassium — 1.5–5.5%; copper — 5–30 ppm; manganese — 20–30 ppm) as when they are overfed to the plants it can be phytotoxic (Rakocy 2007; Tabatabai 1998). Nitrogen accumulation at a toxic level is a common nutrient toxicity seen in aquaponics, which occurs when the microbes fail to convert enough ammonium into nitrate (Tyson et al. 2004; Liang and Chien 2013). Therefore, nutrient monitoring and management are crucial for the proper functioning of an aquaponic system.Selection of fishes and plantsChoosing a variety of fish for your aquaponic system can be difficult at times. The selection of the fish mainly depends on its adaptability to the given environmental conditions (mostly temperature) (Goddek et al. 2019). It is always advisable to select a fish variety that is easy to maintain and tolerable to stress (biotic or abiotic) conditions to an extent. Tilapia sp. is one such tolerant species that is considered to be most suitable for aquaponics (Pinho et al. 2021). Another criterion for fish selection is the potential of selected fish in the survival of other living components of the system. In other words, the selected fish should be able to form a symbiotic relationship between plants and microbes, especially plants. This is because the plant is considered as the main source of income from aquaponics (Bosma et al. 2017). However, the influence of different fish species on plant yield and quality is yet to be well characterized. Knaus and Palm (2017) found that aquaponic systems with tilapia provided better yield and quality compared to carp production under identical operational parameters. The change in feed or the frequency of feeding could be the reason for this difference in the yield. This underscores the point that although indirectly, the choice of fish influences crop yield and quality. Market value and cost of the fish are other critical factors that are needed to be considered when selecting a fish species for aquaponics. Tilapia and catfish are popular among aquaponic farmers. However, they are not suitable for all markets. Each geographical location will have market preferred fish variety. For example, Pinho et al. (2021) stated that undia, pacu, tambaqui, lambari, and snook are suitable for aquaponic farming in South American countries. Another example is Cyprinus carpio, a fish species that has great market value in European and Asian countries but is cheap in Australia (Jafarpour and Gorczyca 2009; Kim et al. 2018).Selecting a plant variety appropriate for the system is closely related to the nutrient requirement of the plants (Asad et al. 2013). Generally, leafy vegetables such as spinach (Spinacia oleracea L.), basil (Ocimum basilicum), chives (Allium schoenoprasum), watercress (Nasturtium officinale), and mint (Mentha piperita) are preferred for small-scale aquaponics as they have low to medium nutritional requirements. However, fruiting plants such as tomatoes (Solanum lycopersicum), peppers (Piper nigrum), strawberries (Fragaria ananassa), and cucumbers (Cucumis sativus) are also being used either in heavily fish stocked aquaponics systems or in a nutrient supplemented system (Azad et al. 2016a, b; Bittsánszky et al. 2016).Growing multiple species togetherThere is a gap in studies that assess the use of multiple plant species (intercropping or polyculture) produced in aquaponic systems. However, a few studies have been reported covering this topic. Intercropping is the practice of growing more than one crop simultaneously (Mazzafera et al. 2021). Properties of the crop, nutrient requirement of each crop, fish stocking density, and feeding rate can influence intercropping in an aquaponic perspective (Puteri Edaroyati et al. 2017). Some of the earliest research in the field was conducted by Maucieri et al. 2017. He cultivated Lactuca sativa L. (lettuce) and Cichorium intybus L. rubifolium group (red chicory) together with Pangasianodon hypophthalmus in an NFT aquaponics system. He reported that intercropping of these crops did not influence the water quality parameters (water temperature, pH, electric conductivity (EC), oxidation–reduction potential, and O2 content) in the system. Furthermore, he suggested intercropping could improve the vegetable quality (taste, sugar content, nitrogen content, chlorophyll content, etc.) in aquaponics (Maucieri et al. 2017). Similarly, Suárez-Cáceres et al. (2021a, b) experimented with polyculture in a small-scale aquaponics system with different vegetables, herbs, and fruits together with tilapia. She documented that such an aquaponic system can provide enough fruits, vegetables, and fish for an entire family of four throughout the year. In addition, scientific reports state that intercropping has the potential to improve yield of the system without any additional nutrient supplementation (Brooker et al. 2015; Maucieri et al. 2017). These findings documented that intercropping has many advantages over monocropping (growing single crop type throughout the year) in aquaponics.The term for growing multiple aquatic organisms in a single aquaponic system is polyponics (Knaus and Palm, 2017). This strategy can increase total yield and eventually the profit. However, Palm et al. (2019) caveated that maintaining multiple species together will require a different skillset. Moreover, it is very difficult to nourish each species appropriately. The reason for this could be that each species will have different nutrient and environmental requirements that are not easy to maintain together. Hisano et al. (2019) reported that polyculture of Oreochromis niloticus and Macrobrachium rosenbergii showed superior yield in a biofloc technology system (BFT) than in recirculation aquaculture systems (RAS). Mihailov and Grozea (2017) found that Silurus glanis was a better secondary species than Acipenser ruthenus for polyculture with Sander lucioperca. A polyculture study with Sander lucioperca, Acipencer ruthenus, and Tinca tinca showed that each species was differently affected by the experiment in terms of survival, growth, and behaviour. This study concluded that depending on the species, polyculture could have either positive or negative effects on fish productivity (Thomas et al. 2022). All these research findings imply that it is difficult to attain an economic stability with polyculture in aquaponics without attaining a framework knowledge. Thomas et al. (2021) have developed a framework that could help farmers establish polyculture across the world. They pointed out that (1) means of selecting of fish species, (2) assessing the relevance of farming environments for a particular combination of species, (3) developing means to improve polyculture system management, and (4) implementing polyculture innovation into practice for pertinent parties involved in aquaculture transitions could all play an important role in designing innovative polyculture systems.MicrobiotaThe microbes in the system are crucial for the survival of plants and fishes (Joyce et al. 2019; Kasozi et al. 2021a, b). These microbes can be beneficial or pathogenic. The beneficial bacteria convert unused fish feed and faecal matter to plant nutrients. The bacterial conversion of ammonia to nitrate (nitrification) is one of the core bioprocesses in aquaponics (Tyson et al. 2007). The Nitrosomonas which converts ammonium to nitrite and Nitrobacter which converts nitrite to nitrate are the two major bacterial species involved in nitrification (Schmautz et al. 2017). In addition, a variety of other beneficial microbiota naturally exists in the aquaponic system; these bacteria take part in the conversion of insoluble compounds of iron, zinc, manganese, boron, etc. to plant nutrients (Treadwell et al. 2010; Kasozi et al. 2020). Therefore, maintaining such beneficial microbiota is essential.Negative microbiotaThe spread of pathogens in aquaponics is mainly through water; other sources are plant and fish tissue and supplement aquaponic input samples (Munguia-Fragozo et al. 2015). Water is a vector for many fish, plants, or even human pathogens. As the water in the system connects all the living components of the system, plant, fish, and beneficial microbes are always vulnerable to pathogenic microbes (Mori and Smith 2019). Waterborne infections occur across aquaponics in two ways: (1) when the pathogen shed from the fish through body fluids (mucus of dead fish) moves through the aqueous environment and enters the healthy fish through portals like skin; (2) when pathogens shed by roots of the infected plant move through the aqueous environment and enters roots of healthy plants (Büttner et al. 1995; Mehle et al. 2014; Bricknell 2017). In addition, the pathogens may also enter into the system through fish feed, equipment, infected plants or seeds, stocked fish, visitors to the system, and the plant growth bed media (Stouvenakers et al. 2019; Mori and Smith 2019). Fungi, bacteria, viruses, and parasites can all infect plants (phytopathogens) in aquaponic systems (Rivas-García et al. 2020). Tobacco mosaic virus (TMV), potato virus, and pepino mosaic virus are viral plant pathogens and oomycetes like Fusarium spp., Phytophthora spp., and Pythium spp. are some soil-borne fungal plant pathogens that have been reported in the aquaponics system (Li et al. 2014; Lee and Lee 2015; Stouvenakers et al. 2019). Fish are more susceptible to bacteria and viruses compared to plants. Nervous necrosis virus, tilapia lake virus, etc. and Vibrio vulnificus, and vibrio parahaemolyticus are some of the viral and bacterial pathogens of fish (Vinh et al. 2006; Marudhupandi et al. 2017; Machimbirike et al. 2019).Scientific information regarding specific control measures against phytopathogenic interference in aquaponic systems is minimal. Conventional methods like pesticides and biopesticides are often unsuitable for aquaponics (Sirakov et al. 2016; Stouvenakers et al. 2019). Water disinfection is an effective method to inhibit pathogen proliferation in the system (Mori and Smith 2019). This can be done by physical approaches (ultraviolet (UV) irradiation, media filtration, heat, sonication) or by chemical approaches (chlorination and ozonation) (Rivas-García et al. 2020). However, disinfection can have adverse effects on all three components of the system along with humans who are in contact (Bartelme et al. 2018). Hence, developing an effective (to all the three living components and the humans) proper control of aquaponic pathogens is essential for the managers of this type of production systems.Positive microbiotaMany studies have been conducted to profile the characteristics of microbes in different aquaponic compartments (Day et al. (n.d).; Eck et al. 2019b; Joyce et al. 2019; Kasozi et al. 2021a, b). Among them, Schmautz et al. (2017, 2021a, b) have concentrated on various aspects of aquaponic microbiota. A study conducted by Schmautz et al. 2017, detailed the microbial presence in each compartment of an experimental floating raft (DWC) aquaponic system. The authors found that the bacterial genus cetobacterium dominated the fish faeces. Cetobacterium has been previously reported to be present in the gut microbiome of many fishes (Ramírez et al. 2018; Wang et al. 2021). This may be the reason for such outbreaks within aquaponic systems. Furthermore, Schmautz et al. (2017) also discovered that the nitrifying bacteria nitrospira spp. dominated other nitrifiers in the system. Later in 2021, the authors reported that the oxygen level in the system could influence the microbiota in different compartments of the system (Schmautz et al. 2021a). In addition, they reported that such abiotic factors may also have an impact on microbial nitrogen transformation (Schmautz et al. 2021b). A study by Eck et al. (2021) also documented microbial presence in each compartment of aquaponics. The authors found that microbial communities in each compartment are distinct from the other. In addition, they observed the similarities between aquaponics and soil-borne plant root bacterial communities. These research findings could be used to incorporate suitable microbes into the system that can mineralize and improve aquaponic nutrient availability (Cerozi and Fitzsimmons 2016b; Kasozi et al. 2021b).Researchers are working on finding appropriate microbial communities to improve various aspects of aquaponics farming (Table 2). The addition of such microbes can bring about a positive impact on various dynamics of aquaponics like improvement of water quality, nutrient solubilization, immune booster for fishes (probiotics), stress tolerance for plants, improvement of total yield (total fish and plant biomass), and pathogen control measure (Cerozi and Fitzsimmons 2016b; Huitzitl-López et al. 2018; Stouvenakers et al. 2019; Yang et al. 2019; Ajijah et al. 2020; James et al. 2021).Table 2 Microbial incorporations in various dynamics of aquaponicsFull size tableTable 1 shows results of published reports on various dynamics of aquaponics concerning microbial incorporation. It is clear from the table that researchers mainly concentrated on improving the water quality (nitrification and solid decomposition) and increasing the total yield since most published reports are on these fields. This can be correlated to the fact that these are the primary concerns faced by the farmers and should be given research priority. However, the other dynamics of aquaponics like pathogen control measures and nutrient solubilization should also be investigated further because many microbes are reported to have potential beneficial characteristics. Hence, additional research should be conducted to fill the scientific gaps in these fields. The incorporation of positive microbiota is cheap and the best aid for aquaponics yield in an economical aspect. Various reports suggest that plant growth–promoting bacteria could improve the yield and quality of aquaponic products (Bartelme et al. 2018; Askari-Khorasgani and Pessarakli 2020). Henceforth, it is advised to incorporate appropriate microbiota in the system.Economic aspects of aquaponicsAquaponics, like a backyard small-scale farming technique (mostly coupled), is a great initiative from an economic perspective (Knaus et al. 2018). Hence, it is often employed in a self-consumption perspective rather than as a business endeavour (Pattillo 2016; Suárez-Cáceres et al. 2021a). When it comes to large-scale, there are a lot of variables to be considered (Goddek et al 2019). Temperature, dissolved oxygen, pH, light (if indoors), nutrient levels, etc. should be closely monitored regularly in such systems, as a minute change in these variables can cause a big difference in the final yield (Alkhalidi et al. 2020). Moreover, additional commodities like sumps, biofiltration systems, and motors can increase the initial investment of building such systems. Thus, building and maintaining such systems are labour-intensive and expensive work (Turnšek et al. 2019; Merchant and Alfaro 2021).Like any other business, initial investments and the annual costs of maintaining the aquaponic systems must be balanced with the annual net revenues gained from the system (Engle 2015). Since the start-up investment for aquaponics is a significant amount, it will take some time to benefit from an industrial-grade system (Tokunaga et al. 2015). Zappernick et al. (2022) reported that a medium-sized (with a 5300-L fish tank and a 62–63-m2 plant grow bed space) commercial aquaponic system costed $69,230–69,600 as an initially investment. Forty-two percent of this amount was spent on constating the greenhouse. The authors also reported that the average annual operating expenditure was $33,200. Fifty-two percent of amount was spent for the labours. However, aquaponic farms can be implemented anywhere in any season (Hoevenaars et al. 2018). This versatile property of the system gives farmers much freedom in farming and minimizes climate constraints. Furthermore, the minimal fertilizer usage and the absence of weeds and pests (no pesticide and herbicide usage) are added economic advantages of the systems (Junge et al. 2017). It is reported that usage of fertilizer costs can range from 5 to 10% of total crop production expenses in conventional agricultural practices because of the large amount of fossil fuels needed for the manufacture of fertilizer. These expenses are often minimized in aquaponics (Tyson et al. 2011). Moreover, the freshness and quality of aquaponic products convince consumers to choose them over regular farm products (Pantanella 2018). This often creates demand for aquaponic products which eventually turns into a second market consideration. Thus, the produce sells for a premium price. Most elite restaurants prefer aquaponic products over regular farm products (Miličić et al. 2017). This separate market base attracts some farmers to the aquaponic business.Research possibilitiesCurrent aquaponic designs are becoming outdated because of several economic disadvantages (Gosh and Chowdhury 2019). Standardizing a new design that efficiently balances the growth of plants and fishes and efficiently removes the aquaculture waste is urgently needed. Moreover, research should be focused on improving the nutrient availability and the production of fruiting plants in aquaponics. Microbial intervention is a broad topic in the field of aquaponics that is yet to be fully understood. Since microbes have so much potential to be a remedial measure for almost all the above-discussed concerns, further research in this area can bring about breakthroughs in aquaponics-based farming (Greenfeld et al. 2019). In addition, standardization of plant-fish selection and balance are areas that need immediate attention (Yildiz et al. 2017). Currently, there is not much reliable information available in these areas. Fish feed composition is another inadequately defined aspect of aquaponics research. The currently marketized fish feeds are not designed for aquaponics, and as a result, they often do not fulfill the needs of the plants (Robaina et al. 2019). This fact forces the farmers to add nutrient supplementation, which decreases the cost-effectiveness of running the aquaponic system (Lennard and Goddek 2019). Therefore, fish feed should be constituted which fulfills the needs of all the three living components of the system. The transmission pathway of pathogens across the aquaponics system is not yet adequately documented. Such microbial pathogens could interfere with the stable functioning of an aquaponic system. These pathogen attacks often result in reduced yield and eventually economic loss (Folorunso et al. 2021; Suárez-Cáceres et al. 2021b). Expanding knowledge on this area will provide insights into ways to develop control measures against such pathogenic organisms. Moreover, the possibility of horizontal transmission of infectious pathogens in aquaponics cannot be neglected since fish and plants are in contact with the same water across the system. Extensive studies on such fields are also necessary to elevate aquaponics to the next level.ConclusionAquaponics has the potential to change the phase of conventional agricultural practices. It seems to be an easy method to treat the wastewater from aquaculture practices. Currently, it is not economically feasible and farmers face many challenges from building to yielding. There are many gaps in the technical knowledge to be known before building an aquaponics system to make it a sustainable agricultural practice. This review summarized the major concerns that need to be faced by aquaponic farmers and provided insight on the potential remedies of the challenges. As reviewed, system design, water quality, selection, and maintenance of plants and fishes and microbiota affect the sustainability of aquaponic systems. However, all these challenges could be resolved or safeguarded with proper measures. However, additional research is needed to fill many of the scientific gaps in aquaponic research.
+
+Data availability
+Data sharing not applicable to this article as no datasets were generated or analysed during the current study.
+Code availability
+Not applicable.
+References
+Abbo D (2020) Inoculating fish sludge from aquaponics with microbes to enhance mineralisation of phosphorus (Doctoral dissertation, Ghent University)Abdel-Tawwab M, Monier MN, Hoseinifar SH, Faggio C (2019) Fish response to hypoxia stress growth physiological and immunological biomarkers. Fish Physiol Biochem 2019 45(3 45):997–1013. https://doi.org/10.1007/S10695-019-00614-9Article 
+    CAS 
+    
+                    Google Scholar 
+                Abusin SAA, Mandikiana BW (2020) Towards sustainable food production systems in Qatar: Assessment of the viability of aquaponics. Global Food Security 25:100349. https://doi.org/10.1016/J.GFS.2020.100349Agina Effat A, Mohamed SM, Ali SA, EK LA (2018) Using aquaponic, hydroponic and aeroponic systems for gladiolus production. Middle East J 7(4):1885–1894
+                    Google Scholar 
+                Ajijah N, Apriyana AY, Sriwuryandari L et al (2020) Beneficiary of nitrifying bacteria for enhancing lettuce (Lactuca sativa) and vetiver grass (Chrysopogon zizanioides L.) growths align with carp (Cyprinus carpio) cultivation in an aquaponic system. Environ Sci Pollut Res 28(1 28):880–889. https://doi.org/10.1007/S11356-020-10468-XArticle 
+    
+                    Google Scholar 
+                Akhter F, Siddiquei HR, Alahi MEE, Mukhopadhyay SC (2021) Recent advancement of the sensors for monitoring the water quality parameters in smart fisheries farming. Computers 10:26. https://doi.org/10.3390/COMPUTERS10030026Article 
+    
+                    Google Scholar 
+                Akpoilih BU, Ajani EK, Omitoyin BO (2015) Dietary Phytase improves growth and water quality parameters for juvenile clarias gariepinus fed soyabean meal-based diets. Int J Aquaculture 5(41):1–20
+                    Google Scholar 
+                Alkhalidi A, Khawaja MK, Abusubaih D (2020) Energy efficient cooling and heating of aquaponics facilities based on regional climate. Int J Low-Carbon Technol 15:287–298. https://doi.org/10.1093/IJLCT/CTZ053Article 
+    CAS 
+    
+                    Google Scholar 
+                Amin Alamsjah M (2013) Gracilaria sp. waste, Lactobacillus sp. and Chlorella sp. integration on intensive aquaculture with aquaponic system. J Nat Sci ResAndriani Y, Zahidah Dhahiyat Y et al (2018) The effectiveness of the use of filter on the number of Nitrosomonas sp and water quality in aquaponics systems. Jurnal Akuakultur Indonesia 17:1. https://doi.org/10.19027/jai.17.1.1-8Article 
+    
+                    Google Scholar 
+                Angkha B, Verma AK, Kumar SH et al (2020) Mobilization of mica by Bacillus sp. and its effect on Nile tilapia (Oreochromis niloticus) cum holy basil (Ocimum tenuiflorum)–based aquaponic system. Aquacult Int 28:2045–2058. https://doi.org/10.1007/S10499-020-00575-4Article 
+    CAS 
+    
+                    Google Scholar 
+                Antoniou P, Hamilton J, Koopman B et al (1990) Effect of temperature and ph on the effective maximum specific growth rate of nitrifying bacteria. Water Res 24:97–101. https://doi.org/10.1016/0043-1354(90)90070-MArticle 
+    CAS 
+    
+                    Google Scholar 
+                Antony Jesu Prabhu P, Schrama JW, Kaushik SJ (2016) Mineral requirements of fish: a systematic review. Rev Aquac 8:172–219. https://doi.org/10.1111/RAQ.12090Article 
+    
+                    Google Scholar 
+                Araújo LS, Keesman KJ, Goddek S, et al (2021) Making aquaponics a business: a framework. https://doi.org/10.3390/w13212978Askari-Khorasgani O, Pessarakli M (2020) Tomato (Solanum lycopersicum) culture in vermi-aquaponic systems: II. Strategies for sustainable and economic development: Fertilization practices in vermi-ponic unit. J Plant Nutrition 43(11):1726–1739. https://doi.org/10.1080/01904167.2020.1739307Azad KN, Salam MA, Salam MA, Azad KN (2016) Aquaponics in Bangladesh: current status and future prospects Development of hydroponic wheat grass cultivation as supplementary feed production technique for fish and poultry farming in Bangladesh View project Aquaponics: Food Safety and Human Health through Good Aquaculture Practice View project Aquaponics in Bangladesh: current status and future prospects. J Biosci Agric Res 07:669–677. https://doi.org/10.18801/jbar.070216.79Article 
+    
+                    Google Scholar 
+                Azad KN, Salam MA, Salam MA, Azad KN (2016) Aquaponics in Bangladesh: current status and future prospects Integrating aquaponic system with wish pond to link with food production for the peri-urban poor View project Potential of Jute leaf meal based fish feed on the growth and survival of Thai sharpunti (Barbodes gonionotus, Bleeker) in hapa system View project Aquaponics in Bangladesh: current status and future prospects. J Biosci Agric Res 07:669–677Article 
+    
+                    Google Scholar 
+                Baganz GFM, Junge R, Portella MC et al (2022) The aquaponic principle—it is all about coupling. Rev Aquac 14:252–264. https://doi.org/10.1111/raq.12596Article 
+    
+                    Google Scholar 
+                Baiyin B, Tagawa K, Gutierrez J (2020) Techno-economic feasibility analysis of a stand-alone photovoltaic system for combined aquaponics on drylands. Sustainability 12(22):9556Bandi A, Cristea V, Dediu L, et al (2016) The review of existing and in-progress technologies of the different subsystems required for the structural and functional elements of the model of multi-purpose aquaponic production system. Romanian Biotechnological Letters 21(4):11621Bartelme RP, Oyserman BO, Blom JE et al (2018) Stripping away the soil: plant growth promoting microbiology opportunities in aquaponics. Front Microbiol 0:8. https://doi.org/10.3389/FMICB.2018.00008Article 
+    
+                    Google Scholar 
+                Bartelme RP, Smith MC, Sepulveda-Villet OJ, Newton RJ (2019) Component microenvironments and system biogeography structure microorganism distributions in recirculating aquaculture and aquaponic systems.  Msphere 4(4):e00143–19. https://doi.org/10.1128/MSPHERE.00143-19Becke C, Schumann M, Steinhagen D et al (2019) Effects of unionized ammonia and suspended solids on rainbow trout (Oncorhynchus mykiss) in recirculating aquaculture systems. Aquaculture 499:348–357. https://doi.org/10.1016/J.AQUACULTURE.2018.09.048Article 
+    CAS 
+    
+                    Google Scholar 
+                Bernstein S (2011) Aquaponic gardening: a step-by-step guide to raising vegetables and fish together. New society publishersBittsánszky A, Uzinger N, Gyulai G et al (2016) Nutrient supply of plants in aquaponic systems. Ecocycles 2:17–20. https://doi.org/10.19040/ecocycles.v2i2.57Article 
+    
+                    Google Scholar 
+                Blackburne R, Vadivelu VM, Yuan Z, Keller J (2007) Kinetic characterisation of an enriched Nitrospira culture with comparison to Nitrobacter. Water Res 41:3033–3042. https://doi.org/10.1016/J.WATRES.2007.01.043Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Blidariu F, Grozea A (2011) Increasing the economical efficiency and sustainability of indoor fish farming by means of aquaponics. Animal Sci Biotechnol 44:1–8
+                    Google Scholar 
+                Bodenmiller D (2017) Effects of aeration on lettuce (Lactuca sativa) growth in deep water culture aquaponics. https://urn.fi/URN:NBN:fi:amk-2017121821871Bosma RH, Lacambra L, Landstra Y et al (2017) The financial feasibility of producing fish and vegetables through aquaponics. Aquacult Eng 78:146–154. https://doi.org/10.1016/J.AQUAENG.2017.07.002Article 
+    
+                    Google Scholar 
+                Brailo M, Schreier HJ, McDonald R, et al (2019) Bacterial community analysis of marine recirculating aquaculture system bioreactors for complete nitrogen removal established from a commercial inoculum.  Aquaculture 503:198–206. https://doi.org/10.1016/J.AQUACULTURE.2018.12.078Bricknell I (2017) Types of pathogens in fish, waterborne diseases. fish diseases: Prevention and control strategies 53–80. Academic Press. https://doi.org/10.1016/B978-0-12-804564-0.00003-XBrooker RW, Bennett AE, Cong WF et al (2015) Improving intercropping: a synthesis of research in agronomy, plant physiology and ecology. New Phytol 206:107–117. https://doi.org/10.1111/NPH.13132Article 
+    PubMed 
+    
+                    Google Scholar 
+                Büttner C, Marquardt K, Führling M (1995) Studies on transmission of plant viruses by recirculating nutrient solution such as ebb-flow. Hydroponics and Transplant Production 396:265–272. https://doi.org/10.17660/ACTAHORTIC.1995.396.32Buzby KM, Lin LS (2014) Scaling aquaponic systems: balancing plant uptake with fish output. Aquacult Eng 63:39–44. https://doi.org/10.1016/J.AQUAENG.2014.09.002Article 
+    
+                    Google Scholar 
+                Çelik H, Aşık BB, Gürel S (2010) Potassium as an Intensifying Factor for Iron Chlorosis.  Int J Agric Biol 12(3):359–364Chitwood J, Shi A, Evans M et al (2016) Effect of temperature on seed germination in Spinach (Spinacia oleracea). HortScience 51:1475–1478. https://doi.org/10.21273/HORTSCI11414-16Article 
+    
+                    Google Scholar 
+                da Cerozi BS (2020) Fulvic acid increases iron bioavailability in aquaponic systems: theoretical designs and practical considerations to prevent iron deficiency in plants. Aquacult Eng 90:102091. https://doi.org/10.1016/J.AQUAENG.2020.102091Article 
+    
+                    Google Scholar 
+                da Cerozi BS, Fitzsimmons K (2016a) The effect of pH on phosphorus availability and speciation in an aquaponics nutrient solution. Biores Technol 219:778–781. https://doi.org/10.1016/J.BIORTECH.2016.08.079Article 
+    CAS 
+    
+                    Google Scholar 
+                da Cerozi BS, Fitzsimmons K (2016b) Use of Bacillus spp. to enhance phosphorus availability and serve as a plant growth promoter in aquaponics systems. Sci Hortic 211:277–282. https://doi.org/10.1016/J.SCIENTA.2016.09.005Article 
+    
+                    Google Scholar 
+                Das R, Saxena S (2017) Fish food formulation in aquaponics system utilizing a requisite protein sources . Int J Creat Res Thoughts 2320–2882Davis DA, Gatlin DM (1996) Dietary mineral requirements of fish and marine crustaceans. Rev Fish Sci 4:75–99. https://doi.org/10.1080/10641269609388579Article 
+    
+                    Google Scholar 
+                Day JA, Diener C, Otwell AE et al (2021) Lettuce (Lactuca sativa) productivity influenced by microbial inocula under nitrogen-limited conditions in aquaponics. PLoS ONE 16:e0247534. https://doi.org/10.1371/JOURNAL.PONE.0247534Article 
+    CAS 
+    PubMed 
+    PubMed Central 
+    
+                    Google Scholar 
+                Day JA, Otwell AE, Diener C, et al (n.d) Negative plant-microbiome feedback limits productivity in aquaponics. bioRxiv 709162. https://doi.org/10.1101/709162Delaide B, Delhaye G, Dermience M et al (2017) Plant and fish production performance, nutrient mass balances, energy and water use of the PAFF Box, a small-scale aquaponic system. Aquacult Eng 78:130–139. https://doi.org/10.1016/j.aquaeng.2017.06.002Article 
+    
+                    Google Scholar 
+                Derikvand P, Sauter B, Stein LY (2021) Development of an aquaponics microbial inoculum for efficient nitrification at acidic pH. Appl Microbiol Biotechnol 105:7009–7021. https://doi.org/10.1007/S00253-021-11529-YArticle 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Dwiardani KH, Rahardja BS (2021) Utilization of Nitrosomonas sp and Nitrobacter sp probiotic towards total suspended solid and ammonia level in nile tilapia culturing using aquaponic system Utilization of Nitrosomonas sp and Nitrobacter sp probiotic towards total suspended solid and ammonia level in nile tilapia culturing using aquaponic system. IOP Conference Series: Earth and Environmental Science 679(1):012067. IOP Publishing. https://doi.org/10.1088/1755-1315/679/1/012067Eck M, Körner O, Jijakli MH (2019a) Nutrient cycling in aquaponics systems. In: aquaponics food production systems (pp. 231–246). Springer, Cham. https://doi.org/10.1007/978-3-030-15943-6Eck M, Sare AR, Massart S et al (2019b) Exploring bacterial communities in aquaponic systems. Water 11:260. https://doi.org/10.3390/W11020260Eck M, Szekely I, Massart S, Jijakli MH (2021) Ecological study of aquaponics bacterial microbiota over the course of a lettuce growth cycle. Water 13(15):2089. https://doi.org/10.3390/w13152089Effendi H, Utomo BA, Darmawangsa GM (2015) Phytoremediation of freshwater crayfish (Cherax quadricarinatus) culture wastewater with spinach (Ipomoea aquatica) in aquaponic system. Aquacult Aquarium Conserv Legis 8(3):421–430El-Mowafi AFA, Maage A (1998) Magnesium requirement of Atlantic salmon (Salmo salar L.) parr in seawater-treated fresh water. Aquac Nutr 4:31–38. https://doi.org/10.1046/J.1365-2095.1998.00100.XArticle 
+    CAS 
+    
+                    Google Scholar 
+                El-Sayed AFM (2006) Tilapia culture. CABI PublishingBook 
+    
+                    Google Scholar 
+                Endut A, Jusoh A, Ali N, Nik WBW (2011) Nutrient removal from aquaculture wastewater by vegetable production in aquaponics recirculation system. Desalin Water Treat 32:422–430. https://doi.org/10.5004/DWT.2011.2761Article 
+    CAS 
+    
+                    Google Scholar 
+                Engle CR (2015) Economics of Aquaponics. Srac No 5006:4
+                    Google Scholar 
+                Estim A, Saufie S, Mustafa S (2019) Water quality remediation using aquaponics sub-systems as biological and mechanical filters in aquaculture. J Water Process Eng 30:100566. https://doi.org/10.1016/J.JWPE.2018.02.001Article 
+    
+                    Google Scholar 
+                Fang Y, Hu Z, Zou Y et al (2017) Increasing economic and environmental benefits of media-based aquaponics through optimizing aeration pattern. J Clean Prod 162:1111–1117. https://doi.org/10.1016/j.jclepro.2017.06.158Article 
+    CAS 
+    
+                    Google Scholar 
+                Fao (2015) 7 rules-of-thumb to follow in aquaponics. http://www.fao.org/zhc/detail-events/en/c/320156/Farhan Mohd Pu’Ad M, Azami Sidek K, Mel M (2020) IoT based water quality monitoring system for aquaponics. J Phys Conference Series 1502. https://doi.org/10.1088/1742-6596/1502/1/012020Folorunso EA, Roy K, Gebauer R et al (2021) Integrated pest and disease management in aquaponics: a metadata-based review. Rev Aquac 13:971–995. https://doi.org/10.1111/raq.12508Article 
+    
+                    Google Scholar 
+                Franklin PA (2014) Dissolved oxygen criteria for freshwater fish in New Zealand: a revised approach. NZ J Mar Freshwat Res 48:112–126. https://doi.org/10.1080/00288330.2013.827123Article 
+    CAS 
+    
+                    Google Scholar 
+                Frerichs C, Daum D, Pacholski AS (2020) Ammonia and ammonium exposure of basil (Ocimum basilicum L) growing in an organically fertilized peat substrate and strategies to mitigate related harmful impacts on plant growth. Frontiers Plant Sci 10:1. https://doi.org/10.3389/fpls.2019.01696Article 
+    
+                    Google Scholar 
+                Frincu M, Dumitrache C, Cîmpeanu PC, Mihai LPC (2016) Study regarding nitrification in experimental aquaponic system. J Young Sci 4:27–32Garcia M, Trambulo EM, Pajarillo J, Apsay MRB, Tenorio JE, Chua MG (2013) Development of dissolved oxygen monitoring system for fish ponds. In 2013 IEEE 3rd International Conference on System Engineering and Technology (pp. 83–88). IEEE. https://doi.org/10.1109/ICSENGT.2013.6650148George P, George N (2016) Hydroponics-(soilless cultivation of plants) for biodiversity conservation. Int J Modern Trends Engineer Sci 3(6):97–104Gibbons GM (2020) An economic comparison of two leading aquaponic technologies using cost benefit analysis: the coupled and decoupled systems. (Doctoral dissertation, Utah State University)Goddek S, Espinal CA, Delaide B et al (2016) Navigating towards decoupled aquaponic systems: a system dynamics design approach. Water 8:303. https://doi.org/10.3390/W8070303Article 
+    
+                    Google Scholar 
+                Goddek S, Delaide BPL, Joyce A et al (2018) Nutrient mineralization and organic matter reduction performance of RAS-based sludge in sequential UASB-EGSB reactors. Aquacult Eng 83:10–19. https://doi.org/10.1016/j.aquaeng.2018.07.003Article 
+    
+                    Google Scholar 
+                Goddek S, Joyce A, Wuertz S, et al (2019) Decoupled aquaponics systemsGosh K, Chowdhury S (2019) Review of aquaponics system: searching for a technically feasible and economically profitable aquaponics system. J Agricult Environ Consumer Sci 19:5–13
+                    Google Scholar 
+                Greenfeld A, Becker N, McIlwain J et al (2019) Economically viable aquaponics? Identifying the gap between potential and current uncertainties. Rev Aquac 11:848–862. https://doi.org/10.1111/raq.12269Article 
+    
+                    Google Scholar 
+                Gullian Klanian M, Delgadillo Diaz M, Aranda J, Rosales Juárez C (2018) Integrated effect of nutrients from a recirculation aquaponic system and foliar nutrition on the yield of tomatoes Solanum lycopersicum L and Solanum pimpinellifolium. Environ Sci Pollut Res 25(18 25):17807–17819. https://doi.org/10.1007/S11356-018-1817-5Article 
+    CAS 
+    
+                    Google Scholar 
+                Hachiya T, Ueda N, Kitagawa M et al (2016) Arabidopsis root-type ferredoxin: NADP(H) oxidoreductase 2 is involved in detoxification of nitrite in roots. Plant Cell Physiol 57:2440–2450. https://doi.org/10.1093/pcp/pcw158Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Hadir A Aly, Mohamed M Abdel Rahim, Ayman M Lotfy, Basem S Abdelaty and Ghada R Sallam (2016) The applicability of activated carbon, natural zeolites, and probiotics (EM®) and its effects on ammonia removal efficiency and fry performance of European seabass dicentrarchus labrax. J Aquacult Res Dev 7. https://doi.org/10.4172/2155-9546.1000459Hatayama R, Takahashi R, Ohshima M et al (2000) Ribulose-1,5-bisphosphate carboxylase/oxygenase from an ammonia-oxidizing bacterium, Nitrosomonas sp. K1: purification and properties. J Biosci Bioeng 90:426–430. https://doi.org/10.1016/S1389-1723(01)80013-XArticle 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Hisano H, Barbosa PTL, Hayd LA, Mattioli CC (2019) Evaluation of Nile tilapia in monoculture and polyculture with giant freshwater prawn in biofloc technology system and in recirculation aquaculture system. Int Aquatic Res 11:335–346. https://doi.org/10.1007/S40071-019-00242-2/TABLES/4Article 
+    
+                    Google Scholar 
+                Hoevenaars K, Junge R, Bardocz T, Leskovec M (2018) EU policies: new opportunities for aquaponics. Ecocycles 4:10–15. https://doi.org/10.19040/ecocycles.v4i1.87Article 
+    
+                    Google Scholar 
+                Hossain MA, Yoshimatsu T (2014) Dietary calcium requirement in fishes. Aquac Nutr 20:1–11. https://doi.org/10.1111/ANU.12135Article 
+    CAS 
+    
+                    Google Scholar 
+                Hove M, van Hille RP, Lewis AE (2008) Mechanisms of formation of iron precipitates from ferrous solutions at high and low pH. Chem Eng Sci 63:1626–1635. https://doi.org/10.1016/J.CES.2007.11.016Article 
+    CAS 
+    
+                    Google Scholar 
+                Hu Z, Lee JW, Chandran K et al (2015) Effect of plant species on nitrogen recovery in aquaponics. Biores Technol 188:92–98. https://doi.org/10.1016/J.BIORTECH.2015.01.013Article 
+    CAS 
+    
+                    Google Scholar 
+                Huang F, Jiang M, Wen H et al (2015) Dietary zinc requirement of adult Nile tilapia (Oreochromis niloticus) fed semi-purified diets, and effects on tissue mineral composition and antioxidant responses. Aquaculture 439:53–59. https://doi.org/10.1016/J.AQUACULTURE.2015.01.018Article 
+    CAS 
+    
+                    Google Scholar 
+                Huitzitl-López MG, Monroy-Dosta MDC, Castro-Mejía J et al (2018) Growth evaluation of Ambystoma mexicanum and Ocimum basilicum with application of Bacillus subtilis probiotic in aquaponic system. Int J of Aquatic Sci 9:93–98
+                    Google Scholar 
+                Islam AKMS, Edwards DG, Asher CJ (1980) pH optima for crop growth. Plant and Soil 54(3 54):339–357. https://doi.org/10.1007/BF02181830Article 
+    
+                    Google Scholar 
+                Jafarpour A, Gorczyca EM (2009) Rheological characteristics and microstructure of common carp (Cyprinus carpio) Surimi and Kamaboko Gel. Food Biophysics 4(3 4):172–179. https://doi.org/10.1007/S11483-009-9115-XArticle 
+    
+                    Google Scholar 
+                James G, Das BC, Jose S, Kumar VJR (2021) Bacillus as an aquaculture friendly microbe. Aquacult Int 29(129):323–353. https://doi.org/10.1007/S10499-020-00630-0Article 
+    CAS 
+    
+                    Google Scholar 
+                Jensen FB (2003) Nitrite disrupts multiple physiological functions in aquatic animals. Comp Biochem Physiol a: Mol Integr Physiol 135:9–24. https://doi.org/10.1016/S1095-6433(02)00323-9Article 
+    CAS 
+    
+                    Google Scholar 
+                Jensen FB, Nielsen K (2018) Methemoglobin reductase activity in intact fish red blood cells. Comp Biochem Physiol a: Mol Integr Physiol 216:14–19. https://doi.org/10.1016/J.CBPA.2017.11.004Article 
+    CAS 
+    
+                    Google Scholar 
+                Joyce A, Timmons M, Goddek S, et al (2019) Bacterial relationships in aquaponics: new research directions. In Aquaponics food production systems (pp 145–161). Springer, ChamJunge R, König B, Villarroel M, Komives T, Jijakli MH (2017) Strategic points in aquaponics. Water 9(3):182Karimanzira D, Rauschenbach T (2018) Optimal utilization of renewable energy in aquaponic systems. Energy Power Eng 10:279–300. https://doi.org/10.4236/EPE.2018.106018Article 
+    
+                    Google Scholar 
+                Kasozi N, Kaiser H, Wilhelmi B (2020) Metabarcoding analysis of bacterial communities associated with media grow bed zones in an aquaponic system. Int J Microbiol 2020. https://doi.org/10.1155/2020/8884070Kasozi N, Abraham B, Kaiser H, Wilhelmi B (2021) The complex microbiome in aquaponics: significance of the bacterial ecosystem. Annals of Microbiology 1(1 71):1–13. https://doi.org/10.1186/S13213-020-01613-5Article 
+    
+                    Google Scholar 
+                Kasozi N, Kaiser H, Wilhelmi B (2021b) Effect of Bacillus spp. on lettuce growth and root associated bacterial community in a small-scale aquaponics system. Agronomy 947(11):947. https://doi.org/10.3390/AGRONOMY11050947Article 
+    
+                    Google Scholar 
+                Keen GA, Prosser JI (1987) Interrelationship between pH and surface growth of Nitrobacter. Soil Biol Biochem 19:665–672. https://doi.org/10.1016/0038-0717(87)90045-9Article 
+    
+                    Google Scholar 
+                Khalil S, Panda P, Ghadamgahi F, Rosberg A, Vetukuri RR (2021) Comparison of two commercial recirculated aquacultural systems and their microbial potential in plant disease suppression. BMC Microbiology 21(1):1–19. https://doi.org/10.20944/preprints202101.0155.v2Khandaker M, Kotzen B (2018) The potential for combining living wall and vertical farming systems with aquaponics with special emphasis on substrates. Aquac Res 49(4):1454–1468. https://doi.org/10.1111/are.13601Khastini RO, Idaryanto FR, Wahyuni I, Sari IJ, Puspita N, Wahyuni AF (2019) Microbial consortia effects on the yields of water spinach in milkfish aquaponics system. In IOP Conference Series: Earth and Environmental Science (383(1):012040). IOP Publishing. https://doi.org/10.1088/1755-1315/383/1/012040Kim SW, Jun JW, Giri SS et al (2018) First report of carp oedema virus infection of koi (Cyprinus carpio haematopterus) in the Republic of Korea. Transbound Emerg Dis 65:315–320. https://doi.org/10.1111/TBED.12782Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Kledal PR, Thorarinsdottir R (2018) Aquaponics: a commercial niche for sustainable modern aquaculture. Sustainable Aquaculture (pp 173–190). Springer, Cham. https://doi.org/10.1007/978-3-319-73257-2_6Kloas W, Groß R, Baganz D et al (2015) A new concept for aquaponic systems to improve sustainability, increase productivity, and reduce environmental impacts. Aquac Environ Interact 7:179–192. https://doi.org/10.3354/aei00146Article 
+    
+                    Google Scholar 
+                Knaus U, Palm HW (2017) Effects of the fish species choice on vegetables in aquaponics under spring-summer conditions in northern Germany (Mecklenburg Western Pomerania). Aquaculture 473:62–73. https://doi.org/10.1016/j.aquaculture.2017.01.020Article 
+    
+                    Google Scholar 
+                Knaus U, Appelbaum S, Palm HW (2018) Significant factors affecting the economic sustainability of closed backyard aquaponics systems. Part IV: Autumn herbs and polyponics. AACL Bioflux 11:1760–1775
+                    Google Scholar 
+                Köprücü K, Özdemir Y (2005) Apparent digestibility of selected feed ingredients for Nile tilapia (Oreochromis niloticus). Aquaculture 250:308–316. https://doi.org/10.1016/J.AQUACULTURE.2004.12.003Article 
+    
+                    Google Scholar 
+                Kramer DL (1987) Dissolved oxygen and fish behavior. Environ Biol Fishes 2(18):81–92. https://doi.org/10.1007/BF00002597Article 
+    
+                    Google Scholar 
+                Kumar S, Am R, Ds B (2019) Water quality assessment of tehri dam reservoir in the context of its potential in aquaponics, Uttarakhand. Int J Fish Aquatic Stud 7:166–170
+                    Google Scholar 
+                Lakhiar IA, Gao J, Syed TN et al (2018) Modern plant cultivation technologies in agriculture under controlled environment: a review on aeroponics. J Plant Interactions 13:338–352. https://doi.org/10.1080/17429145.2018.1472308Article 
+    CAS 
+    
+                    Google Scholar 
+                Lall SP, Kaushik SJ (2021) Nutrition and metabolism of minerals in fish. Animals 11:1–41. https://doi.org/10.3390/ani11092711Article 
+    
+                    Google Scholar 
+                Lee S, Lee J (2015) Beneficial bacteria and fungi in hydroponic systems: types and characteristics of hydroponic food production methods. Sci Hortic 195:206–215. https://doi.org/10.1016/J.SCIENTA.2015.09.011Article 
+    CAS 
+    
+                    Google Scholar 
+                Lennard W (2012) Aquaponic system design parameters: fish to plant ratios (feeding rate ratios). Aquaponic Solutions 1:1–11
+                    Google Scholar 
+                Lennard WA (2021) A comparison of buffering species and regimes applied within a research-scale, recirculating aquaponics system. Aquacult Fisheries 6:495–505. https://doi.org/10.1016/J.AAF.2020.07.001Article 
+    
+                    Google Scholar 
+                Lennard W, Goddek S (2019) Aquaponics: the basics. In: Aquaponics food production systems. Springer International Publishing, pp 113–143Li M, Ishiguro Y, Otsubo K et al (2014) Monitoring by real-time PCR of three water-borne zoosporic Pythium species in potted flower and tomato greenhouses under hydroponic culture systems. European J Plant Pathol 2(140):229–242. https://doi.org/10.1007/S10658-014-0456-ZArticle 
+    CAS 
+    
+                    Google Scholar 
+                Li Q, Li X, Tang B, Gu M (2018) Growth responses and root characteristics of lettuce grown in aeroponics, hydroponics, and substrate culture. Horticulturae 4(4):35. https://doi.org/10.3390/HORTICULTURAE4040035Article 
+    
+                    Google Scholar 
+                Liang JY, Chien YH (2013) Effects of feeding frequency and photoperiod on water quality and crop production in a tilapia–water spinach raft aquaponics system. Int Biodeterior Biodegradation 85:693–700. https://doi.org/10.1016/J.IBIOD.2013.03.029Article 
+    
+                    Google Scholar 
+                Lobillo-Eguíbar J, Fernández-Cabanás VM, Bermejo LA, Pérez-Urrestarazu L (2020) Economic sustainability of small-scale aquaponic systems for food self-production. Agronomy 10(10):1468Article 
+    
+                    Google Scholar 
+                Love DC, Fry JP, Li X et al (2015a) Commercial aquaponics production and profitability: findings from an international survey. Aquaculture 435:67–74. https://doi.org/10.1016/J.AQUACULTURE.2014.09.023Article 
+    
+                    Google Scholar 
+                Love DC, Uhl MS, Genello L (2015b) Energy and water use of a small-scale raft aquaponics system in Baltimore, Maryland, United States. Aquacult Eng 68:19–27. https://doi.org/10.1016/J.AQUAENG.2015.07.003Article 
+    
+                    Google Scholar 
+                Machimbirike VI, Jansen MD, Senapin S et al (2019) Viral infections in tilapines: more than just tilapia lake virus. Aquaculture 503:508–518. https://doi.org/10.1016/J.AQUACULTURE.2019.01.036Article 
+    
+                    Google Scholar 
+                Mandap JP, Sze D, Reyes GN, Dumlao SM, Reyes R, Chung WYD (2018) Aquaponics pH Level, temperature, and dissolved oxygen monitoring and control system using raspberry Pi as network backbone. In TENCON 2018-2018 IEEE Region 10 Conference (pp 1381–1386). https://doi.org/10.1109/TENCON.2018.8650469Mangmang JS, Deaker R, Rogers G (2016) Inoculation effect of Azospirillum brasilense on basil grown under aquaponics production system. Org Agric 6:65–74Marudhupandi T, Kumar TTA, Prakash S et al (2017) Vibrio parahaemolyticus a causative bacterium for tail rot disease in ornamental fish, Amphiprion sebae. Aquaculture Reports 8:39–44. https://doi.org/10.1016/J.AQREP.2017.09.004Article 
+    
+                    Google Scholar 
+                Maucieri C, Nicoletto C, Schmautz Z, Sambo P, Komives T, Borin M, Junge R (2017) Vegetable intercropping in a small-scale aquaponic system. Agronomy 7(4):63. https://doi.org/10.3390/agronomy7040063Maucieri C, Nicoletto C, Junge R et al (2018) Hydroponic systems and water management in aquaponics: a review. Ital J Agron 13:1–11. https://doi.org/10.4081/ija.2017.1012Article 
+    
+                    Google Scholar 
+                Mazzafera P, Favarin JL, de Andrade SAL (2021) Editorial: intercropping systems in sustainable agriculture. Frontiers in Sustain Food Syst 5:31. https://doi.org/10.3389/FSUFS.2021.634361/BIBTEXArticle 
+    
+                    Google Scholar 
+                Medina M, Medina M, Bhat MG (2015) Assessing plant growth, water quality and economic effects from application of a plant-based aquafeed in a recirculating aquaponic system. Aquacult Int. https://doi.org/10.1007/s10499-015-9934-3Article 
+    
+                    Google Scholar 
+                Mehle N, Gutiérrez-Aguirre I, Prezelj N et al (2014) Survival and transmission of potato virus Y, pepino mosaic virus, and potato spindle tuber viroid in water. Appl Environ Microbiol 80:1455. https://doi.org/10.1128/AEM.03349-13Article 
+    CAS 
+    PubMed 
+    PubMed Central 
+    
+                    Google Scholar 
+                Mengel K (1994) Iron availability in plant tissues-iron chlorosis on calcareous soils. Plant and Soil 2(165):275–283. https://doi.org/10.1007/BF00008070Article 
+    
+                    Google Scholar 
+                Merchant C (2021) Literature review on aquaponics as commercial food production and suggestions for improvements to the Matthaei Aquaponics systemMihailov SA, Grozea A (2017) Polyculture of the pikeperch (Sander lucioperca) fingerlings into recirculating aquaculture system, with sterlet (Acipenser ruthenus) or European catfish (Silurus glanis) - a preliminary study. Res J Agricult Sci 49:193–198
+                    Google Scholar 
+                Miličić V, Thorarinsdottir R, Dos SM, Hančič MT (2017) Commercial aquaponics approaching the European market: to consumers’ perceptions of aquaponics products in Europe. Water 80(9):80. https://doi.org/10.3390/W9020080Article 
+    
+                    Google Scholar 
+                Miller D, Semmens K (2002) Waste management in aquaculture. Aquaculture Information Series. Publication# AQ02-1Moccia R, Bevan D, Reid G (2007) Composition of Fecal Waste from Commercial Trout Farms in Ontario: Macro and Micro Nutrient Analyses and Recommendations for Recycling. Final Report Submitted to the Ontario Sustainable Aquaculture Working Group and Environment Canada. Ontario Sustainable Aquaculture Working GroupModa LR, de Mello PR, de Souza Júnior JP et al (2021) Response of orange seedlings to the proportion of nitrate-ammonium in the nutrient solution and the benefits of phosphorus in ammonia toxicity. Sci Hortic 285:110166. https://doi.org/10.1016/J.SCIENTA.2021.110166Article 
+    CAS 
+    
+                    Google Scholar 
+                Monsees H, Kloas W, Wuertz S (2016) Comparison of coupled and decoupled aquaponics: implications for future system design. European Aquaculture Society, pp 1–4Monsees H, Keitel J, Paul M et al (2017) Potential of aquacultural sludge treatment for aquaponics: evaluation of nutrient mobilization under aerobic and anaerobic conditions. Aquac Environ Interact 9:9–18. https://doi.org/10.3354/AEI00205Article 
+    
+                    Google Scholar 
+                Mori J, Smith R (2019) Transmission of waterborne fish and plant pathogens in aquaponics and their control with physical disinfection and filtration: a systematized review. Aquaculture 504:380–395. https://doi.org/10.1016/J.AQUACULTURE.2019.02.009Article 
+    
+                    Google Scholar 
+                Mori J, Erickson K, Smith RL (2021) Predictive modeling of pH in an aquaponics system using Bayesian and non-Bayesian linear regression to inform system maintenance. ACS Agricult Sci Technol 1:400–406. https://doi.org/10.1021/ACSAGSCITECH.1C00112/SUPPL_FILE/AS1C00112_SI_002.XLSXArticle 
+    CAS 
+    
+                    Google Scholar 
+                Morrow RJ (2009) Effects of ammonia on growth and metabolism in tilapia, oreochromis niloticus. In Masters Abstracts International, 49(2)Mullins C, Nerrie B, Sink TD (2015) Principles of small-scale aquaponics. pp 1–8Munguia-Fragozo P, Alatorre-Jacome O, Rico-Garcia E et al (2015) Perspective for aquaponic systems: “omic” technologies for microbial community analysis. Biomed Res Int. https://doi.org/10.1155/2015/480386Article 
+    PubMed 
+    PubMed Central 
+    
+                    Google Scholar 
+                Musharraf M, Khan MA (2019) Dietary potassium requirement of fingerling Indian major carp, Labeo rohita (Hamilton), based on growth parameters, gill Na+-K+ ATPase activity, tissue mineralization and antioxidant activities. Aquac Nutr 25:271–280. https://doi.org/10.1111/ANU.12850Article 
+    CAS 
+    
+                    Google Scholar 
+                Musharraf M, Khan MA (2020) Dietary calcium requirement of fingerling Indian major carp, Labeo rohita (Hamilton) based on growth performance, tissue mineralization, whole body, and serum biochemical composition. Aquaculture Int 3(28):1125–1139. https://doi.org/10.1007/S10499-020-00515-2Article 
+    
+                    Google Scholar 
+                Ng WK, Romano N (2013) A review of the nutrition and feeding management of farmed tilapia throughout the culture cycle. Rev Aquac 5:220–254. https://doi.org/10.1111/RAQ.12014Article 
+    
+                    Google Scholar 
+                Ngo Thuy Diem T, Konnerup D, Brix H (2017) Effects of recirculation rates on water quality and Oreochromis niloticus growth in aquaponic systems. Aquacult Eng 78:95–104. https://doi.org/10.1016/J.AQUAENG.2017.05.002Article 
+    
+                    Google Scholar 
+                Nozzi V, Graber A, Schmautz Z et al (2018) Nutrient management in aquaponics: comparison of three approaches for cultivating lettuce, mint and mushroom herb. Agronomy 8:27. https://doi.org/10.3390/agronomy8030027Article 
+    CAS 
+    
+                    Google Scholar 
+                Oniga C-C, Jurcoane  Ș, Mocuța D, Rahoveanu AT (2018) Studies about the fish farming development in aquaponic systems: a review. Scientific Bulletin Series F Biotechnologies 22:237–246Palm HW, Bissa K, Knaus U (2014) Part II: fish and plant growth. AACL Bioflex 7:162–175
+                    Google Scholar 
+                Palm HW, Knaus U, Appelbaum S et al (2018) Towards commercial aquaponics: a review of systems, designs, scales and nomenclature. Aquacult Int 3(26):813–842. https://doi.org/10.1007/S10499-018-0249-ZArticle 
+    
+                    Google Scholar 
+                Palm HW, Knaus U, Appelbaum S, Strauch SM, Kotzen B (2019) Coupled aquaponics systems. In: Aquaponics Food Production Systems. Springer International Publishing, pp 163–199Pantanella E (2018) Aquaponics production, practices and opportunities. In: Sustainable Aquaculture (pp 191–248). Springer, ChamPasch J, Ratajczak B, Appelbaum S et al (2021) Growth of basil (Ocimum basilicum) in DRF, raft, and grow pipes with effluents of African catfish (Clarias gariepinus) in decoupled aquaponics. AgriEngineering 3:92–109. https://doi.org/10.3390/agriengineering3010006Article 
+    CAS 
+    
+                    Google Scholar 
+                Pattillo A (2016) Food safety, economics and environmental impacts of aquaponics in Iowa. Leopold Center Completed Grant Reports, 507Pinho SM, Molinari D, de Mello GL et al (2017) Effluent from a biofloc technology (BFT) tilapia culture on the aquaponics production of different lettuce varieties. Ecol Eng 103:146–153. https://doi.org/10.1016/J.ECOLENG.2017.03.009Article 
+    
+                    Google Scholar 
+                Pinho SM, David LH, Garcia F et al (2021) South American fish species suitable for aquaponics: a review. Aquacult Int 29:1427–1449. https://doi.org/10.1007/s10499-021-00674-wArticle 
+    CAS 
+    
+                    Google Scholar 
+                Pountney S (2018) Considering Feeds for Aquaponic systems. The Aquademic- BAQUA Newsletter. https://www.researchgate.net/publication/326957975Puteri Edaroyati MW, Siti Aishah H, Al-Tawaha AM (2017) Requirements for inserting intercropping in aquaponics system for sustainability in agricultural production system. Agronomy Research 15:2048–2067. https://doi.org/10.15159/AR.17.070Article 
+    
+                    Google Scholar 
+                Quagrainie KK, Flores RMV, Kim HJ, McClain V (2018) Economic analysis of aquaponics and hydroponics production in the U.S. Midwest J App Aquaculture 30:1–14. https://doi.org/10.1080/10454438.2017.1414009Article 
+    
+                    Google Scholar 
+                Rakocy JE (2007) Ten guidelines for aquaponic systems. Aquaponics J 46:14–17Rakocy JE (2012) Aquaponics—integrating fish and plant culture. Aquaculture Production Systems 1:344–386. https://doi.org/10.1002/9781118250105.CH14Rakocy JE, Shultz RC, Bailey DS, Thoman ES (2004) Aquaponic production of tilapia and basil: comparing a batch and staggered cropping system. Acta Horticulturae 648:63–69. https://doi.org/10.17660/ACTAHORTIC.2004.648.8Article 
+    
+                    Google Scholar 
+                Rakocy J, Masser M, Losordo T (2006) Recirculating aquaculture tank production systems : aquaponics — integrating fish and plant culture. South Reagional Aquaculture Center (SRAC) Publication No. 454Ramírez C, Coronado J, Silva A, Romero J (2018) Cetobacterium is a major component of the microbiome of giant amazonian fish (Arapaima gigas) in Ecuador. Animals 8(11):189. https://doi.org/10.3390/ANI8110189Rana KS, Jahan M, Ferdous Z, Salam M (2018) Production performance of lettuce (Lactuca sativa): aquaponics versus traditional soil. Asian J Med Biol Res 4:149–156. https://doi.org/10.3329/ajmbr.v4i2.38249Article 
+    
+                    Google Scholar 
+                Randall DJ, Tsui TKN (2002) Ammonia toxicity in fish. Mar Pollut Bull 45:17–23. https://doi.org/10.1016/S0025-326X(02)00227-8Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Rivas-García T, González-Estrada RR, Chiquito-Contreras RG, Reyes-Pérez JJ, González-Salas U, Hernández-Montiel LG, Murillo-Amador B (2020) Biocontrol of phytopathogens under aquaponics systems. Water 12(7): 2061Rizal A, Dhahiyat Y, Andriani Y, Handaka AA, Sahidin A (2018) The economic and social benefits of an aquaponic system for the integrated production of fish and water plants. IOP Publishing IOP Conf Series: Earth and Environmental Science 137(1):012098. IOP PPublishing. https://doi.org/10.1088/1755-1315/137/1/012098Robaina L, Pirhonen J, Mente E, Sánchez J, Goosen N (2019) Fish diets in aquaponics. Aquaponics Food Production Systems (pp 333–352). Springer, ChamRoosta HR, Mohsenian Y (2012) Effects of foliar spray of different Fe sources on pepper (Capsicum annum L.) plants in aquaponic system. Sci Hortic 146:182–191. https://doi.org/10.1016/J.SCIENTA.2012.08.018Article 
+    CAS 
+    
+                    Google Scholar 
+                Salam M, Asadujjaman M RM (2013) Aquaponics for improving high density fish pond water quality through raft and rack vegetable production. World J Fish Marine Sci 5:251–256. https://doi.org/10.5829/idosi.wjfms.2013.05.03.7274Sallenave R (2016) Important water quality parameters in aquaponics systems. New Mexico State Univ Circular 680:1–8
+                    Google Scholar 
+                Savidov NA, Hutchings E, Rakocy JE (2007) Fish and plant production in a recirculating aquaponic system a new approach to sustainable agriculture in Canada. Acta Horticulturae 742:209–222. https://doi.org/10.17660/ACTAHORTIC.2007.742.28Article 
+    
+                    Google Scholar 
+                Schmautz Z, Graber A, Jaenicke S, Goesmann A, Junge R, Smits TH (2017) Microbial diversity in different compartments of an aquaponics system. Arch Microbiol 199(4):613–620. https://doi.org/10.1007/S00203-016-1334-1Schmautz Z, Espinal CA, Bohny AM et al (2021a) Environmental parameters and microbial community profiles as indication towards microbial activities and diversity in aquaponic system compartments. BMC Microbiol 21:1–11. https://doi.org/10.1186/S12866-020-02075-0/FIGURES/4Article 
+    
+                    Google Scholar 
+                Schmautz Z, Espinal CA, Smits THM et al (2021b) Nitrogen transformations across compartments of an aquaponic system. Aquacult Eng 92:102145. https://doi.org/10.1016/J.AQUAENG.2021.102145Article 
+    
+                    Google Scholar 
+                Setiadi E, Widyastuti YR, Prihadi TH (2018) Water quality, survival, and growth of red tilapia (oreochromis niloticus) cultured in aquaponics system. E3S Web of Conferences (Vol. 47, p 02006). EDP Sciences. https://doi.org/10.1051/e3sconf/20184702006Setiawan D, Prayogo, Rahardja BS (2021) Utilization of Nitrosomonas sp and Nitrobacter sp probiotic towards nitrite and nitrate level in nile tilapia (Oreochromis niloticus) using aquaponic system. IOP Conf Series Earth Environ Sci 718:012098. https://doi.org/10.1088/1755-1315/718/1/012098Shafeena T (2016) Smart aquaponics system: challenges and opportunities. European J Adv Eng Technol 3:52–55
+                    Google Scholar 
+                Shamshiri RR, Jones JW, Thorp KR et al (2018) Review of optimum temperature, humidity, and vapour pressure deficit for microclimate evaluation and control in greenhouse cultivation of tomato: A review. Int Agrophys 32:287–302. https://doi.org/10.1515/INTAG-2017-0005Article 
+    
+                    Google Scholar 
+                Sharma PK, Kumar JSS, Anand S (2018) Aquaponics: A boon for income generation in water deficient areas of India like Rajasthan. Int J Fisheries Aquatic Stud 6:170–173Shete AP, Verma AK, Tandel RS, Prakash C, Tiwari VK, Hussain T (2013) Optimization of water circulation period for the culture of goldfish with spinach in aquaponic system. J Agric Sci 5(4):26. https://doi.org/10.5539/jas.v5n4p26Shete A, Verma A, Chandra P, Chandrakant M (2015) A comparative study on fish to plant component ratio in recirculating aquaponic system with common carp and mint. J Environ Bio-Sci 29:323–329
+                    Google Scholar 
+                Shiau S-Y, Hsieh J-F (2001) Quantifying the dietary potassium requirement of juvenile hybrid tilapia (Oreochromis niloticus x O. aureus). Br J Nutr 85:213–218. https://doi.org/10.1079/BJN2000245Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Shukla K, Mishra R, Sarkar P (2021) Understanding soilless engineered soil as a sustainable growing material for food production in a green roof. Mater Today: Proceedings 43:3054–3060. https://doi.org/10.1016/J.MATPR.2021.01.397Article 
+    CAS 
+    
+                    Google Scholar 
+                Singh AK, Singh S, Gangwar SP et al (2015) Effect of weather conditions on growth, yield and quality of Menthol mint (Mentha arvensis L.) cultivars transplanted in different years on different dates under sub-tropical climate of North India. Int J Agronomy Agricult Res (IJAAR) 6:82–88
+                    Google Scholar 
+                Singh J, Narayan A, Rafique MI, Sarma K, Kumar T, SK A, Bharti V (2021) Aquaponics: Toward a Sustainable Multi-trophic Production of Fish and Vegetables. Food Sci Rep 2582–5437Sirakov I, Lutz M, Graber A et al (2016) Potential for combined biocontrol activity against fungal fish and plant pathogens by bacterial isolates from a model aquaponic system. Water 8:15. https://doi.org/10.3390/W8110518Article 
+    
+                    Google Scholar 
+                Sirakov I, Velichkova K, Stoyanova S et al (2018) Effect of synbiotic dietary supplementation on growth, physiological and immunological parameters in common carp (Cyprinus carpio L.) fingerlings and on yield and physiological parameters in lettuce (Lactuca sativa L.), cultivated in mesocosmos aquaponic system. Bulgarian J Agr Sci 24:140–149
+                    Google Scholar 
+                Sirakov I, Velichkova K, Slavcheva-Sirakova D (2020) The proviotic ® supplemented diet on growth performance, biochemical blood parameters and meat quality of common carp (cyprinus carpio L.) and growth of lettuce (lactuca sativa) cultivated in aquaponics. J Hyg Eng DesSomerville C, Cohan M, Pantanella E, et al (2014) Producción de alimentos enacuaponía a pequeña escalaStouvenakers G, Dapprich P, Massart S, Jijakli MH (2019) Plant pathogens and control strategies in aquaponics. Aquaponics Food Production Systems 353–378. https://doi.org/10.1007/978-3-030-15943-6_14Su MH, Azwar E, Yang YF et al (2020) Simultaneous removal of toxic ammonia and lettuce cultivation in aquaponic system using microwave pyrolysis biochar. J Hazard Mater 396:122610. https://doi.org/10.1016/J.JHAZMAT.2020.122610Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Suárez-Cáceres GP, Lobillo-Eguíbar J, Fernández-Cabanás VM et al (2021a) Polyculture production of vegetables and red hybrid tilapia for self-consumption by means of micro-scale aquaponic systems. Aquacult Eng 95:102181. https://doi.org/10.1016/J.AQUAENG.2021.102181Article 
+    
+                    Google Scholar 
+                Suárez-Cáceres GP, Pérez-Urrestarazu L, Avilés M, Borrero C, Eguíbar JRL, Fernández-Cabanás VM (2021) Susceptibility to water-borne plant diseases of hydroponic vs. aquaponics systems. Aquaculture 544:737093. https://doi.org/10.1016/j.aquaculture.2021.737093Suhl J, Dannehl D, Zechmeister L et al (2018) Prospects and challenges of double recirculating aquaponic systems (DRAPS) for intensive plant production. Acta Horticulturae 1227:449–456. https://doi.org/10.17660/ACTAHORTIC.2018.1227.56Article 
+    
+                    Google Scholar 
+                Suhl J, Baganz D, Kloas W et al (2019) The potential of double recirculating aquaponic systems for intensive tomato production. Acta Horticulturae 1242:679–685. https://doi.org/10.17660/ActaHortic.2019.1242.100Article 
+    
+                    Google Scholar 
+                Surnar SR, Sharma OP, Saini VP (2015) Aquaponics: innovative farming. Int J Fish Aquat Stud 2(4):261–263Swain S, Sawant PB, Chadha NK et al (2020) Significance of water pH and hardness on fish biological processes: a review. Int J Chem Studies 830:830–837. https://doi.org/10.22271/chemi.2020.v8.i4e.9710Article 
+    CAS 
+    
+                    Google Scholar 
+                Tabatabai MA (1998) Handbook of reference methods for plant analysis. Crop Sci 38(6):1710–1711Terpstra AHM (2015) The composition and production of fish feeds. Universitate Vadensi: Orando, The NetherlandsThomas M, Pasquet A, Aubin J et al (2021) When more is more: taking advantage of species diversity to move towards sustainable aquaculture. Biol Rev 96:767–784. https://doi.org/10.1111/BRV.12677Article 
+    PubMed 
+    
+                    Google Scholar 
+                Thomas M, Amoussou N, El Manfaloti M et al (2022) All species matter: comprehensive analysis of polyculture consequences on pikeperch (Sander lucioperca), sterlet (Acipenser ruthenus) and tench (Tinca tinca) in recirculated aquaculture system. Aquaculture 559:738438. https://doi.org/10.1016/J.AQUACULTURE.2022.738438Article 
+    CAS 
+    
+                    Google Scholar 
+                Thorarinsdottir RI, Kledal PR, Skar SLG, Sustaeta F, Ragnarsdóttir KV, Mankasingh U, ... Shultz C (2015) Aquaponics guidelinesTokunaga K, Tamaru C, Ako H, Leung P (2015) Economics of small-scale commercial aquaponics in Hawai’i. J World Aquaculture Soc 46:20–32. https://doi.org/10.1111/JWAS.12173Article 
+    
+                    Google Scholar 
+                Tolentino LK, Lapuz KT, Corvera RJ, De Guzman A, Española VJ, Gambota C, Gungon A (2017) Aquadroid: an app for aquaponics control and monitoring. In 6th International Conference on Civil Engineering (6th ICCE 2017), pp 1–8Tolentino LKS, Fernandez EO, Jorda RL et al (2019) Development of an IoT-based aquaponics monitoring and correction system with temperature-controlled greenhouse. Proceedings - 2019 International SoC Design Conference. ISOCC 2019:261–262. https://doi.org/10.1109/ISOCC47750.2019.9027722Article 
+    
+                    Google Scholar 
+                Treadwell D, Taber S, Tyson R, Simonne E (2010) This document is HS1163, one of a series of the Horticultural Sciences Department, Florida Cooperative Extension Service, Institute of Food and Agricultural Sciences. University of Florida, Original publication date
+                    Google Scholar 
+                Turnšek M, Morgenstern R, Schröter I, Mergenthaler M, Hüttel S, Leyer M (2019) Commercial aquaponics: a long road ahead. Aquaponics Food Production Systems 18:453–485. https://doi.org/10.1007/978-3-030-15943-6_18Tyson RV, Simonne EH, White JM, Lamb EM (2004) Reconciling water quality parameters impacting nitrification in aquaponics: the pH levels. Proc Florida State Horticult Soc 117:79–83
+                    Google Scholar 
+                Tyson RV, Simonne EH, Davis M et al (2007) Effect of nutrient solution, nitrate-nitrogen concentration, and pH on nitrification rate in perlite medium. J Plant Nutr 30:901–913. https://doi.org/10.1080/15226510701375101Article 
+    CAS 
+    
+                    Google Scholar 
+                Tyson RV, Treadwel DD, Simonne EH (2011) Opportunities and challenges to sustainability in aquaponic systems. HortTechnology 21:6–13. https://doi.org/10.21273/HORTTECH.21.1.6Article 
+    CAS 
+    
+                    Google Scholar 
+                Valdez-Sandoval C, Guerra-Centeno D, Lepe-López M, Díaz-Rodríguez M, Pineda-Alvizuris L (2020) Survival and productivity of culinary herb species in a nutrient film technique-type aquaponic system with nile tilapia. World 10(4):578–586. https://doi.org/10.29252/scil.2020.wvj69Valiente FL, Garcia RG, Domingo EJA, Estante SMT, Ochaves EJL, Villanueva JCC, Balbin JR (2019) Internet of things (IOT)-based mobile application for monitoring of automated aquaponics system. 2018 IEEE 10th International Conference on Humanoid, Nanotechnology, Information Technology, Communication and Control, Environment and Management, HNICEM 2018 1–6. https://doi.org/10.1109/HNICEM.2018.8666439Vasconcelos MW, Grusak MA (2013) Morpho-physiological parameters affecting iron deficiency chlorosis in soybean (Glycine max L). Plant and Soil 1(374):161–172. https://doi.org/10.1007/S11104-013-1842-6Article 
+    
+                    Google Scholar 
+                Vermeulen T, Kamstra A (n.d) The need for systems design for robust aquaponic systems in the urban environment. In International Symposium on Soilless Cultivation 1004, pp 71–77Villarroel M, Alvariño JMR, Duran JM (2011) Aquaponica: Integrando la tasa de alimentación de peces y la producción de iones residuals para la hidroponía de fresas. Span J Agric Res 9:537–545. https://doi.org/10.5424/sjar/20110902-181-10Article 
+    
+                    Google Scholar 
+                Vinh DC, Mubareka S, Fatoye B et al (2006) Vibrio vulnificus septicemia after handling Tilapia species fish: a Canadian case report and review. Canadian J Infectious Dis Med Microbiol 17:129. https://doi.org/10.1155/2006/164681Article 
+    
+                    Google Scholar 
+                Wahyuningsih S, Effendi H, Wardiatno Y (2015) Nitrogen removal of aquaculture wastewater in aquaponic recirculation system. Aquacult Aquarium Conserv Legis 8(4):491–499Walters KJ, Currey CJ (2019) Growth and development of basil species in response to temperature. HortScience 54:1915–1920. https://doi.org/10.21273/HORTSCI12976-18Article 
+    CAS 
+    
+                    Google Scholar 
+                Wang A, Zhang Z, Ding Q et al (2021) Intestinal Cetobacterium and acetate modify glucose homeostasis via parasympathetic activation in zebrafish. Gut Microbes 13:1–15. https://doi.org/10.1080/19490976.2021.1900996/SUPPL_FILE/KGMI_A_1900996_SM6815.DOCXArticle 
+    PubMed 
+    
+                    Google Scholar 
+                Wongkiew S, Hu Z, Chandran K et al (2017a) Nitrogen transformations in aquaponic systems: a review. Aquacult Eng 76:9–19. https://doi.org/10.1016/j.aquaeng.2017.01.004Article 
+    
+                    Google Scholar 
+                Wongkiew S, Popp BN, Kim HJ, Khanal SK (2017b) Fate of nitrogen in floating-raft aquaponic systems using natural abundance nitrogen isotopic compositions. Int Biodeterior Biodegradation 125:24–32. https://doi.org/10.1016/J.IBIOD.2017.08.006Article 
+    CAS 
+    
+                    Google Scholar 
+                Wongkiew S, Park M-R, Chandran K, Khanal SK (2018) Aquaponic systems for sustainable resource recovery: linking nitrogen transformations to microbial communities. Environ Sci Technol 52:12728–12739. https://doi.org/10.1021/ACS.EST.8B04177Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Wurts WA, Durborow RM (1992) Interactions of pH, carbon dioxide, alkalinity and hardness in fish ponds. Southern Regional Aquaculture Center publication no. 464. Liming Fishponds 3. In Auburn University For.Yanes AR, Martinez P, Ahmad R (2020) Towards automated aquaponics: a review on monitoring, IoT, and smart systems. J Clean Prod 263:121571. https://doi.org/10.1016/J.JCLEPRO.2020.121571Article 
+    
+                    Google Scholar 
+                Yang L, Chen F, Xiao Y, Li H, Li J, Leng L, ... Zhou W (2019) Microbial community-assisted water quality control and nutrients recovery: emerging technologies for the sustainable development of aquaponics. J Chem Technol Biotechnol 94(8):2405–2411.
+https://doi.org/10.1002/JCTB.6087Yavuzcan H, Bekcan S (2019) Interactions between economy and fish welfare in aquaponics systems interactions between economy and fish welfare in aquaponics systems. Mediterranean Fisheries and Aquaculture Research 2(1):27–38Yep B, Zheng Y (2019) Aquaponic trends and challenges – a review. J Clean Prod 228:1586–1599. https://doi.org/10.1016/J.JCLEPRO.2019.04.290Article 
+    CAS 
+    
+                    Google Scholar 
+                Yildiz HY, Robaina L, Pirhonen J et al (2017) Fish welfare in aquaponic systems: its relation to water quality with an emphasis on feed and faeces-a review. Water (switzerland) 9:1–17. https://doi.org/10.3390/w9010013Article 
+    
+                    Google Scholar 
+                Yildiz HY, Radosavljevic V, Parisi G, Cvetkovikj A (2019) Insight into risks in aquatic animal health in aquaponics. Aquaponics Food Production Systems 435–452. https://doi.org/10.1007/978-3-030-15943-6_17Yogev U, Barnes A, Gross A (2016) Nutrients and energy balance analysis for a conceptual model of a three loops off grid, aquaponics. Water 8(12):589.
+https://doi.org/10.3390/w8120589Yousefi M, Vatnikov YA, Kulikov EV et al (2020) The protective effects of dietary garlic on common carp (Cyprinus carpio) exposed to ambient ammonia toxicity. Aquaculture 526:735400. https://doi.org/10.1016/J.AQUACULTURE.2020.735400Article 
+    CAS 
+    
+                    Google Scholar 
+                Zappernick N, Nedunuri KV, Islam KR et al (2022) Techno-economic analysis of a recirculating tilapia-lettuce aquaponics system. J Clean Prod 365:132753. https://doi.org/10.1016/J.JCLEPRO.2022.132753Article 
+    CAS 
+    
+                    Google Scholar 
+                Zhang H, Gao Y, Shi H et al (2020) Recovery of nutrients from fish sludge in an aquaponic system using biological aerated filters with ceramsite plus lignocellulosic material media. J Clean Prod 258:120886. https://doi.org/10.1016/J.JCLEPRO.2020.120886Article 
+    CAS 
+    
+                    Google Scholar 
+                Zou Y, Hu Z, Zhang J et al (2016) Effects of pH on nitrogen transformations in media-based aquaponics. Biores Technol 210:81–87. https://doi.org/10.1016/J.BIORTECH.2015.12.079Article 
+    CAS 
+    
+                    Google Scholar 
+                Download referencesAcknowledgementsThe authors are grateful to the management of the Vellore Institute of Technology for providing the necessary support to write this article. The authors acknowledge Dr. Sudhakaran R of Vellore Institute of Technology–aquaculture laboratory for his guidance in writing this review article.Author informationAuthors and AffiliationsSchool of Bio Sciences and Technology (SBST), Vellore Institute of Technology, Vellore-632014, Tamilnadu, IndiaNaveen Arakkal ThaiparambilVIT School of Agricultural Innovations and Advanced Learning (VAIAL), Vellore Institute of Technology, Vellore-632014, Tamilnadu, IndiaNaveen Arakkal Thaiparambil & Vidya RadhakrishnanAuthorsNaveen Arakkal ThaiparambilView author publicationsYou can also search for this author in
+                        PubMed Google ScholarVidya RadhakrishnanView author publicationsYou can also search for this author in
+                        PubMed Google ScholarContributionsA T Naveen wrote the manuscript under the direction of R Vidya.Corresponding authorCorrespondence to
+                Vidya Radhakrishnan.Ethics declarations
+Competing interests
+The authors declare no competing interests.
+Ethics approval
+Not applicable.
+Conflict of interest
+The authors declare no competing interests.
+Additional informationPublisher's noteSpringer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.Rights and permissionsSpringer Nature or its licensor holds exclusive rights to this article under a publishing agreement  with the author(s) or other rightsholder(s); author self-archiving of the accepted manuscript version of this article is solely governed by the terms of such publishing agreement and applicable law.Reprints and permissionsAbout this articleCite this articleArakkal Thaiparambil, N., Radhakrishnan, V. Challenges in achieving an economically sustainable aquaponic system: a review.
+                    Aquacult Int 30, 3035–3066 (2022). https://doi.org/10.1007/s10499-022-00946-zDownload citationReceived: 13 May 2022Accepted: 24 July 2022Published: 11 August 2022Issue Date: December 2022DOI: https://doi.org/10.1007/s10499-022-00946-zShare this articleAnyone you share the following link with will be able to read this content:Get shareable linkSorry, a shareable link is not currently available for this article.Copy to clipboard
+                            Provided by the Springer Nature SharedIt content-sharing initiative
+                        KeywordsAquaponicsHydroponicsAquacultureBiofiltersMicrobiota
+
+
+
+
+
+
+
+Use our pre-submission checklist
+
+
+Avoid common mistakes on your manuscript.
+
+
+
+
+
+
+
+
+
+
+Associated Content
+
+Part of a collection:
+
+Aquaponics and Biofloc
+
+
+
+
+
+
+
+
+
+
+
+
+Advertisement
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Search
+
+
+
+Search by keyword or author
+
+
+
+
+
+
+Search
+
+
+
+
+
+
+
+Navigation
+
+
+
+                        Find a journal
+                    
+
+
+
+                        Publish with us
+                    
+
+
+
+                        Track your research
+                    
+
+
+
+
+
+
+
+
+Discover content
+
+Journals A-Z
+Books A-Z
+
+
+
+Publish with us
+
+Publish your research
+Open access publishing
+
+
+
+Products and services
+
+Our products
+Librarians
+Societies
+Partners and advertisers
+
+
+
+Our imprints
+
+Springer
+Nature Portfolio
+BMC
+Palgrave Macmillan
+Apress
+
+
+
+
+
+
+
+
+Your privacy choices/Manage cookies
+
+
+Your US state privacy rights
+
+
+Accessibility statement
+
+
+Terms and conditions
+
+
+Privacy policy
+
+
+Help and support
+
+
+
+
+
+117.240.195.179
+
+INDEST AICTE Consortium C/o Indian Institute of Technology (3000188743)  - National Institute of Technology Jalandhar (3000189154)  - Dr. B. R. Ambedkar National Institute of Technology (3901354050)  - Information and Library Network (INFLIBNET) Centre (3994475188)  - INDEST AICTE Consortium Indian Institute of Technology (3000185589) 
+
+
+
+
+© 2024 Springer Nature
+
+
+
+
+
+

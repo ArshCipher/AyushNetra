@@ -1,0 +1,243 @@
+[
+  {
+    "id": "ASHMARI",
+    "name": "Kidney Stone",
+    "sanskrit_name": "Aśmarī",
+    "dosha_involvement": [
+      "kapha",
+      "vata"
+    ],
+    "symptoms": [
+      "flank_pain",
+      "dysuria",
+      "hematuria",
+      "nausea"
+    ],
+    "severity": "moderate",
+    "icd_code": "N20.0",
+    "source": "Charaka Samhita, Chikitsa 26"
+  },
+  {
+    "id": "AMAVATA",
+    "name": "Rheumatoid Arthritis",
+    "sanskrit_name": "Āmavāta",
+    "dosha_involvement": [
+      "vata",
+      "kapha"
+    ],
+    "symptoms": [
+      "joint_pain",
+      "swelling",
+      "stiffness",
+      "fever"
+    ],
+    "severity": "moderate",
+    "icd_code": "M06.9",
+    "source": "Madhava Nidana, Chapter 25"
+  },
+  {
+    "id": "PRAMEHA",
+    "name": "Diabetes",
+    "sanskrit_name": "Prameha",
+    "dosha_involvement": [
+      "kapha",
+      "pitta"
+    ],
+    "symptoms": [
+      "polyuria",
+      "polydipsia",
+      "fatigue",
+      "weight_loss"
+    ],
+    "severity": "high",
+    "icd_code": "E11.9",
+    "source": "Charaka Samhita, Chikitsa 6"
+  },
+  {
+    "id": "PANDU",
+    "name": "Anemia",
+    "sanskrit_name": "Pāṇḍu",
+    "dosha_involvement": [
+      "pitta"
+    ],
+    "symptoms": [
+      "pallor",
+      "fatigue",
+      "weakness",
+      "breathlessness"
+    ],
+    "severity": "moderate",
+    "icd_code": "D50.9",
+    "source": "Charaka Samhita, Chikitsa 16"
+  },
+  {
+    "id": "KAMALA",
+    "name": "Jaundice",
+    "sanskrit_name": "Kāmalā",
+    "dosha_involvement": [
+      "pitta"
+    ],
+    "symptoms": [
+      "yellow_discoloration",
+      "dark_urine",
+      "fatigue"
+    ],
+    "severity": "high",
+    "icd_code": "R17",
+    "source": "Sushruta Samhita"
+  },
+  {
+    "id": "ARSHA",
+    "name": "Hemorrhoids",
+    "sanskrit_name": "Arśa",
+    "dosha_involvement": [
+      "vata",
+      "pitta"
+    ],
+    "symptoms": [
+      "symptom1",
+      "symptom2"
+    ],
+    "severity": "mild",
+    "icd_code": "K64.9",
+    "source": "Classical texts"
+  },
+  {
+    "id": "GRAHANI",
+    "name": "IBS",
+    "sanskrit_name": "Grahaṇī",
+    "dosha_involvement": [
+      "vata"
+    ],
+    "symptoms": [
+      "symptom1",
+      "symptom2"
+    ],
+    "severity": "high",
+    "icd_code": "K58.9",
+    "source": "Classical texts"
+  },
+  {
+    "id": "JWARA",
+    "name": "Fever",
+    "sanskrit_name": "Jvara",
+    "dosha_involvement": [
+      "all"
+    ],
+    "symptoms": [
+      "symptom1",
+      "symptom2"
+    ],
+    "severity": "moderate",
+    "icd_code": "R50.9",
+    "source": "Classical texts"
+  },
+  {
+    "id": "KASA",
+    "name": "Cough",
+    "sanskrit_name": "Kāsa",
+    "dosha_involvement": [
+      "kapha"
+    ],
+    "symptoms": [
+      "symptom1",
+      "symptom2"
+    ],
+    "severity": "mild",
+    "icd_code": "R05",
+    "source": "Classical texts"
+  },
+  {
+    "id": "SHWASA",
+    "name": "Asthma",
+    "sanskrit_name": "Śvāsa",
+    "dosha_involvement": [
+      "kapha",
+      "vata"
+    ],
+    "symptoms": [
+      "symptom1",
+      "symptom2"
+    ],
+    "severity": "mild",
+    "icd_code": "J45.9",
+    "source": "Classical texts"
+  },
+  {
+    "id": "SHOTHA",
+    "name": "Edema",
+    "sanskrit_name": "Śotha",
+    "dosha_involvement": [
+      "kapha"
+    ],
+    "symptoms": [
+      "symptom1",
+      "symptom2"
+    ],
+    "severity": "moderate",
+    "icd_code": "R60.9",
+    "source": "Classical texts"
+  },
+  {
+    "id": "KUSTHA",
+    "name": "Skin Disease",
+    "sanskrit_name": "Kuṣṭha",
+    "dosha_involvement": [
+      "pitta",
+      "kapha"
+    ],
+    "symptoms": [
+      "symptom1",
+      "symptom2"
+    ],
+    "severity": "high",
+    "icd_code": "L30.9",
+    "source": "Classical texts"
+  },
+  {
+    "id": "UDARA",
+    "name": "Ascites",
+    "sanskrit_name": "Udara",
+    "dosha_involvement": [
+      "kapha"
+    ],
+    "symptoms": [
+      "symptom1",
+      "symptom2"
+    ],
+    "severity": "high",
+    "icd_code": "R18",
+    "source": "Classical texts"
+  },
+  {
+    "id": "ATISARA",
+    "name": "Diarrhea",
+    "sanskrit_name": "Atisāra",
+    "dosha_involvement": [
+      "vata",
+      "pitta"
+    ],
+    "symptoms": [
+      "symptom1",
+      "symptom2"
+    ],
+    "severity": "high",
+    "icd_code": "K59.1",
+    "source": "Classical texts"
+  },
+  {
+    "id": "SANDHIVATA",
+    "name": "Osteoarthritis",
+    "sanskrit_name": "Sandhivāta",
+    "dosha_involvement": [
+      "vata"
+    ],
+    "symptoms": [
+      "symptom1",
+      "symptom2"
+    ],
+    "severity": "high",
+    "icd_code": "M19.9",
+    "source": "Classical texts"
+  }
+]

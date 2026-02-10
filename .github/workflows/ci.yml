@@ -1,0 +1,88 @@
+name: CI/CD Pipeline
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main, develop ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ['3.10', '3.11', '3.12']
+
+    steps:
+    - uses: actions/checkout@v3
+    
+    - name: Set up Python ${{ matrix.python-version }}
+      uses: actions/setup-python@v4
+      with:
+        python-version: ${{ matrix.python-version }}
+    
+    - name: Cache dependencies
+      uses: actions/cache@v3
+      with:
+        path: ~/.cache/pip
+        key: ${{ runner.os }}-pip-${{ hashFiles('**/requirements.txt') }}
+        restore-keys: |
+          ${{ runner.os }}-pip-
+    
+    - name: Install dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install -r requirements.txt
+        pip install pytest pytest-cov black isort pylint mypy bandit safety
+    
+    - name: Format check
+      run: |
+        black --check modules/ services/
+        isort --check-only modules/ services/
+    
+    - name: Lint
+      run: |
+        pylint modules/ services/ --disable=all --enable=E,F
+    
+    - name: Type check
+      run: |
+        mypy modules/ --ignore-missing-imports
+      continue-on-error: true
+    
+    - name: Security scan
+      run: |
+        bandit -r modules/ services/ -ll
+        safety check
+      continue-on-error: true
+    
+    - name: Run tests
+      run: |
+        pytest tests/ -v --cov=modules --cov=services --cov-report=xml
+    
+    - name: Upload coverage
+      uses: codecov/codecov-action@v3
+      with:
+        file: ./coverage.xml
+        fail_ci_if_error: false
+
+  build:
+    needs: test
+    runs-on: ubuntu-latest
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    
+    steps:
+    - uses: actions/checkout@v3
+    
+    - name: Set up Docker Buildx
+      uses: docker/setup-buildx-action@v2
+    
+    - name: Build Docker image
+      run: |
+        docker build -f deployment/docker/api/Dockerfile -t ayushnetra-api:latest .
+    
+    - name: Test Docker image
+      run: |
+        docker run -d -p 8000:8000 --name test-api ayushnetra-api:latest
+        sleep 10
+        curl http://localhost:8000/ || exit 1
+        docker stop test-api

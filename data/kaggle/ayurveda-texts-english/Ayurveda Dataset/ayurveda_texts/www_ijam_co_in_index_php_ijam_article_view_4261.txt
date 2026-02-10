@@ -1,0 +1,489 @@
+
+
+
+
+
+
+		In vitro cytotoxicity and apoptosis inducing effect of  Vallarai Kirutham with Rasa Parpam in HeLa Cell Lines 
+							| International Journal of Ayurvedic Medicine
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Skip to main content
+Skip to main navigation menu
+Skip to site footer
+
+
+
+
+Open Menu
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+					About
+				
+
+
+
+										About the Journal
+									
+
+
+
+										Submissions
+									
+
+
+
+										Editorial Team
+									
+
+
+
+										Privacy Statement
+									
+
+
+
+
+
+					Current
+				
+
+
+
+					Archives
+				
+
+
+
+					Register
+				
+
+
+
+					Login
+				
+
+
+
+					Author Guidelines
+				
+
+
+
+					Publication charges
+				
+
+
+
+					Indexing
+				
+
+
+
+					Contact
+				
+
+
+
+
+
+										Search
+									
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				Home
+			
+/
+
+
+
+				Archives
+			
+/
+
+
+
+					Vol. 15 No. 1 (2024): January - March 2024
+				
+/
+
+
+
+									Research Articles
+							
+
+
+
+
+
+		In vitro cytotoxicity and apoptosis inducing effect of  Vallarai Kirutham with Rasa Parpam in HeLa Cell Lines 
+	
+
+
+
+Authors
+
+
+
+								Ilakkiya B Gandhi
+							
+
+
+
+								Meenakshi Sundaram M
+							
+
+
+
+
+
+														DOI:
+						
+
+
+								https://doi.org/10.47552/ijam.v15i1.4261
+							
+
+
+
+
+										Keywords:
+				
+
+											Cervical cancer, 											MTT assay, 											Yoni Putru, 											Anti cancer activity, 											AO/EB dual staining, 											Chemotherapy, 											Vallarai Nei									
+
+
+Abstract
+Cancer is an uncontrolled proliferation of cells that can affect nearby tissues as well as distant organs. Cervical cancer is predicted to be among the four most prevalent cancers in women overall in 2020, with 342,000 mortality and 604,000 new cases. Around 6-29% of all cancers in women in India are caused by cervical cancer. Women who have had several sexual partners, recurrent abortions, or vaginal deliveries—all of which cause repetitive stress to the cervix are more likely to develop cervical cancer. Radiation, chemotherapy, and surgery are being used to treat cancer. All of these treatments come  with  side effects, which can range in severity and have a serious psychological impact on patients. The Siddha system has a number of accessible herbo mineral formulations for treating cervical cancer. According to Siddha literature (Agasthiyar Vaidhya Rathina Churukkam, 360), the treatment of cervical cancer (yoni puttru) is advised for the Siddha medicine Vallarai Kirutham with Rasa parpam. The goal of this research was to find out this formulation's potential anti-cancer properties using MTT assays on HeLa cell lines. These findings of the current study suggest that the MTT technique's lowest reading for cell viability was 1.26±0.009% at a concentration of 100 µl/ml. This was followed by concentrations of 75 µl/ml, 50µl/ml and 25µl/ml which showed 7.91±0.004%, 23.91 ±0.01% and 37.17± 0.01% similarly, 10 µl/ml shows 52.09±0.01%.The matching IC50 value was discovered to be 12.44% and AO/EB dual staining was used to examine apoptotic activity. The outcomes of in-vitro experiments using the HeLa cell line. According to the outcome of in vitro experiments done on the HeLa cell line, the drug had substantial anti-cancer and therapeutic value in the management of cervical tumours .With a variety of time tested medications the Siddha system has shown outcomes that were clinically important for the management  of cervical carcinoma. One of those medications has to undergo additional testing in patients with cervical cancer through clinical research.
+
+
+
+													Author Biographies
+											
+
+
+																			Ilakkiya B Gandhi
+																	
+
+PG Scholar, Department of Kuzhandhai Maruthuvam, National Institute of Siddha, Chennai, Tamilnadu. India.
+
+
+
+
+																			Meenakshi Sundaram M
+																	
+
+Professor and HoD, Department of Kuzhandhai Maruthuvam, National Institute of Siddha, Chennai, Tamilnadu. India.
+
+
+
+
+
+
+
+						Downloads
+					
+
+
+
+
+		
+	pdf
+
+	
+
+
+
+
+
+
+						Published
+					
+
+01-04-2024
+
+
+
+
+
+
+							How to Cite
+						
+
+
+
+Gandhi, I. B., & M, M. S. (2024). In vitro cytotoxicity and apoptosis inducing effect of  Vallarai Kirutham with Rasa Parpam in HeLa Cell Lines . International Journal of Ayurvedic Medicine, 15(1), 117–121. https://doi.org/10.47552/ijam.v15i1.4261
+
+
+
+
+									More Citation Formats
+								
+
+
+
+
+													ACM
+												
+
+
+
+													ACS
+												
+
+
+
+													APA
+												
+
+
+
+													ABNT
+												
+
+
+
+													Chicago
+												
+
+
+
+													Harvard
+												
+
+
+
+													IEEE
+												
+
+
+
+													MLA
+												
+
+
+
+													Turabian
+												
+
+
+
+													Vancouver
+												
+
+
+
+											Download Citation
+										
+
+
+
+
+														Endnote/Zotero/Mendeley (RIS)
+													
+
+
+
+
+														BibTeX
+													
+
+
+
+
+
+
+
+
+
+
+								Issue
+							
+
+
+									Vol. 15 No. 1 (2024): January - March 2024
+								
+
+
+
+
+								Section
+							
+
+								Research Articles
+							
+
+
+
+
+						License
+					
+Copyright (c) 2024 International Journal of Ayurvedic Medicine
+This work is licensed under a Creative Commons Attribution 4.0 International License.
+The author hereby transfers, assigns, or conveys all copyright ownership to the International Journal of Ayurvedic Medicine (IJAM). By this transfer, the article becomes the property of the IJAM and may not be published elsewhere without written permission from the IJAM. 
+This transfer of copyright also implies transfer of rights for printed, electronic, microfilm, and facsimile publication. No royalty or other monetary compensation will be received for transferring the copyright of the article to the IJAM. 
+The IJAM, in turn, grants each author the right to republish the article in any book for which he or she is the author or editor, without paying royalties to the IJAM, subject to the express conditions that (a) the author notify IJAM in advance in writing of this republication and (b) a credit line attributes the original publication to IJAM. 
+http://creativecommons.org/licenses/by/3.0/
+
+
+
+
+
+
+
+
+guidelines
+
+Indexing info 
+
+
+ 
+ 
+Publication frequency: 
+Quarterly
+(March, June, September, December)
+ 
+Publication charges : 
+(After the acceptance of the article)
+Indian Authors: INR 7500
+Others: USD 250
+ 
+
+
+
+
+		Make a Submission
+	
+
+
+			Make a Submission
+		
+
+
+
+Information
+
+
+
+
+						For Readers
+					
+
+
+
+						For Authors
+					
+
+
+
+						For Librarians
+					
+
+
+
+
+
+
+
+
+
+
+ISSN: 0976-5921
+Copyright @ Ayurveda Sahiti Prabha, Hyderabad, Telangana, India: 2010
+
+
+
+
+
+
+

@@ -1,0 +1,1676 @@
+
+
+
+
+
+
+
+
+
+
+Bacillus as an aquaculture friendly microbe | Aquaculture International
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Skip to main content
+
+
+
+Advertisement
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Log in
+
+
+
+
+
+
+
+Menu
+
+
+
+
+                            Find a journal
+                        
+
+                            Publish with us
+                        
+
+                            Track your research
+                        
+
+
+
+
+
+
+Search
+
+
+
+
+
+
+Cart
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Home
+
+
+
+
+
+Aquaculture International
+
+
+
+
+
+Article
+
+
+
+Bacillus as an aquaculture friendly microbe
+
+
+                            Published: 09 January 2021
+
+
+
+
+Volume 29, pages 323–353, (2021)
+                        
+
+Cite this article
+
+
+
+
+
+
+Download PDF
+
+
+
+
+
+
+                                Access provided by Dr. B. R. Ambedkar National Institute of Technology
+
+
+
+
+
+
+
+
+Aquaculture International
+
+
+                                Aims and scope
+                                
+
+
+                                Submit manuscript
+                                
+
+
+
+
+
+
+
+
+
+
+Bacillus as an aquaculture friendly microbe
+                            
+
+
+
+
+Download PDF
+
+
+
+
+
+
+
+
+
+Greeshma James1, Bini C. Das2, Seena Jose3 & …Rejish Kumar V.J 
+            ORCID: orcid.org/0000-0001-7780-614X1,2 Show authors
+
+
+
+
+
+2057 Accesses
+
+
+
+
+30 Citations
+
+
+Explore all metrics 
+
+
+
+
+
+
+
+
+
+
+AbstractBacillus species are Gram-positive, endospore-forming bacteria having a vital role in the sustainable aquaculture production. Bacillus as gut probiotic significantly enhances growth, immune response, and disease resistance in several aquatic cultured organisms. The supplementation of Bacillus as pond probiotics or bioremediator aids to improve water quality by degrading the organic detritus and reducing the nitrogenous waste. Several species of Bacillus also act as quorum-quenching bacteria that can degrade AHL (N-acyl homoserine lactones), which is responsible for the expression of virulence factor mediated by quorum sensing in several aquatic Gram-negative bacterial pathogens. This article reviews the application and mode of action of Bacillus as probiotic, bioremediator, bioaugmenter, and quorum-quenching bacteria in aquaculture. The review, further discusses the modes of delivery of Bacillus, its interaction with other beneficial microbes, and its integration into various aquaculture systems such as recirculating aquaculture system (RAS), biofloc, and aquaponics.
+
+
+
+
+
+Similar content being viewed by others
+
+
+
+
+
+
+Bacillus Probiotics and Bioremediation: An Aquaculture Perspective
+                                        
+
+
+Chapter
+© 2022
+
+
+
+
+
+
+
+
+
+Bacillus spp. in Aquaculture - Mechanisms and Applications: An Update View
+                                        
+
+
+Chapter
+© 2021
+
+
+
+
+
+
+
+
+
+Mechanisms of the Beneficial Effects of Probiotic Bacillus spp. in Aquaculture
+                                        
+
+
+Chapter
+© 2022
+
+
+
+
+
+
+
+
+
+
+Use our pre-submission checklist
+
+
+Avoid common mistakes on your manuscript.
+
+
+
+
+
+
+
+
+IntroductionBacillus, a member of phylum Firmicutes, is a Gram-positive, rod-shaped bacterium. The genus Bacillus, with 266 species, is known for myriads of industrial and agricultural applications. The Bacillus spp. has important applications in agriculture, detergent, textile, food, feed, and pharmaceutical industries, as bacteria as such, or as producers of secondary metabolites, enzymes such as amylase, pullulanases, and β-glucanase (McKeen et al. 1985; Silo-Suh et al. 1994; Wulff et al. 2002; Tendulkar et al. 2007; Shaligram and Singhal 2010; Graumann 2012). Bacillus spp. have been used as good biocontrol agents in plants (Myo et al. 2019; Sansinenea 2019) and as probiotics in animal husbandry (Zani et al. 1988; Mordenti and Martelli 1999; Mazanko et al. 2019; Zhou et al. 2020).Genus Bacillus is the best studied host-associated probiotic, among the wide variety of aquatic animals. The introduction of probiotics in aquaculture started with the advent of sustainable and scientific farming technologies such as recirculating aquaculture systems (RAS), zero water exchange aquaculture production systems (ZEWEAPS), and biofloc technologies (BFT). Rengpipat et al. (2000) reported that the application of Bacillus probiotic increased survival in Penaeus monodon. The addition of B. subtilis and B. megaterium into recirculating-water systems of red-parrot fish helped to reduce total ammonia nitrogen, COD, and mortality rate (Chen and Chen 2001). The application of a commercially available Bacillus probiotic BioPlus2B exhibited enhanced resistance against Yersinia ruckeri in rainbow trout (Raida et al. 2003). The inhibitory effects of Bacillus subtilis BT23 against Vibrio harveyi were reported in shrimp culture systems (Vaseeharan and Ramaswamy 2003). Bacillus sp. supplemented diets enhanced growth, survival rate, and feed conversion ratio in common carp (Cyprinus carpio) (Yanbo and Zirong 2006). Many Bacillus probiotics have been proved experimentally over the years for their abilities to fight against diseases (Balcázar et al. 2006; Kavitha et al. 2018; Ramesh and Souissi 2018; Yi et al. 2018), increase feed utilization and growth (Aly et al. 2008; Zhou et al.2010; Gobi et al. 2016; Goda et al. 2018), improve immunity (Nayak 2010; Abriouel et al. 2011; Buruiană et al. 2014), and reduce stress in various aquaculture species (Shaheen et al. 2014; Abdollahi-Arpanahi et al. 2018; Eissa et al. 2018). It also plays an important role in maintaining the water quality of various aquaculture systems (Camargo and Alonso 2006; Nimrat et al. 2012; Zokaeifar et al. 2014).Among the variety of probiotics applied in aquaculture, Bacillus species have an edge due to their non-pathogenic nature, production of variety antimicrobials and exoenzymes, and their sporulation ability to tide over harsh environment (Verschuere et al. 2000; Vaseeharan and Ramasamy 2003; Zhou et al. 2009). Also, many recent studies proved the quorum-quenching ability of different Bacillus species, which prevents the proliferation and virulence of many aquatic pathogens (Defoirdt et al. 2011; Tinh et al. 2013; Vinoj et al. 2014; Chen et al. 2020). Considering the probiotic potential of Bacillus and Lactobacillus in aquaculture, and based on the plethora of research on this organism, a few recent reviews addressing its possible benefits and applications in aquaculture are available (Buruiană et al. 2014; Kuebutornye et al. 2019; Soltani et al. 2019; Ringo et al. 2020; Van et al. 2020; Nayak 2020). The present review discusses the beneficial properties of Bacillus as probiotic, bioremediator, and bioaugmenter, along with the emerging quorum-quenching application of Bacillus spp. in sustainable aquaculture.Applications in aquacultureConsidering the different modes of action of Bacillus, several species are used in aquaculture to control disease, stimulate immunity, enhance growth, and bioremediate the culture pond (Fig. 1). Various Bacillus species reported as probiotic, their mode of action, delivery, targeted culture species, culture phase, culture system, and commercial availability are listed in Table 1. In addition, a separate list of commercial Bacillus probiotic products available for aquaculture applications is listed in Table 2.Fig. 1Applications and mode of action of Bacillus in aquacultureFull size imageTable 1 Bacillus species reported as probiotic, their mode of action, delivery, targeted culture species, culture phase, culture system, and commercial availabilityFull size tableTable 2 Commercial products containing Bacillus spp.Full size table
+Bacillus as probioticAs per FAO/WHO (2002), probiotics are defined as “live microorganisms which when administered in adequate amounts confer a health benefit on the host.” Verschuere et al. (2000) proposed a customized definition of the term “probiotic” as a live microbial adjunct, which has a beneficial effect on the host by modifying the host-associated or ambient microbial community, by ensuring better use of the feed or by enhancing its nutritional value and response of the host to disease or by improving the quality of the environment. Bacillus spores are extremely resistant to external physical, chemical, and environmental conditions due to their structural organization. It can, therefore, remain in the environment for a long time without losing its viability (Henriques and Moran 2000; Nicholson et al. 2000). Bacillus spp. are generally a treasure trove of many exoenzymes that mostly help in the digestion of organic matter (Moriarty 1998), and they also produce some antimicrobial compounds that suppress the growth of other harmful microbes (Fuller 1991; Duc et al. 2004). Majority of probiotics used in aquaculture are of Bacillus species (Jamal et al. 2019). Several Bacillus species act as immunostimulants by activating immune responses and production of antibodies in fishes and shellfishes (Irianto and Austin 2002a,b, 2003; Kim and Austin 2006; Nayak et al. 2007; Kumar et al. 2008; Kuebutornye et al. 2019). Some Bacillus probiotic also increases the growth of cultivated species (Irianto and Austin 2002a). A recent review by Olmos et al. (2020) explains the beneficial effects of Bacillus subtilis probiotics in shrimp and fish culture. The administration of these probiotics improved feed digestion, better growth, and disease resistance. All these beneficial properties of Bacillus spp. make it an ideal candidate species for aquaculture application by controlling diseases, by strengthening immune responses, and by enhancing the growth rate and water quality (Soltani et al. 2019; Kuebutornye et al. 2019).Disease controlOne of the major hindrances in the successful aquaculture practice is the disease outbreak, which leads to the mortality of the cultured aquatic organisms. Antibiotic use in aquaculture has prevented diseases for a long time but also created issues including the formation of antibiotic residues, generation of antibiotic resistance, and creating an imbalance in the gastrointestinal microbiome of the aquatic species (Scotts 1993; Lunden et al. 1998; Nakano 2007). Also, the consumers are now demanding organic products, devoid of additives such as antibiotics and other harmful compounds. Hence, the practice of probiotic use is a feasible option in aquaculture to inhibit pathogenic microorganisms and to control diseases. Many studies proved that the intake of adequate doses of B. subtilis activates normal microflora in aquatic organisms after the use of antibiotics or after a critical disease (Green et al. 1999; Gatesoupe 1999; Balcázar et al. 2006; Merrifield et al. 2010). Several reports are available on different Bacillus species harboring various antimicrobial substances (Von Dohren 1995; Abriouel et al. 2011; Dimitroglou et al. 2011; Mukherjee et al. 2017; Nandi et al. 2017a,b; Ghosh et al. 2017). A broad range of antibacterial substances were reported from Bacillus NM12 isolated from the intestine of Japanese coastal fish (Anaora tentaculata) (Sugita et al. 1998). Experiments showed that probiotic application of Bacillus sp. markedly enhanced shrimp survival with a noticeable increase of Bacillus in the gut microbiome (Rengpipat et al. 1998). Bacillus subtilis UTM 126 exhibited antimicrobial activity against vibriosis in Litopenaeus vannamei juveniles (Balcázar and Rojas 2007), and another strain, B. subtilis AB1, resisted virulent Aeromonas sp. in rainbow trout (Fyzul et al. 2007); Bacillus S11 protected Penaeus monodon against Vibrio harveyi by stimulating cellular and humoral immune defenses (Rengpipat et al. 1998); and Bacillus cereus helped to control Vibrio concentration in Farfantepenaeus brasiliensis (Moreira et al. 2011). The application of multi-species Bacillus in Scylla hatchery substantially reduced the pathogenic vibrios and increased the survival rates of S. paramamamosa larvae (Talib et al. 2016). Recently in L. vannamei (Pacific white shrimp), the supplementation of Bacillus coagulans ATCC 7050 resulted in an increase in immune and antioxidant parameters and disease resistance against V. parahaemolyticus, and a decrease in several opportunistic pathogens (Amoah et al. 2019). Similarly, rohu when supplemented with B. amyloliquefaciens displayed disease resistance against pathogenic Aeromonas hydrophila and improved liver functions (Nandi et al. 2017c). Kavitha et al. (2018) also demonstrated the use of Bacillus amyloliquefaciens as a promising probiotic to control A. hydrophila in L. calbasu. The Bacillus spp., closely related to B. licheniformis, isolated from shrimp culture pond was used to protect fish against pathogenic Vibrio species (Peng et al. 2019). The application of B. licheniformis and B. amyloliquefaciens mix, as a probiotic in common snook larvae, improved the survival and transport stress resistance (Tarnecki et al. 2019). B. aryabhattai TBRC8450, isolated from the shrimp farm sediment, exhibited resistance to vibriosis and enhanced the immune response in L. vannamei (Tepaamorndech et al. 2019).Strengthening immune responseProbiotics frequently interact with immune cells like neutrophils, macrophages, monocytes, and natural killer cells (NK) to induce and enhance innate immune responses (Irianto and Austin 2002b; Kumar et al. 2008). Many reports state that Bacillus can improve the mucosal immunity of fish (Sheikhzadeh et al. 2012; Das et al. 2013; Sangma and Kamilya 2015). The administration of B. subtilis C-3102 in tilapia has improved the intestinal microbiome and has led to an upward cell cytokine regulation and downward HSP70 regulation (He et al. 2013). Dietary administration of B. subtilis has improved the innate immunity response and reduced the stocking density stress in Nile tilapia (Telli et al. 2014). Abarike et al. (2018) noticed that supplementation of Bacillus sp. (B. subtilis and B. licheniformis) along with traditional Chinese medicine enhanced the immunity and disease resistance in Nile tilapia. Similarly, dietary administration of B. subtilis KADR1 improved the immune responses and disease resistance against Aeromonas hydrophila in Labeo rohita (Ramesh and Souissi 2018). Bacillus aerius strain B81e isolated from the intestine of healthy catfish imparted immune stimulation and disease resistance against multiple pathogens in Pangasius bocourti (Meidong et al. 2018). This strain produced a bacteriocin-like substance, which displayed antibacterial activity against pathogenic A. hydrophila and Streptococcus agalactiae. Its dietary administration increased serum lysozyme activity, alternative complement pathway activity, bactericidal activity, phagocytosis, and respiratory burst in P. bocourti. The multispecies probiotic with equal proportion of B. methylotrophicus and B. licheniformis showed significant enhancement of immunity and disease resistance in Labeo rohita (Mukherjee et al. 2019). The synergistic effects of dietary Bacillus sp. SJ-10 plus β-glucooligosaccharides were noticed on the growth performance, innate immunity, and streptococcosis resistance in olive flounder (Paralichthys olivaceus) (Hasan et al. 2018). In shrimp, Bacillus surface antigens or their metabolites act as shrimp immunogens by inducing the phagocytic activity of polymorphonuclear leukocytes (Itami et al. 1998). A probiotic Bacillus strain with accumulated poly-beta-hydroxybutyrate (PHB) has stimulated the innate immune response of P. monodon post larvae (Laranja et al. 2017). Administration of B. subtilis E20, isolated from the fermented soybean, enhanced the immunity and disease resistance against V. alginolyticus and V. vulnificus in L. vannamei (Tseng et al. 2009). Recently, Chien et al. (2020) have demonstrated that probiotic B. subtilis E20 altered the immunity of white shrimp via glutamine metabolism and hexosamine biosynthetic pathway. Thy et al. (2017) reported that striped catfish (Pangasianodon hypophthalmus) exhibited resistance to the pathogen Edwardsiella ictaluri after administering a combination of probiotics B. amyloliquefaciens and B. pumilus (at 5 × 108 CFU g−1 feed for 90 days). The study recorded higher phagocytic activity, respiratory bursts, and lysozyme activity in the test, than in the control.Growth promoterThe application of probiotics in aquaculture increases the growth of cultivated species (Irianto and Austin 2002a; Mukherjee et al. 2019), as they increase appetite or improve digestibility by the production of exoenzymes such as proteases, amylases, and lipases or improve absorption by altering intestinal morphology (Reda and Selim 2015). Also, probiotic Bacilli compete with the pathogens for attachment to intestinal mucosa, thus improving the health of host species (Soltani et al. 2018). Besides, they produce nutrients such as amino acids, vitamin K, and vitamin B12, which improve the growth of fishes (Sun et al. 2012; Liu et al. 2012). Studies reported the effectiveness of different Bacillus sps. such as B. subtilis, B. licheniformis, B. cereus, B. amyloliquefaciens, B. pumilus, and B. velezensis on growth promotion (Cha et al. 2013; Ghosh et al. 2019, Olmos et al. 2020). The food supplementation in ornamental fish such as sword tail (Xiphophorus helleri, X. maculatus) and guppy (Poecilia reticulata, P. sphenops), with Bacillus subtilis and Streptomyces, significantly increased their growth and survival after 90 and 50 days of administration, respectively (Ghosh et al. 2008a; Dharmaraj and Dhevendaran 2010). The administration of the spores of three Bacillus species (B. subtilis, B. licheniformis, and B. cereus) during larval development has improved the activity of digestive alkaline and acid proteases and growth in Sparus aurata, the gilthead sea bream (Arig et al. 2013). Dietary administration of B. subtilis E 20 to grouper Epinephelus coioides at 104 to 108 cfu g−1 for 28 days increased the weight, feeding efficiency, and survival rate (when challenged with Streptococcus sp.), and enhanced the immune parameters such as phagocytic activity, respiratory bursts, and SOD levels in the test than in the control (Liu et al. 2012). Growth enhancement was also observed in olive flounder, when supplemented with B. subtilis at a level of approximately 0.5% through the feed (Cha et al. 2013). Similarly, the probiont Bacillus sp. SJ-10, isolated from traditional Korean seafood, also improved growth in olive flounder (Paralichthys olivaceus) (Lee et al. 2019). In Nile tilapia, Oreochromis niloticus, Reda and Selim (2015) reported an increase in weight, specific growth rate (SGR), and feed conversion ratio (FCR), after a period of 30-day feeding with B. amyloliquefaciens (106 cfu g−1). This also increased the number of mucus secreting goblet cells and intra epithelial lymphocytes, and the height of villi cells of the intestine. Dietary supplementation of a mixture of B. amyloliquefaciens and B. pumilus at 5 × 108 CFU g−1 feed, for 90 days in striped catfish, improved weight but did not affect SGR and FCR (Thy et al. 2017). In a feeding experiment on Ictalurus punctatus (channel catfish), Thurlow et al. (2019) found that the administration of feed with strains of B. velezensis (4 × 107 CFU g−1 of feed for 10 weeks) gave better growth. Meidong et al. (2018) demonstrated that the administration of Bacillus aerius strain B81e (107 CFU g−1 feed for 60 days) in P. bocourti significantly improved weight gain, specific growth rate, and feed utilization efficiency, along with the increased production of digestive enzymes, protease, and lipase. Recently, Adorian et al. (2019) evaluated different doses of two species of Bacillus (B. licheniformis and B. subtilis) on growth parameters, chemical composition, liver activity, and digestive enzymes of Asian sea bass and found that a dietary supplementation of 1 × 106 CFU g−1 of Bacillus delivered the best result.Similar to that in fishes, Bacillus probionts positively influenced the digestion of food, absorption of nutrients, and growth in shellfishes. Rearing of Macrobrachium rosenbergii larvae with Artemia salina nauplii and B. subtilis (108 cells ml−1) for 40 days, yielded more growth, survival rate, and metamorphosis than artemia without B. subtillis supplementation (Keysami et al. 2007). The growth performance and body composition of L. vannamei significantly improved, when fed with B. coagulans at 1 × 108 CFU g−1 feed for 56 days (Amoah et al. 2019). The total microbial analysis of the stool DNA by 16Sr RNA gene sequencing proved that probiotic supplementation altered the gut microflora by decreasing the abundance of species such as Muricauda, Kangiella, and Shewanella and certain opportunistic pathogens, and by increasing the abundance of a beneficial bacteria, Pseudoalteromonas. This also led to beneficial morphological changes in the intestine such as increase in villus height and width, which augmented nutrient absorption, and increase in muscle thickness. Litopenaeus vannamei fed with the probiotic diet containing B. subtilis E20 also exhibited better growth as a result of improved nutrient digestibility and absorption (Tsai et al. 2019). Chien et al. (2020) studied the mechanism of action by which B. subtilis E20 improves the immunity of shrimp. After metabolite analysis of the hepatopancreas, they found that creatinine and glutamine increased in the hepatopancreas of the probiotic administered L. vannamei. Transcriptome analysis proved upregulation of four genes involved in hexosamine biosynthesis pathway and protein O-glycosylation. Hence, they concluded that the probiotic enhances shrimp immunity by glutamine metabolism and hexosamine biosynthesis pathway. A recent study by Wang et al. (2019a) explained the effects of dietary administration of a probiotic containing Bacillus velezensis V4 CGMCC 10149 and Rhodotorula mucilaginosa CGMCC 1013 on juvenile Atlantic salmon cultivated in a recirculating aquaculture system. Feed supplementation with this probiotic leads to significant changes in growth performance, feed utilization, antioxidant capability, and disease resistance.
+Bacillus as bioremediatorThe water quality is badly affected by the accumulation of rotted uneaten feed, excreta, and organic residues in the water. In particular, rapid buildup of nitrogen compounds such as ammonia and nitrite is harmful to fish and other aquatic organisms even at low levels (Crab et al. 2007; Mohapatra et al. 2012). The role of Bacillus-based bioremediators in reducing aquaculture wastes has gained extensive consideration (Thomas et al. 1992; Xie et al. 2013; Divya et al. 2015; Kumar et al. 2016). The spore formation capabilities and high stability of Bacillus species make it an ideal candidate for bioremediation and, hence, it is widely used as a commercial biological agent for improving water quality and eliminating nitrogen in aquaculture (Hong et al. 2005; Qiao et al. 2020). Bacillus is also used to break down the organic detritus, along with Lactobacillus. These bacteria produce multiple types of enzymes that lead to the breakdown of macromolecules such as proteins and starch, and these are then used as energy sources by the microorganisms (Haung 2003). The protease, amylase, and cellulase activities of B. thuringiensis, B. lentus, and B. sphaericus, isolated from the pond sediments, resulted in the bioremediation of aquaculture-derived organic wastes (Artha et al. 2019). B. subtilis application in pond culture of catfish, Clarias gariepinus, reduced total organic matter level (Anggraini et al. 2019). The main reason for poor water quality is the accumulation of nitrogen compounds in aquatic systems, which often lead to fish and shrimp toxicity. Some works have reported that B. subtillis (Meng et al. 2009; Chen and Hu 2011), B. lichenformis (Meng et al. 2009), B. cereus (Lalloo et al. 2007), and B. amyloliquefaciens (Xie et al. . 2013) displayed strong capability to remove nitrite and to improve water quality. The studies on Bacillus spp. showed that they always use nitrate and nitrite as a substitute source of electron and nitrogen (Nakano et al. 1998; Hoffmann et al. 1998). The probiotic Bacillus velezensis AP193 controlled aquaculture pond eutrophication by lowering total phosphorous, total nitrogen, and nitrate in water, when applied as a feed amendment to channel catfish (Ictalurus punctatus). Airong et al. (2005) isolated a Bacillus strain from the fish pond that exhibited effective denitrification under aerobic as well as anaerobic conditions. The immobilization of a highly efficient aerobic denitrifier Bacillus megaterium S379 enhanced the aerobic denitrification in aquatic ponds. These immobilized cells also exhibited potential to remove contaminants from aquaculture wastewater (Gao et al. 2018). The dietary Bacillus cereus isolated from the gut of Carassius auratus gibelio alleviated hematological disturbances and immunosuppression induced by cadmium toxicity in C. auratus (Wang et al. 2019b). As a strategy for the reuse of wastewater from prawn culture, B. subtilis was used as a bioremediator and the experiment demonstrated that the assimilation of bacteria was a significant and powerful mechanism for removing total nitrogen ammonia (TAN) and dissolved organic matter (DOM). This reuse of Bacillus recycled wastewater with the addition of microbials and nutrients was useful in reducing cost of production and pollution of the inland hatchery and prawn nursery (Liu and Han 2004).
+Bacillus as bioaugmenterBioaugmentation is grounded on the concept that the addition of specific microbes at the contaminant site will speed up the process of degradation. Usually, the isolates are selected from nature itself using various enrichment techniques and then grown in mass laboratory cultures. Bioaugmentation is most frequently used to remediate soils contaminated with recalcitrant chemicals such as crude oil, petroleum products, or pesticides (Vogel and Walter 2001; Wagner-Dobler 2003; Thompson et al. 2005). It is also used in wastewater treatment (Van Limbergen et al. 1998) and in lake and pond management (Boyd et al. 1984; Chiayvareesajja and Boyd 1993; Quieroz and Boyd 1998; Duvall and Anderson 2001; Duvall et al. 2001). This nature-friendly technique is also used in aquaculture for improving the production, by maintaining good water quality, reducing algal growth, and degrading the pond debris. Experiment by Ghosh et al. (2008b) demonstrated that bioaugmentation of the rearing water of live-bearing ornamental fishes (Poecilia reticulata, Poecilia sphenops, Xiphophorus helleri, and Xiphophorus maculatus), with B. subtilis, displayed better survival and a quicker growth rate. Furthermore, it reduced the concentrations of dissolved organic matter, total ammonium nitrogen, motile aeromonads, and total coliforms. Recent study by John et al. (2020) reported the bioremediation potential of a consortium of three bacteria Bacillus cereus, Bacillus amyloliquefaciens, and Pseudomonas stutzeri. Bioaugmentation with this consortium helped to maintain ammonia and nitrite below the toxic levels in Oreochromis mossambicus culture tanks. Bioaugmentation with another consortium consisting of B. subtilis, B. licheniformis, and B. polymyxa in juvenile tilapia culture system reduced the organic matter, BOD, organic carbon, and chlorophyll-a without any damage to the fishes (Lopes et al. 2011). Panigrahi et al. (2020) reported that bioaugmentation of Bacillus spp. in biofloc has improved the growth, survival, and immunity in Penaeus indicus.
+Bacillus as quorum-quenching bacteriaQuorum-quenching (QQ) bacteria degrades the N-acyl homoserine lactone (AHL; consists of an acyl side chain between 4 and 18 carbons in length and a lactone ring), which is responsible for quorum sensing (QS)–mediated virulence factor expression in several Gram-negative aquatic pathogens (Fig. 2). Two groups of AHL-degrading enzymes include AHL lactonases and AHL acylases: AHL lactonases cleave the lactone ring to produce the corresponding acyl homoserines, while AHL acylases break the amide linkage between acyl chain and the lactone ring to produce corresponding fatty acid and homoserine lactone (Romero et al. 2008; Kalia et al. 2011; Koch et al. 2014). Several Bacillus species such as Bacillus thuringiensis (Dong et al. 2002; Lee et al. 2002), B. cereus (Chan et al. 2010), B. marcorestinctum (Han et al. 2010), B. subtilis (Pan et al. 2008), B. amyloliquefaciens (Yin et al. 2010), B. circulans, B. licheniformis (Vinoj et al. 2014), B. methylotrophicus (Khan et al. 2016), and B. weihenstephanensis (Sakr et al. 2013) exhibited QQ activity by producing AHL lactonases. While majority of the Bacillus species produce AHL lactonases, Nithya et al. (2010) reported B. pumilus and Romero et al. (2011) reported Oceanobacillus sp. that produced AHL acylases. The autoinducer inactivation (aiiA) gene encoding AHL lactonase was first reported from the Bacillus sp. 240B1 isolated from soil (Dong et al. 2000). The biocontrol activity of several QQ Bacillus sp. against QS-mediated infection by plant pathogens is already well-established (Dong et al. 2000; Dong et al. 2002; Lee et al. 2002). Intraperitoneal injection (Chen et al. 2010; Chen et al. 2020) or feed supplementation (Cao et al. 2012; Zhang et al. 2019) of recombinant lactonases attenuated the infection by pathogens such as A. hydrophila (Cao et al. 2012; Zhang et al. 2019) and Vibrio parahaemolyticus (Vinoj et al. 2014) that regulate the virulence by QS system in fish or shell fish.Fig. 2Quorum quenching Bacillus sp. inactivating the virulence of pathogenic Gram-negative bacteriaFull size imageOnly limited QQ Bacillus species were isolated from aquatic environments that could be used as probiotics in aquaculture (Table 3). Five Bacillus strains isolated from the AHL-degrading enrichment cultures from the gastrointestinal tract of white leg shrimp (Litopenaeus vannamei) and European sea bass (Dicentrarchus labrax) showed significant HHL (N-hexanoyl-L-homoserine lactone) degradation (Defoirdt et al. 2011). B. pumilus S8-07 isolated from Palk Bay sediments reduced the accumulation of AHLs and displayed significant inhibition of several virulence factors of both Pseudomonas aeruginosa PAO1 and Serratia marcescens. AHL acylase contributes to the QQ activity of B. pumilus S8-07 as confirmed by acidification assay and HPLC analysis (Nithya et al. 2010). The QQ activity of B. circulans, isolated from marine fish tank sediment, was contributed by the AHL lactonase, and that of Oceanobacillus spp. isolated from the brown seaweed, Fucus vesiculosus, and marine fish tank sediment was contributed by AHL acylase. In Oceanobacillus sp., HPLC analysis revealed a lactonase-like activity, but genome analysis revealed only an acylase sequence homologous to known enzymes (Romero et al. 2011).Table 3 Quorum quenching Bacillus species isolated from various aquaculture environmentsFull size tableThe reduction in bioluminescence of V. harveyi by the recombinant AiiA protein of B. thuringiensis indicates the potential of AHL lactonase to degrade the AHLs produced by the QS system in V. harveyi. Both the bioluminescence and virulence in V. harveyi are regulated by QS (Bai et al. 2008). The recombinant N-acyl homoserine lactonase reduced motility, virulence factor production (extracellular proteases and hemolysin), and biofilm formation in A. hydrophila in vitro. Feed supplementation of the recombinant protein (0.5 g kg−1 feed) increased the survival of A. hydrophila–infected crucian carp by 26% than the control group fed with commercial diet (Zhang et al. 2019). PCR confirmed the presence of autoinducer inactivation (aiiA) gene (which encoded AHL-lactonase) in Bacillus spp. strain QSI-1, isolated from the intestine of gold fish, and this species protected the fish from the pathogen A. hydrophila, which regulated virulence by QS system. In A. hydrophila–challenged fish, QSI-1 supplementation in feed reduced skin lesions and ulcers, and increased the survival rate up to 70% as opposed to 7% in the control (Chu et al. 2011). Bacillus sp. AI96, which is closely related to Bacillus pseudomycoides and B. mycoides, isolated from pond sediment showed AHL lactonase activity. AiiAAI96 (AHL lactonase from Bacillus sp. AI96) resisted digestion by proteases such as trypsin, chymotrypsin, proteinase K, subtilisin A, and collagenase (retained 100% activity after 60 min) and carp intestinal juices (retained 80% activity after 60 min). The zebrafish, reared on feed supplemented with AiiAAI96 (3.74 U g−1 feed), resisted A. hydrophila infection as a result of the attenuation of QS-mediated virulence of the pathogen by the AiiA from Bacillus sp. AI96 (Cao et al. 2012). The intraperitoneal co-injection of recombinant AiiAB546 (AHL lactonase from Bacillus sp. B546 isolated from the mud of a fish pond) with A. hydrophila in common carp reduced the mortality rate (54.17 ± 11.79%) in the test group than in the control (79.17 ± 5.89%) (Chen et al. 2010). B. cereus N26.2 strain isolated from the striped catfish (Pangasianodon hypophthalmus) pond water exhibited AHL lactonase activity (Tinh et al. 2013). The QQ B. licheniformis T-1, isolated from freshwater culture pond sediment, protected zebrafish from A. hydrophila infection, suggesting the potential of B. licheniformis as a biocontrol agent. Intraperitoneal co-injection of B. licheniformis T-1 (2.6 × 108 CFU ml−1) and A. hydrophila (7.2 × 107 CFU ml−1) increased the relative percentage survival to 70% at 96 h after injection, while the percentage survival of the control group injected with A. hydrophila alone was below 20%. The QQ activity in B. licheniformis T-1 was due the presence of ytnP gene encoding AHL lactonase metallo-β-lactamase and it lacked aiiA gene (Chen et al. 2020).The AHL-degrading enrichment culture dominated by bacteria closely related to B. circulans and Bacillus sp. isolated from the gut of European seabass (Dicentrarchus labrax) could counteract the negative effect of AHL on Macrobrachium rosenbergii larvae and showed better survival rates. This exhibited the probiotic effect of QQ Bacillus sp. on M. rosenbergii larvae (Cam et al. 2009). The intestinal B. licheniformis DAHB1 from Indian white shrimp (Fenneropenaeus indicus) inhibited AHL-regulated biofilm formation in V. parahaemolyticus due to the expression of AHL lactonase. The recombinant AiiA purified from B. licheniformis DAHB1 reduced shrimp mortality (23.2 ± 1.2% mortality rate in test against 80.2 ± 4.0% in control) by inhibiting virulence associated biofilm formation of V. parahaemolyticus (Vinoj et al. 2014).Mode of action of Bacillus in aquacultureBacillus spp. is considered one of the most beneficial microbes in aquaculture. There are several mechanisms through which it attributes positive effect to the aquaculture. Various applications and mode of action of Bacillus spp. are depicted in the Fig. 1.Production of enzymesThe utilization of microbial enzymes to boost the breaking down of nutrients, thereby enhancing the digestion in host organism, is an important mode of action of any probiotic. Bacillus sp. are rich in exogenous enzymes such as lipase, protease, amylase, phytase, chitinases, cellulases, and β-1,3-glucanases, which help in the breaking down of nutrients and enhance digestion (Wang 2007; Liu et al. 2009; Wu et al. 2012; Soltani et al. 2019). These enzymes also help in the lysis of cell wall components, such as proteins, chitins, cellulose, and β-1,3(1,6)-glucans of pathogenic microbes (Urdaci and Pinchuk 2004; Jadhav et al. 2017). A study by Bairagi et al. (2004) explained the beneficial effects such as increased growth, feed conversion ratio, and protein efficiency ratio in the cultured fish rohu, which was fed with diet supplemented with B. subtilis and B. circulans. In addition to the digestive enzymes, Bacillus sp. also act as a source for many macro and micro nutrients, amino acids, and vitamins (Rosovitz et al. 1998; Sanders et al. 2003; Nayak 2020).Competitive exclusionBacillus species can successfully control the pathogens by competitive exclusion (La Ragione and Woodward 2003; Patterson and Burkholder 2003; Lalloo et al. 2010). The probiotic Bacillus spp. compete with the pathogens for available energy, chemicals, or adhesion receptor sites in intestinal mucus (Schneitz and Mead 2000). The prior exposure of fish to probiotics will help to occupy the adhesion sites in intestinal mucus, which in turn inhibit the adhesion of pathogens, and protect the fish from infections (Hanson and Yolken 1999; Vine et al. 2004; Ringø et al. 2007). Lalloo et al. (2010) reported the competitive exclusion of Aeromonas hydrophila by Bacillus cereus for essential nutrients and iron by siderophore production. Many other strains of Bacillus can also competitively exclude A. hydrophila and Vibrio species in co-culture (Nayak et al. 2012). In addition to the vegetative bacterial cells, spores of Bacillus also follow this mechanism to inhibit pathogens in various culture species (La Ragione and Woodward 2003).Production of various antimicrobial compoundsSeveral Bacillus sp. produce antimicrobial compounds that exhibit a wide range of antimicrobial properties against pathogens (Bhavani and Ballow 2000; Muhammad et al. 2009; Nayak and Mukherjee 2011; Suva et al. 2016; Caulier et al. 2019). B. amyloliquefaciens and B. sonorensis isolated from Cirrhinus mrigala exhibited antagonistic activity against the pathogens such as A. hydrophila, A. veronii, A. salmonicida, Pseudomonas putida, P. fluorescens, and B. mycoides (Dutta and Ghosh 2015). The Bacillus spp. such as B. aerius and B. sonorensis, isolated from Catla, also displayed antagonistic activity against A. hydrophila, A. veronii, and A. salmonicida (Dutta et al. 2015). The antimicrobial properties of Bacillus spp. against several fish and shellfish pathogens such as Staphylococcus aureus and Vibrio parahaemolyticus, Aeromonas species, Vibrio sp., and Pseudomonas sp. are well studied. Accordingly, Bacillus are widely used as a biocontrol agent in aquaculture (Vaseeharan and Ramasamy 2003; Zhou et al. 2009; Lee et al. 2010; Ran et al. 2012; Das et al. 2014; Luo et al. 2014).The major antimicrobials produced by Bacillus includes bacitracin, laterosporin, gramicidin, tyrocidin, polymyxin, mycobacillin, bacilysocin, difficidin, lipopeptides (bacillomycin, iturin, and fengycin), oxydifficidin, zwittermicin, surfactin, subtilin, lichenicidin, pumiviticin, sonorensin, ericin A, and ericin S, which are reported to inhibit the growth of several aquatic pathogens (Zimmerman et al. 1987; Romero et al. 2007; Prieto et al. 2012; Chopra et al. 2014; Suva et al. 2016; Rajesh et al. 2012; Nayak 2020). Notably, several of these compounds have low toxicity and high biodegradability (Raaijmakers et al. 2010; Yeo et al. 2011). The application of these antagonistic Bacillus sp. will help to manage aquatic diseases and limit the use of commercial antibiotics in aquaculture.Immune stimulationThe progressive health impact by Bacillus spp. probiotics in diverse aquatic species is mostly due to the enhancement of immune system (both cell mediated and humoral), which helps to protect the host from infectious agents (Tseng et al. 2009; Zhao et al. 2012; Zokaeifar et al. 2012). Bacillus spp. holds some biologically active elements, which activate both local and systemic immunity of host fishes through both immunostimulation and immuno-regulation mechanism. The use of Bacillus probiotics increases numbers of immune cells such as leukocytes, lymphocytes, monocytes and goblet cells, and erythrocytes and interact with immune cells such as neutrophils, macrophages, monocytes, and natural killer cells (NK) to induce and enhance innate immune responses (Irianto and Austin 2002b; Kumar et al. 2008). The use of Bacillus S11 strain as probiotic in tiger shrimp (P. monodon) provided disease protection by activating both the humoral and cellular immune defense mechanisms (Rengpipat et al. 2000). B. subtilis at the optimal prescribed levels can rouse piscine cellular and humoral immunity (Rengpipat et al. 2000; Nayak et al. 2007; Kumar et al. 2008; Shi et al. 2020). The incorporation of B. subtilis in feed increased the level of several cytokines such as interleukin 1 beta (IL-1β), interleukin 10 (IL-10), tumor necrosis factor-alpha (TNF-a), and transforming growth factor beta (TGF-b) in Cyprinus carpio (He et al. 2011). The cell wall constituents of Bacillus or its spores can also excite the mucosal lymphoid cells to stimulate fish immune system (He et al. 2011).BioremediationBacillus probiotics also play important role in bioremediation and they are considered better converters of organic matter back to CO2. The bacteria make use of the organic matter as carbon source for their development and this will help to control the organic load of aquaculture ponds. Similarly, some of the enzymes produced by the bacteria such as amylase, lipase, and cellulase help in the biodegradation of pond debris (Dalmin et al. 2001). Bacillus species are widely used to remove organic wastes, heavy metals, and other polluting compounds (Chen et al. 1991; Hoffmann et al. 1998; Lalloo et al. 2007; Xie et al. 2013; Thurlow et al. 2019). B. subtilis is an important candidate species used in aquaculture to maintain the water quality, including dissolved oxygen, chemical oxygen demand, phosphorus, nitrite, and ammonia (Meng et al. 2009; Cha et al. 2013; Nayak 2020). Samani et al. (2016) reported the bioremediation property of Bacillus species (B. licheniformis, B. subtilis, B. polymyxa, B. laterosporus, B. circulans) in the reduction of total ammonium nitrogen, nitrate nitrogen, and turbidity along with bacterial count from the effluent of common carp ponds. Zhang et al. (2013) also established a similar result by the action of B. subtilis (SC02) to improve the water quality parameters. In addition, treatment of pond water with the Bacillus strain also enhanced the bacterial load, particularly the percentage of Proteobacteria, Bacteroidetes, and Actinobacteria and promoted Tepidimonas, Variovorax, Roseomonas, Rubritepida, and Nitrobacter species in the treated groups. The direct addition of Bacillus species into the rearing water as water additive also contributed to the overall health and survival of culture organisms (Rengpipat et al. 1998; Gatesoupe 1999; Verschuere et al. 2000; Gullian et al. 2004; Wang et al. 2005).Degradation of N-acyl homoserine lactonesThe bacterial regulatory mechanism called quorum sensing (QS) is accountable for regulating the expression of different biological mechanisms such as virulence. Interruption of the QS system of pathogens is a new anti-infective strategy. Quorum-quenching (QQ) bacteria degrades the N-acyl homoserine lactone (AHL; consist of an acyl side chain between 4 and 18 carbons in length and a lactone ring), which is responsible for quorum sensing (QS)–mediated virulence factor expression in several Gram-negative aquatic pathogens. Two groups of AHL-degrading enzymes include AHL lactonases and AHL acylases: AHL lactonases cleave the lactone ring to produce the corresponding acyl homoserines, while AHL acylases break the amide linkage between acyl chain and the lactone ring to produce corresponding fatty acid and homoserine lactone (Romero et al. 2008; Kalia et al. 2011; Koch et al. 2014). Several Bacillus species exhibit QQ activities by producing AHL lactonases and or AHL acylases (Dong et al. 2002; Lee et al. 2002; Pan et al. 2008; Chan et al. 2010; Han et al. 2010; Yin et al. 2010; Nithya et al. 2010; Romero et al. 2011; Sakr et al. 2013; Vinoj et al. 2014; Khan et al. 2016).Mode of deliveryMode of administration is very much crucial in ensuring the maximum efficacy of a probiotic. It is vital to examine the finest approach of administration or delivery of probiotics to keep the probiotics alive and effective. The delivery of probiotics mainly depends on the factors such as its type and form of supplementation, level of dosage, and period of application. The mode of delivery of Bacillus probiotics in aquaculture is mainly through feed and direct addition to water.Addition to the dietThe fish gastrointestinal tract (GIT) contains digestive enzymes, and therefore, the probiotic added along with the feed should be stable and must be capable of colonizing in the GIT (Senok et al. 2005). Study by Raida et al. (2003) proved that addition of a mixture of B. subtilis and B. licheniformis (4 × 10 spores g−1) for 42 days to the feed controlled the infections caused by Lactococcus garvieae and Yersinia ruckeri in rainbow trout. Likewise, a feed supplemented with B. licheniformis and B. subtilis at a cumulative dose of 1 × 10 cfu g−1 in the diet of Asian sea bass improved the growth and immunity (Adorian et al., 2019).Direct application to waterThe addition of probiotics directly into the pond or tank water has an effect on fish health by improving the water quality, amending the natural microbial composition of water and sediments and making it favorable for better growth of aquatic organisms (Makridis et al. 2008). In the study by Zhou et al. (2010), B. subtilis, B. coagulans, and Rhodopseudomonas palustris were directly added to the water as pond probiotic to improve growth performance and immune response in tilapia (Oreochromis niloticus).Through live feedAnother method of administration is through bio-encapsulation of live feed organisms, in which the organism act as effective vectors to transmit probiotic strains into the digestive tract of juvenile fish. The method is very useful to transfer probiotics in to the GIT of juvenile fishes. This method is expensive and less studied in comparison with other methods. The experiment on Clarias batrachus juveniles by Dey et al. (2018) explained that the administration of B. cereus bio-encapsulated in live feed Chironomid larvae exhibited higher specific growth rate and survival than control groups after differential exposure to the pathogenic A. hydrophila.Host responseIn fishes, the administration of probiotics stimulates both innate and cellular immune systems by increasing the expression of cytokines (Beck et al. 2015). The probiotics modify the phagocytic and lysozyme activities, respiratory burst, antiprotease and peroxidase, superoxide dismutase, and myeloperoxidase activities (Newaj-Fyzul and Austin 2015). The application of Bacillus probiotics increases the number of immune cells such as leukocytes, lymphocytes, monocytes, goblet cells, and erythrocytes and enhances the innate immune responses (Irianto and Austin 2002a; Kumar et al. 2008). The probiotics also bring about changes in cell physiology such as enhancement of neutrophil adherence, migration of neutrophils, and plasma bactericidal activity. Furthermore, it improves the complement activity and immunoglobulin production. The probiotics affect the metabolism of fish, which leads to the increase of total protein and albumin production (Newaj-Fyzul and Austin 2015). The process of immune stimulation in fishes by probiotics mainly takes place in the gut-associated lymphoid tissue. Supplementation of Bacillus probiotics improves the growth performance by activating the production of digestive enzymes such as amylases and proteases, which in turn improves the feed digestion and absorption of nutrients, and augments metamorphosis and wean development at larval stage (Meidong et al. 2018; Ghosh et al. 2019; Li et al. 2019; Soltani et al. 2019; Mukherjee et al. 2019; Zhou et al. 2019; Vogeley et al. 2019; Tsai et al. 2019). It was noted that the supplementation of B. cereus enhanced the antioxidant capacity of Pengze crucian carp through the upregulation of nuclear factor erythroid 2-related factor 2 (Nrf2) signaling pathway (Yang et al. 2020). Probiotic Bacilli modulate the fish gut microbiome by bacterial competition, which helps to prevent the adhesion and colonization of pathogenic bacteria in the intestinal mucosa of fishes (Meidong et al. 2018; Vogeley et al. 2019; Kuebutornye et al. 2019; Soltani et al. 2019, Ringo et al. 2020). Ziaei-Nejad et al. (2006) examined the effect of Bacillus probionts on the digestive enzyme activity, survival, and growth of P. indicus, and found that the enzymes of Bacillus help in the breaking down of variety of carbohydrates, lipids, and proteins. Probiotic Bacillus S11 in feed has improved the growth and survival of P. monodon (Rengpipat et al. 1998). Nimrat et al. (2012) reported that the addition of Bacillus probiotics as microencapsulated or freeze-dried forms directly into water or by enrichment of artemia was effective in the enhancement of growth, survival, and beneficial bacteria of L. vannamei together with improvement in the water quality.Interaction of Bacillus with other beneficial organisms in the culture systemThe information on the interactions of Bacillus with other beneficial organisms in the culture system is limited. A review by Natrah et al. (2014) explained about microalgae–bacteria interactions and their potential impacts on the productivity, efficiency, and sustainability of aquaculture. The interactions are complex and specific in nature. Microalgal exudates are a rich source of carbohydrates, nitrogenous compounds, and vitamins, which stimulate the bacterial growth. Similarly, bacteria also release some stimulatory compounds that enhance microalgal growth (Myklestad 1995; Underwood et al. 2004; Watanabe et al. 2008). The microalga Amphidinium carterae produces some exopolysaccharides which stimulates the growth of Bacillus pumilus (Mandal et al. 2011). Similarly, some species of Bacillus stimulated the growth and prolonged the life cycle of Chlorella vulgaris by increasing the chlorophyll content (Vu et al. 2010). Sanchez-Ortiz et al. (2020) studied the in vitro interaction between Bacillus probiotics with microalgae and its in vivo effect on rearing Crassostria sikamea. When co-cultured in vitro, increased growth of Bacillus probiotics (B. licheniformis, B. subtilis) and decreased growth of microalgae Isochrysis galbana and Chaetoceros calcitranas were observed. Though there was a reduction in microalgal growth in vitro, an increased growth and survival of C. sikamea spat was observed with the probiotic co-cultured microalgae.Integration of Bacillus probiotics with recent culture technologiesMost of the recent aquaculture techniques such as RAS, biofloc technology, and aquaponics are closed systems to conserve water and reduce the environmental impact. In addition, closed system also offers more control over the system and ensures biosecurity. These closed systems with recirculation necessitate the application of various probiotics to maintain the water quality and biosecurity of the system (Bentzen-Tilia et al. 2016). The application of probiotics in RAS has improved the water quality, feed efficiency, and growth of various cultured organisms (Rurangwa and Verdegen 2014). The addition of B. subtilis to the sequencing batch reactor (SBR) of RAS enhanced the efficiency of sludge treatment (Lu et al. 2012). Another study conducted in RAS with dietary supplementation of B. subtilis improved growth, immunity, and disease resistance in genetically improved farmed tilapia (Zhu et al. 2019). The dietary supplementation of B. velezensis along with the yeast Rhodotorula mucilaginosa increased growth and disease resistance to juvenile Atlantic salmon reared in RAS (Wang et al. 2019a.Studies reported that the addition of exogenous probiotic to the biofloc system have some positive impact on the culture species (Krummenauer et al. 2011; Supono et al. 2013; Mohammadi et al. 2020; Panigrahi et al. 2020). The addition of multi-strain probiotic containing Bacillus spp. in to L. vannamei biofloc culture system resulted in an increased growth and survival with decreased FCR (Krummenauer et al. 2011). The application of probiotic bacterium B. amylolquefaciens in biofloc system improved the immunity of L. vannamei (Llario et al. 2019). The application of B. subtilis in tilapia biofloc system contributed to significant reduction of nitrogenous waste, better growth and immunity and protection against LPS induced damages (Mohammadi et al. 2020). Bioaugmentation of Bacillus sp. in a biofloc system resulted in enhanced growth, immunity, and survival of P. indicus (Panigrahi et al. 2020).There is a great scope for the application of microbial inoculants in aquaponic systems for disease management and growth of both the fish and plants (Folorunso et al. 2020). Studies on the application of Bacillus in aquaponic systems are mainly focused on the growth of plants in the systems. Cerozi and Fitzsimmons (2016) reported that Bacillus spp., when introduced in aquaponic system, has enhanced plant growth and chlorophyll content of the leaves, and increased the accumulation of phosphorus in plant tissues. The mobilization of plant growth–promoting rhizobacteria (PFGR) B. megaterium on mica resulted in good plant growth in aquaponic system (Angkha et al. 2020). Further research is required to evaluate the potential of Bacillus probiotics in the health of aquaculture species in aquaponic systems.Amidst several studies on the beneficial effects of Bacillus species in aquaculture, there are certain reports on their pathogenicity. These include superficial epizootic disease in channel catfish by B. mycoides (Goodwin et al. 1994), bacterial white spot syndrome in P. monodon by B. subtilis (Wang et al. 2000), and bacterial white patch disease in L. vannamei by B. cereus (Velmurugan et al. 2015). In the realm of one health, it is inevitable to ensure the safety of any microbial manipulation in the environment, as the human, animal, and environment are very much interlinked. Until now, there are no reports on human food contamination through Bacillus probiotic application in aquaculture.ConclusionsIn the recent past, aquaculture has been transformed from traditional to scientific farming. The evolution of the concept of sustainable aquaculture limited the use of water, the discharge of toxic chemicals, and the use of antimicrobials such as antibiotics, and ensured environmental protection and food quality. Sustainable aquaculture along with the recent “one health approach” underlines the importance of microbial interventions and interactions in aquaculture. Many species of Bacillus have been used in aquaculture for decades as probiotics and bioremediators. Several recent studies on quorum-quenching properties of Bacillus species also demonstrate its potential as antivirulent agents in aquaculture. However, proper in-depth laboratory and field studies are inevitable to warrant the non-pathogenicity and its potential as candidate species for application in aquaculture. Though several studies demonstrated various beneficial properties of Bacillus on growth, immunity, disease resistance, and bioremediation, most of the studies were carried out in small-scale laboratory systems. So, it is necessary to test its potential in large-scale commercial systems before product development. “Omic” technologies can be utilized to get an in-depth knowledge about the mode of action of Bacillus on aquatic organisms and ecosystem. Also, there is paucity of studies on the interaction of Bacillus with other beneficial microbes in the culture system. The urbanization of aquaculture has increased our dependency on closed systems such as RAS, biofloc system, and aquaponics and there is a requirement for further research on the scope and potential of application of Bacillus in these systems.
+
+ReferencesAbarike ED, Jian J, Tang J, Cai J, Yu H, Lihua C, Jun L (2018) Influence of traditional Chinese medicine and Bacillus species (TCMBS) on growth, immune response and disease resistance in Nile tilapia, Oreochromis niloticus. Aquac Res 49:2366–2375. https://doi.org/10.1111/are.13691Article 
+    CAS 
+    
+                    Google Scholar 
+                Abdollahi-Arpanahi D, Soltani E, Jafaryan H, Soltani M, Naderi-Samani M, Campa-Cordova AI (2018) Efficacy of two commercial and indigenous probiotics, Bacillus subtilis and Bacillus licheniformis on growth performance, immuno-physiology and resistance response of juvenile white shrimp (Litopenaeus vannamei). Aquaculture 496:43–49. https://doi.org/10.1016/j.aquaculture.2018.06.082Article 
+    CAS 
+    
+                    Google Scholar 
+                Abriouel H, Franz CMAP, Omar NB, Gálvez A (2011) Diversity and applications of Bacillus bacteriocins. FEMS Microbiol Rev 35:201–232. https://doi.org/10.1111/j.1574-6976.2010.00244.xArticle 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Adorian TJ, Jamali H, Farsani HG, Darvishi P, Hasanpour S, Bagheri T, Roozbehfar R (2019) Effects of probiotic bacteria Bacillus on growth performance, digestive enzyme activity, and hematological parameters of Asian sea bass, Lates calcarifer (Bloch). Probiotics Antimicro 11:248–255. https://doi.org/10.1007/s12602-018-9393-zArticle 
+    CAS 
+    
+                    Google Scholar 
+                Airong Y, You L, Jian Y (2005) Denitrification of a newly isolated Bacillus strain W2 and its application in aquaculture. Wei sheng wuxue za zhi 25:77–81 https://europepmc.org/abstract/cba/608712
+                    Google Scholar 
+                Aly SM, Mohamed MF, John G (2008) Effect of probiotics on the survival, growth and challenge infection in Tilapia nilotica (Oreochromis niloticus). Aquac Res 39:647–656. https://doi.org/10.1111/j.1365-2109.2008.01932.xArticle 
+    CAS 
+    
+                    Google Scholar 
+                Amoah K, Huangac Q, Tana B, Zhang S, Chi S, Yang Q, Liu H, Dongabc X (2019) Dietary supplementation of probiotic bacteria, Bacillus coagulans ATCC 7050, improves the growth performance, intestinal morphology, microflora, immune response, and disease confrontation of Pacific white shrimp, Litopenaeus vannamei. Fish Shellfish Immun 87:796–808. https://doi.org/10.1016/j.fsi.2019.02.029Article 
+    CAS 
+    
+                    Google Scholar 
+                Anggraini SI, Arfiati D, Nursyam H (2019) Effectiveness of Bacillus subtilis bacteria as a total organic matter reducer in catfish pond (Clarias gariepinus) cultivation. IJBTT 9:7-10. https://doi.org/10.14445/22490183/IJBTT-V912P602Angkha B, Verma AK, Kumar SH, Prakash C, Thomas RM (2020) Mobilization of mica by Bacillus sp. and its effect on Nile tilapia (Oreochromis niloticus) cum holy basil (Ocimum tenuiflorum)–based aquaponic system. Aquac Int 28:2045–2058. https://doi.org/10.1007/s10499-020-00575-4Article 
+    CAS 
+    
+                    Google Scholar 
+                Arıg N, Suzer C, Gokvardar A, Başaran F, Çoban D, Yıldırım SH, Kamacı O, Fırat K, Saka S (2013) Effects of Probiotic (Bacillus sp.) Supplementation during larval development of gilthead sea bream (Sparus aurata). Turk J Fish Aquat Sc 13:407–414. https://doi.org/10.4194/1303-2712-v13_3_03Article 
+    
+                    Google Scholar 
+                Artha OA, Pramono H, Sari LA (2019) Identification of extracellular enzyme-producing bacteria (proteolytic, cellulolytic, and amylolytic) in the sediment of extensive ponds in Tanggulrejo, Gresik. IOP Conf Ser: Earth Environ Sci 236(1):012003Article 
+    
+                    Google Scholar 
+                Bai F, Han Y, Chen J, Zhang XH (2008) Disruption of quorum sensing in Vibrio harveyi by the AiiA protein of Bacillus thuringiensis. Aquaculture 274:36–40. https://doi.org/10.1016/j.aquaculture.2007.11.024Article 
+    CAS 
+    
+                    Google Scholar 
+                Bairagi A, Sarkar Ghosh K, Sen SK, Ray AK (2004) Evaluation of the nutritive value of Leucaena leucocephala leaf meal, inoculated with fish intestinal bacteria Bacillus subtilis and Bacillus circulans in formulated diets for rohu, Labeo rohita (Hamilton) fingerlings. Aquac Res 35:436–446. https://doi.org/10.1111/j.1365-2109.2004.01028.xArticle 
+    
+                    Google Scholar 
+                Balcázar JL, Luna RT (2007) Inhibitory activity of probiotic Bacillus subtilis UTM 126 against Vibrio species confers protection against vibriosis in juvenile shrimp (Litopenaeus vannamei). Curr Microbiol 55:409–412. https://doi.org/10.1007/s00284-007-9000-0Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Balcazar JL, Blas ID, Ruiz IZ, Cunningham D, Vendrell D, Muzquiz JL (2006) The role of probiotics in aquaculture. Vet Microbiol 114:173–186. https://doi.org/10.1016/j.vetmic.2006.01.009Article 
+    PubMed 
+    
+                    Google Scholar 
+                Beck BR, Kim D, Jeon J, Sun-Min Lee S-M, Seong Kyu Song SK (2015) The effects of combined dietary probiotics Lactococcus lactis BFE920 and Lactobacillus plantarum FGL0001 on innate immunity and disease resistance in olive flounder (Paralichthys olivaceus). Fish Shellfish Immunol 42:177–183. https://doi.org/10.1016/j.fsi.2014.10.035Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Bentzon-Tilia M, Sonnenschein EC, Gram L (2016) Monitoring and managing microbes in aquaculture–towards a sustainable industry. Microb Biotechnol 9:576–584. https://doi.org/10.1111/1751-7915.12392Article 
+    PubMed 
+    PubMed Central 
+    
+                    Google Scholar 
+                Bhavani SM, Ballow CH (2000) New agents for Gram-positive bacteria. Curr Opin Microbiol 3:528–534Article 
+    
+                    Google Scholar 
+                Boyd CE, Hollerman WD, Plumb JA, Saeed M (1984) Effect of treatment with a commercial bacterial suspension on water quality in channel catfish ponds. The Progressive Fish-Culturist 46:36–40. https://doi.org/10.1577/1548-8640(1984)46<36:EOTWAC>2.0.CO;2Article 
+    CAS 
+    
+                    Google Scholar 
+                Buruiană CT, Profir AG, Vizireanu C (2014) Effects of probiotic Bacillus species in aquaculture–an overview. Ann. University Dunarea De Jos 38:9–17
+                    Google Scholar 
+                Cam DTV, Nhan DT, Ceuppens S, Hao NV, Dierckens K, Wille M, Bossier P (2009) Effect of N-acyl homoserine lactone-degrading enrichment cultures on Macrobrachium rosenbergii larviculture. Aquaculture 294:513. https://doi.org/10.1016/j.aquaculture.2009.05Article 
+    
+                    Google Scholar 
+                Camargo JA, Alonso Á (2006) Ecological and toxicological effects of inorganic nitrogen pollution in aquatic ecosystems: a global assessment. Environ Int 32:831–849. https://doi.org/10.1016/j.envint.2006.05.002Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Cao Y, He S, Zhou Z, Zhang M, Mao W, Zhang H, Yao B (2012) Orally administered thermostable N-Acyl homoserine lactonase from Bacillus sp. strain AI96 attenuates Aeromonas hydrophila infection in zebrafish. Appl Environ Microbiol 78:1899–1908. https://doi.org/10.1128/aem.06139-11Article 
+    CAS 
+    PubMed 
+    PubMed Central 
+    
+                    Google Scholar 
+                Caulier S, Nannan C, Gillis A, Licciardi F, Bragard C, Mahillon J (2019) Overview of the antimicrobial compounds produced by members of the Bacillus subtilis group. Front Microbiol 10:302. https://doi.org/10.3389/fmicb.2019.00302Article 
+    PubMed 
+    PubMed Central 
+    
+                    Google Scholar 
+                Cerozi BS, Fitzsimmons K (2016) Use of Bacillus spp. to enhance phosphorus availability and serve as a plant growth promoter in aquaponics systems. Sci Hortic 211:277–282. https://doi.org/10.1016/j.scienta.2016.09.005Article 
+    CAS 
+    
+                    Google Scholar 
+                Cha JH, Rahimnejad S, Yang SY, Kim KW, Lee KJ (2013) Evaluations of Bacillus spp. As dietary additives on growth performance, innate immunity and disease resistance of olive flounder (Paralichthys olivaceus) against streptococcus iniae and as water additives. Aquaculture 50:402–403. https://doi.org/10.1016/j.aquaculture.2013.03.030Article 
+    CAS 
+    
+                    Google Scholar 
+                Chan KG, Wong CS, Yin WF, Sam CK, Koh CL (2010) Rapid degradation of N-3-oxo-acylhomoserine lactones by a Bacillus cereus isolate from Malaysian rainforest soil. Antonie Van Leeuwenhoek 98:299–305. https://doi.org/10.1007/s10482-010-9438-0Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Chen CC, Chen SN (2001) Water quality management with Bacillus spp. in the high density culture of red-parrot fish (Cichlasoma citrinellum X C. synspilum). N Am J Aquac 63:66–73. https://doi.org/10.1577/15488454(2001)063Article 
+    
+                    Google Scholar 
+                Chen S, Hu Y (2011) Use of Bacillus subtilis in purification of slightly-polluted water. Acta Sci Circumst 31:1594–1601CAS 
+    
+                    Google Scholar 
+                Chen JC, Liu PC, Lin YT (1991) Reduction of ammonia and nitrite in shrimp larviculture in a recirculation system. Asian Fish Sci 4:211–218
+                    Google Scholar 
+                Chen R, Zhou Z, Cao Y, Bai Y, Yao B (2010) High yield expression of an AHL-lactonase from Bacillus sp. B546 in Pichia pastoris and its application to reduce Aeromonas hydrophila mortality in aquaculture. Microb cell fact 9: 39. https://doi.org/10.1186/1475-2859-9-39Chen B, Peng M, Tong W, Zhang Q, Song Z (2020) The quorum quenching bacterium Bacillus licheniformis T-1 protects zebrafish against Aeromonas hydrophila infection. Prob Antimicrob Prot 12:160–171. https://doi.org/10.1007/s12602-018-9495-7Article 
+    CAS 
+    
+                    Google Scholar 
+                Chiayvareesajja S, Boyd CE (1993) Effects of zeolite, formalin, bacterial augmentation, and aeration on total ammonia nitrogen concentrations. Aquaculture 116:33–45. https://doi.org/10.1016/0044-8486(93)90220-SArticle 
+    CAS 
+    
+                    Google Scholar 
+                Chien CC, Lin TY, Chi CC, Liu CH (2020) Probiotic, Bacillus subtilis E20 alters the immunity of white shrimp, Litopenaeus vannamei via glutamine metabolism and hexosamine biosynthetic pathway. Fish Shellfish Immun 98:176–185. https://doi.org/10.1016/j.fsi.2020.01.014Article 
+    CAS 
+    
+                    Google Scholar 
+                Chopra L, Singh G, Choudhary V, Sahoo DK (2014) Sonorensin: an antimicrobial peptide, belonging to the heterocycloanthracin subfamily of bacteriocins, from a new marine isolate, Bacillus sonorensis MT93. Appl Environ Microbiol 80:2981–2990Article 
+    PubMed 
+    PubMed Central 
+    
+                    Google Scholar 
+                Chu W, Lu F, Zhu W, Kang C (2011) Isolation and characterization of new potential probiotic bacteria based on quorum-sensing system. J Appl Microbiol 110:202–208. https://doi.org/10.1111/j.1365-2672.2010.04872.xArticle 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Crab R, Avnimelech Y, Defoirdt T, Bossier P, Verstraete W (2007) Nitrogen removal techniques in aquaculture for a sustainable production. Aquaculture 270:1–14. https://doi.org/10.1016/j.aquaculture.2007.05.006Article 
+    CAS 
+    
+                    Google Scholar 
+                Dalmin G, Kathiresan K, Purushothaman A (2001) Effect of probiotics on bacterial population and health status of shrimp in culture pond ecosystem. IJEB 39:939–942 http://hdl.handle.net/123456789/24034CAS 
+    
+                    Google Scholar 
+                Das A, Nakhro K, Chowdhury S, Kamilya D (2013) Effects of potential probiotic Bacillus amyloliquifaciens FPTB16 on systemic and cutaneous mucosal immune responses and disease resistance of catla (Catla catla). Fish Shellfish Immun 35:1547–1553. https://doi.org/10.1016/j.fsi.2013.08.022Article 
+    CAS 
+    
+                    Google Scholar 
+                Das BK, Nidhi RN, Roy P, Muduli AK, Swain P, Mishra SS, Jayasankar P (2014) Antagonistic activity of cellular components of Bacillus subtilis AN11 against bacterial pathogens. Int J Curr Microbiol App Sci 3:795–809
+                    Google Scholar 
+                Defoirdt T, Thanh LD, Van Delsen B, De Schryver P, Sorgeloos P, Boon N, Bossier P (2011) N-acyl homoserine lactone-degrading Bacillus strains isolated from aquaculture animals. Aquaculture 311:258–260. https://doi.org/10.1016/j.aquaculture.2010.11.046Article 
+    CAS 
+    
+                    Google Scholar 
+                Dey A, Ghosh K, Hazra N (2018) Effects of probiotics-encapsulated live feed on growth and survival of juvenile Clarias batrachus (Linnaeus, 1758) after differential exposure to pathogenic bacteria. SAARC J Agri 16:105–113Article 
+    
+                    Google Scholar 
+                Dharmaraj S, Dhevendaran K (2010) Evaluation of Streptomyces as a probiotic feed for the growth of ornamental fish Xiphophorus helleri. Food Technol Biotechnol 48:497–504CAS 
+    
+                    Google Scholar 
+                Dimitroglou A, Merrifield DL, Carnevali O, Picchietti S, Avella M, Daniels C, Guroy D, Davies SJ (2011) Microbial manipulations to improve fish health and production-A Mediterranean perspective. Fish Shellfish Immun 30:1–16. https://doi.org/10.1016/j.fsi.2010.08.009Article 
+    CAS 
+    
+                    Google Scholar 
+                Divya M, Aanand S, Srinivasan A, Ahilan B (2015) Bioremediation – an eco-friendly tool for effluent treatment: a review. Int J Appl Res 1:530–537
+                    Google Scholar 
+                Dong YH, Xu JL, Li XZ, Zhang LH (2000) AiiA, an enzyme that inactivates the acyl homoserine lactone quorum-sensing signal and attenuates the virulence of Erwinia carotovora. Proc Natl Acad Sci 97:3526–3531. https://doi.org/10.1073/pnas.97.7.3526Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Dong YH, Gusti AR, Zhang Q, Xu JL, Zhang LH (2002) Identification of quorum-quenching N-acyl homoserine lactonases from Bacillus species. Appl Environ Microbiol 68:1754–1759. https://doi.org/10.1128/AEM.68.4.1754-1759.2002Article 
+    CAS 
+    PubMed 
+    PubMed Central 
+    
+                    Google Scholar 
+                Duc LH, Hong HA, Barbosa TM, Henriques AO, Cutting SM (2004) Characterisation of Bacillus probiotics available for human use. Appl Environ Microbiol 70:2161–2171. https://doi.org/10.1128/AEM.70.4.2161-2171.2004Article 
+    CAS 
+    PubMed Central 
+    
+                    Google Scholar 
+                Dutta D, Ghosh K (2015) Screening of extracellular enzyme producing and pathogen inhibitory gut bacteria as putative probiotics in mrigal, Cirrhinus mrigala (Hamilton, 1822). Int J Fish Aquat Stud 2:310–318
+                    Google Scholar 
+                Dutta D, Banerjee S, Mukherjee A, Ghosh K (2015) Selection and probiotic characterization of exoenzyme producing bacteria isolated from the gut of Catla catla (Actinopterygii: Cypriniformes: Cyprinidae). Acta Ichthyol Piscat 45:373–384Article 
+    
+                    Google Scholar 
+                Duvall RJ, Anderson LW (2001) Laboratory and greenhouse studies of microbial products used to biologically control algae. J Aquat Plant Manag 39:95–98
+                    Google Scholar 
+                Duvall RJ, Anderson LW, Goldman CR (2001) Pond enclosure evaluations of microbial products and chemical algicides used in lake management. J Aquat Plant Manag 39:99–106
+                    Google Scholar 
+                Eissa N, Wang HP, Yao H, Abou-ElGheit E (2018) Mixed Bacillus species enhance the innate immune response and stress tolerance in yellow perch subjected to hypoxia and air-exposure stress. Sci Rep:8. https://doi.org/10.1038/s41598-018-25269zFAO/WHO (2002) Guidelines for the evaluation of probiotics in food. Report of a Joint FAO/WHO Working Group on Drafting Guidelines for the Evaluation of Probiotics in Food, London Ontario, Canada, pp 1–11
+                    Google Scholar 
+                Folorunso EA, Roy K, Gebauer R, Bohatá A, Mraz J (2020) Integrated pest and disease management in aquaponics: a metadata-based review. Rev Aquac 1-25. https://doi.org/10.1111/raq.12508Fuller R (1991) Probiotics in human medicine. Gut 32:439–442. https://doi.org/10.1136/gut.32.4.439Article 
+    CAS 
+    PubMed 
+    PubMed Central 
+    
+                    Google Scholar 
+                Fyzul NA, Adesiyun AA, Mutani A, Ramsubhag A, Brunt J, Austin B (2007) Bacillus subtilis AB1 controls Aeromonas infection in rainbow trout (Oncorhynchus mykiss, Walbaum). J Appl Microbiol 103:1699–1706. https://doi.org/10.1111/j.1365-2672.2007.03402.xArticle 
+    
+                    Google Scholar 
+                Gao J, Gao D, Liu H, Cai J, Zhang J, Qi Z (2018) Biopotentiality of high efficient aerobic denitrifier Bacillus megaterium S379 for intensive aquaculture water quality management. J Environ Manag 222:104–111. https://doi.org/10.1016/j.jenvman.2018.05.073Article 
+    CAS 
+    
+                    Google Scholar 
+                Gatesoupe FJ (1999) The Use of Probiotics in Aquaculture. Aquaculture 180:147-165. https://doi.org/10.1016/S0044-8486(99)00187-8Ghosh S, Sinha A, Sahu C (2008a) Dietary probiotic supplementation on growth and health of live-bearing ornamental fishes. Aquac Nutr 14:289–299. https://doi.org/10.1111/j.1365-2095.2007.00529.xArticle 
+    CAS 
+    
+                    Google Scholar 
+                Ghosh S, Sinha A, Sahu C (2008b) Bioaugmentation in the growth and water quality of livebearing ornamental fishes. Aquac Int 16:393–403. https://doi.org/10.1007/s10499-007-9152-8Article 
+    
+                    Google Scholar 
+                Ghosh K, Banerjee S, Moon UM, Khan HA, Dutta D (2017) Evaluation of gut associated extracellular enzyme-producing and pathogen inhibitory microbial community as potential probiotics in Nile tilapia, Oreochromis niloticus. Int J Aquacult 7:143–158. https://doi.org/10.5376/ija.2017.07.0023Article 
+    
+                    Google Scholar 
+                Ghosh K, Ray AK, Ringø E (2019) Applications of plant ingredients for tropical and sub-tropical finfish: possibilities and challenges. Rev Aquac 11:793–815. https://doi.org/10.1111/raq.12258Article 
+    
+                    Google Scholar 
+                Gobi N, Malaikozhundan B, Sekar V, Shanthi S, Vaseeharan B, Jayakumar R, Nazar AK (2016) GFP tagged Vibrio parahaemolyticus Dahv2 infection and the protective effects of the probiotic Bacillus licheniformis Dahb1 on the growth, immune and antioxidant responses in Pangasius hypophthalmus. Fish Shellfish Immun 52:230–238. https://doi.org/10.1016/j.fsi.2016.03.006Article 
+    CAS 
+    
+                    Google Scholar 
+                Goda AM, Omar EA, Srour TM, Kotiet AM, El-Haroun E, Davies SJ (2018) Effect of diets supplemented with feed additives on growth, feed utilization, survival, body composition and intestinal bacterial load of early weaning European seabass, Dicentrarchus labrax post larvae. Aquac Int 26:169–183. https://doi.org/10.1007/s10499-017-0200-8Article 
+    CAS 
+    
+                    Google Scholar 
+                Goodwin AE, Roy JS, Grizzle JM, Goldsby MT (1994) Bacillus mycoides: a bacterial pathogen of channel catfish. Dis Aquat Org 18:173–179Article 
+    
+                    Google Scholar 
+                Graumann P (2012) Bacillus: cellular and molecular biology, 2ndedn. Caister Academic PressGreen DH, Wakeley PR, Page A, Barnes A, Baccigalupi L, Ricca E, Cutting SM (1999) Characterization of two Bacillus probiotics. Appl Environ Microbiol 65:4288–4291. https://doi.org/10.1128/AEM.65.9.4288-4291.1999Article 
+    CAS 
+    PubMed 
+    PubMed Central 
+    
+                    Google Scholar 
+                Gullian M, Thompson F, Rodriguez J (2004) Selection of probiotic bacteria and study of their immunostimulatory effect in Penaeus vannamei. Aquaculture 233:1–14Article 
+    
+                    Google Scholar 
+                Han Y, Chen F, Li N, Zhu B, Li X (2010) Bacillus marcorestinctum sp. nov, a novel soil acyl homoserine lactone quorum-sensing signal quenching bacterium. Int J Mol Sci 11:507–520. https://doi.org/10.3390/ijms11020507Article 
+    CAS 
+    PubMed 
+    PubMed Central 
+    
+                    Google Scholar 
+                Hanson LA, Yolken RH (1999) Probiotics, other nutritional factors, and intestinal microflora. In Nestle Nutrition Workshop, Lippincott-Raven, Beijing, China
+                    Google Scholar 
+                Hasan MT, Jang WJ, Kim H, Lee BJ, Kim KW, Hur SW, Lim SG, Bai SC, Kong IS (2018) Synergistic effects of dietary Bacillus sp. SJ-10 plus β-glucooligosaccharides as a synbiotic on growth performance, innate immunity and streptococcosis resistance in olive flounder (Paralichthys olivaceus). Fish Shellfish Immun. https://doi.org/10.1016/j.fsi.2018.09.002Hassaan MS, Soltan MA, Jarmołowicz S, Abdo HS (2018) Combined effects of dietary malic acid and Bacillus subtilis on growth, gut microbiota and blood parameters of Nile tilapia (Oreochromis niloticus). Aquac Nutr 24:83–93. https://doi.org/10.1111/anu.12536Article 
+    CAS 
+    
+                    Google Scholar 
+                Haung HJ (2003) Important tools to the success of shrimp aquaculture-aeration and the applications of tea seed cake and probiotics. Aquac Int 13-16He S, Liu W, Zhou Z, Mao W, Ren P, Marubashi T, Ringo E (2011) Evaluation of probiotic strain Bacillus subtilis C-3102 as a feed supplement for koi carp (Cyprinus carpio). J Aquac Res Dev 1:005
+                    Google Scholar 
+                He S, Zhang Y, Xu L, Yang Y, Marubashi T, Zhou Z, Yao B (2013) Effects of dietary Bacillus subtilis C-3102 on the production, intestinal cytokine expression and autochthonous bacteria of hybrid tilapia Oreochromis niloticus × Oreochromis aureus. Aquaculture 412:125–130. https://doi.org/10.1016/j.aquaculture.2013.06.028Article 
+    CAS 
+    
+                    Google Scholar 
+                Henriques AO, Moran CP (2000) Structure and assembly of the bacterial endospore coat. Methods Enzymol 20:95–110. https://doi.org/10.1006/meth.1999.0909Article 
+    CAS 
+    
+                    Google Scholar 
+                Hoffmann T, Frankenberg N, Marino M, Jahn D (1998) Ammonification in Bacillus subtilis utilizing dissimilatory nitrite reductase is dependent on resDE. J Bacteriol 180:186–189. https://doi.org/10.1128/JB.180.1.186-189.1998Article 
+    CAS 
+    PubMed 
+    PubMed Central 
+    
+                    Google Scholar 
+                Hong HA, Duc H, Cutting SM (2005) The use of bacterial spore formers as probiotics. FEMS Microbiol Rev 29:813–835. https://doi.org/10.1016/j.femsre.2004.12.001Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Irianto A, Austin B (2002a) Use of probiotics to control furunculosis in rainbow trout, Oncorhynchus mykiss (Walbaum). J Fish Dis 25:333–342. https://doi.org/10.1046/j.1365-2761.2002.00375.xArticle 
+    CAS 
+    
+                    Google Scholar 
+                Irianto A, Austin B (2002b) Probiotics in aquaculture. J Fish Dis 25:633–642. https://doi.org/10.1046/j.1365-2761.2002.00422.xArticle 
+    
+                    Google Scholar 
+                Irianto A, Austin B (2003) Use of dead probiotic cells to control furunculosis in rainbow trout, Onchorhynchus mykiss (Walbaum). J Fish Dis 26:59–62. https://doi.org/10.1046/j.1365-2761.2003.00414.xArticle 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Itami T, Toshiaki AM, Tokushige K, Kubono K, Nakagawa A, Takeno N, Nishimura H, Maeda M, Kondo M, Takahashi Y (1998) Enhancement of disease resistance of Kuruma shrimp, Penaeus japonicus, after oral administration of peptidoglycan derived from Bifidobacterium thermophilum. Aquaculture 164:277–288. https://doi.org/10.1016/S0044-8486(98)00193-8Article 
+    CAS 
+    
+                    Google Scholar 
+                Jadhav HP, Shaikh SS, Sayyed RZ (2017) Role of hydrolytic enzymes of rhizoflora in biocontrol of fungal phytopathogens: an overview. In Rhizotrophs: Plant growth promotion to bioremediation. Springer, Singapore, pp 183–203Book 
+    
+                    Google Scholar 
+                Jamal MT, Abdulrahman IA, Al Harbi M, Chithambaran S (2019) Probiotics as alternative control measures in shrimp aquaculture: a review. J Appl Biol Biotechnol 7:69–77. https://doi.org/10.7324/JABB.2019.70313Article 
+    CAS 
+    
+                    Google Scholar 
+                John EM, Krishnapriya K, Sankar TV (2020) Treatment of ammonia and nitrite in aquaculture waste water by an assembled bacterial consortium. Aquaculture 526:735390. https://doi.org/10.1016/j.aquaculture.2020.735390Article 
+    CAS 
+    
+                    Google Scholar 
+                Kalia VC, Raju SC, Purohit HJ (2011) Genomic analysis reveals versatile organisms for quorum quenching enzymes: acyl-homoserine lactone-acylase and -lactonase. Open Microbiol J 5:1–13. https://doi.org/10.2174/1874285801105010001Article 
+    CAS 
+    PubMed 
+    PubMed Central 
+    
+                    Google Scholar 
+                Kavitha M, Raja M, Perumal P (2018) Evaluation of probiotic potential of Bacillus spp. isolated from the digestive tract of freshwater fish Labeo calbasu (Hamilton, 1822). Aquac Rep 11:59–69. https://doi.org/10.1016/j.aqrep.2018.07.001Article 
+    
+                    Google Scholar 
+                Keysami MA, Saad CR, Sijam K, Daud HM, Alimon AR (2007) Effect of Bacillus subtilis on growth development and survival of larvae Macrobrachium rosenbergii (de Man). Aquac Nutr 13:131–136. https://doi.org/10.1111/j.1365-2095.2007.00463.xArticle 
+    
+                    Google Scholar 
+                Khan R, Shen F, Khan K, Liu LX, Wu HH, Luo JQ, Wan YH (2016) Biofouling control in a membrane filtration system by a newly isolated novel quorum quenching bacterium, Bacillus methylotrophicus sp. WY. RSC Adv 6:28895–28903Article 
+    CAS 
+    
+                    Google Scholar 
+                Kim DH, Austin B (2006) Cytokine expression in leucocytes and gut cells of rainbow trout, Oncorhynchus mykiss Walbaum, induced by probiotics. Vet Immunol Immunopathol 114:297–304. https://doi.org/10.1016/j.vetimm.2006.08.015Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Koch G, Jimenez PN, Cool RH, Quax WJ (2014) Deinococcus radiodurans can interfere with quorum sensing by producing an AHL-acylase and an AHL-lactonase. FEMS Microbiol Lett 356:62–70. https://doi.org/10.1111/1574-6968.12479Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Krummenauer D, Peixoto S, Cavalli RO, Poersch LH, Wasielesky W Jr (2011) Super intensive culture of white shrimp, Litopenaeus vannamei, in a biofloc technology system in southern Brazil at different stocking densities. J World Aquacult Soc 42:726–733Article 
+    
+                    Google Scholar 
+                Kuebutornye FKA, Abarikea ED, Lua Y (2019) A review on the application of Bacillus as probiotics in Aquaculture. Fish Shellfish Immun 87:820–828. https://doi.org/10.1016/j.fsi.2019.02.010Article 
+    CAS 
+    
+                    Google Scholar 
+                Kumar R, Mukherjee SC, Prasad KP, Pal AK (2006) Evaluation of Bacillus subtilis as a probiotic to Indian major carp Labeo rohita (Ham.). Aquac Res 37:1215–1221. https://doi.org/10.1111/j.1365-2109.2006.01551.xArticle 
+    
+                    Google Scholar 
+                Kumar R, Mukherjee SC, Ranjan R, Nayak SK (2008) Enhanced innate immune parameters in Labeo rohita (Ham.) following oral administration of Bacillus subtilis. Fish Shellfish Immun 24:168–172. https://doi.org/10.1016/j.fsi.2007.10.008Article 
+    CAS 
+    
+                    Google Scholar 
+                Kumar V, Roy S, Meena DK, Sarkar UK (2016) Application of probiotics in shrimp aquaculture: importance, mechanisms of action, and methods of administration. Rev Fish Sci Aquac 24:342–368. https://doi.org/10.1080/23308249.2016.1193841Article 
+    
+                    Google Scholar 
+                La Ragione RM, Woodward MJ (2003) Competitive exclusion by Bacillus subtilis spores of Salmonella enterica serotype Enteritidis and Clostridium perfringens in young chickens. Vet Microbiol 94:245–256Article 
+    PubMed 
+    
+                    Google Scholar 
+                Lalloo R, Ramchuran S, Ramduth D, Görgens J, Gardiner N (2007) Isolation and selection of Bacillus spp. as potential biological agents for enhancement of water quality in culture of ornamental fish. J Appl Microbiol 103:1471–1479. https://doi.org/10.1111/j.1365-2672.2007.03360.xArticle 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Lalloo R, Moonsamy G, Ramchuran S, Görgens J, Gardiner N (2010) Competitive exclusion as a mode of action of a novel Bacillus cereus aquaculture biological agent. Lett Appl Microbiol 50:563–570. https://doi.org/10.1111/j.1472-765X.2010.02829.xArticle 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Laranja JLQ, Amar EC, Ludevese-Pascual GL, Niu Y, Geaga MJ, De Schryver P, Bossier PA (2017) Probiotic Bacillus strain containing amorphous poly-betahydroxybutyrate (PHB) stimulates the innate immune response of Penaeus monodon post larvae. Fish Shellfish Immunol 68:202–210. https://doi.org/10.1016/j.fsi.2017.07.023Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Lee SJ, Park SY, Lee JJ, Yum DY, Koo BT, Lee JK (2002) Genes encoding the N-acyl homoserine lactone-degrading enzyme are widespread in many subspecies of Bacillus thuringiensis. Appl Environ Microbiol 68:3919–3924. https://doi.org/10.1128/AEM.68.8.3919-3924.2002Article 
+    CAS 
+    PubMed 
+    PubMed Central 
+    
+                    Google Scholar 
+                Lee NK, Yeo IC, Park JW, Kang BS, Hahm YT (2010) Isolation and characterization of a novel analyte from Bacillus subtilis SC-8 antagonistic to Bacillus cereus. J Biosci Bioeng 110:298–303Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Lee JM, Jang WJ, Hasan MT, Lee BJ, Kim KW, Lim SG, Han HS, Kong IS (2019) Characterization of a Bacillus sp. isolated from fermented food and its synbiotic effect with barley β-glucan as a biocontrol agent in the aquaculture industry. Appl Microbiol Biotechnol 103:1429–1439. https://doi.org/10.1007/s00253-018-9480-9Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Li J, Wu ZB, Zhang Z, Zha JW, Qu SY, Qi XZ, Wang GX, Ling F (2019) Effects of potential probiotic Bacillus velezensis K2 on growth, immunity and resistance to Vibrio harveyi infection of hybrid grouper (Epinephelus lanceolatus♂ x E. fuscoguttatus♀). Fish Shellfish Immunol 93:1047–1055. https://doi.org/10.1016/j.fsi.2019.08.047Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Liu F, Han W (2004) Reuse strategy of wastewater in prawn nursery by microbial remediation. Aquaculture 230:281–296. https://doi.org/10.1016/j.aquaculture.2003.09.033Article 
+    
+                    Google Scholar 
+                Liu CH, Chiu CS, Ho PL, Wang SW (2009) Improvement in the growth performance of white shrimp, Litopenaeus vannamei, by a protease-producing probiotic, Bacillus subtilis E20, from natto. J Appl Microbiol 107:1031–1141. https://doi.org/10.1111/j.1365-2672.2009.04284.xArticle 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Liu CH, Chiu CH, Wang SW, Cheng W (2012) Dietary administration of the probiotic, Bacillus subtilis E20, enhances the growth, innate immune responses, and disease resistance of the grouper, Epinephelus coioides. Fish Shellfish Immun 33:699–706. https://doi.org/10.1016/j.fsi.2012.06.012Article 
+    CAS 
+    
+                    Google Scholar 
+                Llario F, Falco S, Sebastiá-Frasquet MT, Escrivá J, Rodilla M, Poersch LH (2019) The role of Bacillus amyloliquefaciens on Litopenaeus vannamei during the maturation of a biofloc System. J Mar Sci Eng 7:228. https://doi.org/10.3390/jmse7070228Article 
+    
+                    Google Scholar 
+                Lopes RB, Olinda RA, Souza BA, Cyrino JE, Dias CT, Queiroz JF, Tavares LH (2011) Efficiency of bioaugmentation in the removal of organic matter in aquaculture systems. Braz J Biol 71:409–419. https://doi.org/10.1590/S1519-69842011000300010Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Lu L, Tan H, Luo G, Liang W (2012) The effects of Bacillus subtilis on nitrogen recycling from aquaculture solid waste using heterotrophic nitrogen assimilation in sequencing batch reactors. Bioresour Technol 124:180–185. https://doi.org/10.1016/j.biortech.2012.07.084Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Lunden T, Miettinen S, Lonnstorm LG, Lilius EM, Bylund G (1998) Influence of oxytetracycline and oxolinic acid on the immune response of rainbow trout (Oncorhynchus mykiss). Fish Shellfish Immun 8:217–230. https://doi.org/10.1006/fsim.1998.0142Article 
+    
+                    Google Scholar 
+                Luo Z, Bai XH, Chen CF (2014) Integrated application of two different screening strategies to select potential probiotics from the gut of channel catfish Ictalurus punctatus. Fish Sci 80:1269–1275Article 
+    CAS 
+    
+                    Google Scholar 
+                Makridis P, Martins S, Reis J, Dinis MT (2008) Use of probiotic bacteria in the rearing of Senegalese sole (Solea senegalensis) larvae. Aquac Res 39:627–634. https://doi.org/10.1111/j.1365-2109.2008.01933.xArticle 
+    
+                    Google Scholar 
+                Mandal SK, Sigh RP, Patel V (2011) Isolation and characterization of exopolysaccharide secreted by a toxic dinoflagellate, Amphidinium carterae Hulburt 1957 and its probable role in harmful algal blooms (HABs). Microb Ecol 62:518–527. https://doi.org/10.1007/s00248-011-9852-5Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Mazanko MS, Makarenko MS, Chistyakov VA, Usatov AV, Prazdnova EV, Bren AB, Gorlov IF, Komarova ZB, Weeks R, Chikindas ML (2019) Probiotic intake increases the expression of vitellogenin genes in laying hens. Probiotics Antimicro 11:1324–1329. https://doi.org/10.1007/s12602-019-9519-yArticle 
+    CAS 
+    
+                    Google Scholar 
+                McKeen CD, Reilly CC, Pusey PL (1985) Production and partial characterization of antifungal substances antagonistics to Monilinia fructicola from Bacillus subtilis. Phytopathology 76:136–139. https://doi.org/10.1016/j.soilbio.2014.03.012Article 
+    CAS 
+    
+                    Google Scholar 
+                Meidong R, Khotchanalekha K, Doolgindachbaporn S, Nagasawa T, Nakao M, Sakai K, Tongpim S (2018) Evaluation of probiotic Bacillus aerius B81e isolated from healthy hybrid catfish on growth, disease resistance and innate immunity of Pla-mong Pangasius bocourti. Fish Shellfish Immun 73:1–10. https://doi.org/10.1016/j.fsi.2017.11.032Article 
+    CAS 
+    
+                    Google Scholar 
+                Meng R, He LS, Xi BD, Hu X, Li YY (2009) Experimental study on purifying aquaculture wastewater between Bacillus and nitrifying bacteria. Environ Sci Technol 32:28–31CAS 
+    
+                    Google Scholar 
+                Merrifield DL, Harper GM, Dimitroglou A, Ringø E, Davies SJ (2010) Possible influence of probiotic adhesion to intestinal mucosa on the activity and morphology of rainbow trout (Oncorhynchus mykiss) enterocytes. Aquac Res 39:603–618. https://doi.org/10.1111/j.1365-2109.2009.02397.xArticle 
+    
+                    Google Scholar 
+                Mohammadi G, Rafiee G, Abdelrahman HA (2020) Effects of dietary Lactobacillus plantarum (KC426951) in biofloc and stagnant-renewal culture systems on growth performance, mucosal parameters, and serum innate responses of Nile tilapia Oreochromis niloticus. Fish Physiol Biochem 46:1167–1181. https://doi.org/10.1007/s10695-020-00777-wArticle 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Mohapatra S, Chakraborty T, Kumar V, Deboeck G, Mohanta KN (2012) Aquaculture and stress management: a review of probiotic intervention. J Anim Physiol Anim Nutr 97:405–430. https://doi.org/10.1111/j.1439-0396.2012.01301.xArticle 
+    CAS 
+    
+                    Google Scholar 
+                Mordenti A, Martelli G (1999) Sporogenic probiotics in pig farming. Rivista di Suinicoltura 40:30–41
+                    Google Scholar 
+                Moreira SD, Medeiros SS, Pereira LL, Romano LA, Wasielesky W, Cupertino BE (2011) The use of probiotics during the nursery rearing or the pink shrimp Farfantepenaeus brasiliensis (Latreille, 1817) in a zero exchange system. Aquac Res 43:1828–1837. https://doi.org/10.1111/j.1365-2109.2011.02992.xArticle 
+    
+                    Google Scholar 
+                Moriarty DJW (1998) Control of luminous Vibrio species in penaeid aquaculture ponds. Aquaculture164:351–358. https://doi.org/10.1016/S0044-8486(98)00199-9Muhammad SA, Ahmad S, Hameed A (2009) Antibiotic production by thermophilic Bacillus specie SAT-4. Pak J Pharm Sci 22:339–345CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Mukherjee A, Dutta D, Banerjee S, Ringo E, Breines EM, Hareide E, Chandra G, Ghosh K (2017) Culturable autochthonous gut bacteria in rohu, Labeorohita, In vitro growth inhibition against pathogenic Aeromonas spp., stability in gut, bio-safety and identification by 16S rRNA gene sequencing. Symbiosis 73:165–177. https://doi.org/10.1007/s13199-017-0474-7Article 
+    CAS 
+    
+                    Google Scholar 
+                Mukherjee A, Chandra G, Ghosh K (2019) Single or conjoint application of autochthonous Bacillus strains as potential probiotics: effects on growth, feed utilization, immunity and disease resistance in Rohu, Labeo rohita (Hamilton). Aquaculture 512:734302. https://doi.org/10.1016/j.aquaculture.2019.734302Article 
+    CAS 
+    
+                    Google Scholar 
+                Myklestad SM (1995) Release of extracellular products by phytoplankton with special emphasis on polysaccharides. Sci Total Environ 165:155–164. https://doi.org/10.1016/0048-9697(95)04549-GArticle 
+    CAS 
+    
+                    Google Scholar 
+                Myo EM, Liu B, Ma J, Shi L, Jiang M, Zhang K, Ge B (2019) Evaluation of Bacillus velezensis NKG-2 for bio-control activities against fungal diseases and potential plant growth. Biol Control 134:23–31. https://doi.org/10.1016/j.biocontrol.2019.03.017Article 
+    
+                    Google Scholar 
+                Nakano T (2007) Microorganisms. In: Nakagawa H, Sato M, Gatlin DM (eds) Dietary supplements for the health and quality of cultured fish, 3rd edn. CAB International, London, pp 86–109Chapter 
+    
+                    Google Scholar 
+                Nakano MM, Hoffmann T, Zhu Y, Jahn D (1998) Nitrogen and oxygen regulation of Bacillus subtilisnas DEF encoding NADH-dependent nitrite reductase by TnrA and ResDE. J Bacteriol 180:5344–5350. https://doi.org/10.1128/JB.180.20.5344-5350.1998Article 
+    CAS 
+    PubMed 
+    PubMed Central 
+    
+                    Google Scholar 
+                Nandi A, Dan SK, Banerjee G, Ghosh P, Ghosh K, Ringø E, Ray AK (2017a) Probiotic potential of autochthonous bacteria isolated from the gastrointestinal tract of four freshwater teleost. Probiotics Antimicro 9:12–21Article 
+    
+                    Google Scholar 
+                Nandi A, Banerjee G, Dan SK, Ghosh P, Ghosh K, Ray AK (2017b) Screening of autochthonous intestinal microbiota as candidate probiotics isolated from four freshwater teleosts. Curr Sci 113:767–773Article 
+    CAS 
+    
+                    Google Scholar 
+                Nandi A, Banerjee G, Dan SK, Ghosh K, Ray AK (2017c) Evaluation of in vivo probiotic efficiency of Bacillus amyloliquefaciens in Labeo rohita challenged by pathogenic strain of Aeromonas hydrophila MTCC 1739. probiotics. Antimicro 10:391–597. https://doi.org/10.1007/s12602-017-9310-xArticle 
+    CAS 
+    
+                    Google Scholar 
+                Natrah FM, Bossier P, Sorgeloos P, Yusoff FM, Defoirdt T (2014) Significance of microalgal–bacterial interactions for aquaculture. Rev Aquac 6:48–61. https://doi.org/10.1111/raq.12024Article 
+    
+                    Google Scholar 
+                Nayak SK (2010) Probiotics and immunity: a fish perspective. Fish Shellfish Immun 29:2–14. https://doi.org/10.1016/j.fsi.2010.02.017Article 
+    CAS 
+    
+                    Google Scholar 
+                Nayak SK (2020) Multifaceted applications of probiotic Bacillus species in aquaculture with special reference to Bacillus subtilis. Rev Aquac 12:1–45. https://doi.org/10.1111/raq.12503Article 
+    
+                    Google Scholar 
+                Nayak SK, Mukherjee SC (2011) Partial purification and characterization of inhibitory substance of Bacillus subtilis against common bacterial fish pathogens. Isr J Aquac 63:1–5
+                    Google Scholar 
+                Nayak SK, Swain P, Mukherjee SC (2007) Effect of dietary supplementation of probiotic and vitamin C on the immune response of Indian major carp, Labeo rohita (Ham). Fish Shellfish Immun 23:892–896. https://doi.org/10.1016/j.fsi.2007.02.008Article 
+    CAS 
+    
+                    Google Scholar 
+                Nayak S, Limsuwan C, Chuchird N, Punpang S (2012) A study on the effect of Bacillus spp to control pathogenic bacteria in aquaculture. Fish Res Bull Kasetsart Univ 36:1–13
+                    Google Scholar 
+                Newaj-Fyzul A, Austin B (2015) Probiotics, immunostimulants, plant products and oral vaccines, and their role as feed supplements in the control of bacterial fish diseases. J Fish Dis 38:937–955. https://doi.org/10.1111/jfd.12313Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Newaj-Fyzul A, Adesiyun AA, Mutani A, Ramsubhag A, Brunt J, Austin B (2007) Bacillus subtilis AB1 controls Aeromonas infection in rainbow trout (Oncorhynchus mykiss, Walbaum). J Appl Microbiol 103:1699–1706. https://doi.org/10.1111/j.1365-2672.2007.03402.xArticle 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Nicholson WL, Munakata N, Horneck G, Melosh HJ, Setlow P (2000) Resistance of Bacillus endospores to extreme terrestrial and extraterrestrial environments. Microbiol Mol Biol Rev 64:548–572. https://doi.org/10.1128/MMBR.64.3.548-572.2000Article 
+    CAS 
+    PubMed 
+    PubMed Central 
+    
+                    Google Scholar 
+                Nimrat S, Suksawat S, Boonthai T, Vuthiphandchai V (2012) Potential Bacillus probiotics enhance bacterial numbers, water quality and growth during early development of white shrimp (Litopenaeus vannamei). Vet Microbiol 159:443–450. https://doi.org/10.1016/j.vetmic.2012.04.029Article 
+    PubMed 
+    
+                    Google Scholar 
+                Nithya C, Aravindraja C, Pandian SK (2010) Bacillus pumilus of Palk Bay origin inhibits quorum-sensing-mediated virulence factors in Gram-negative bacteria. Res Microbiol 161:293–304. https://doi.org/10.1016/j.resmic.2010.03.002Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Olmos J, Acosta M, Mendoza G, Pitones V (2020) Bacillus subtilis, an ideal probiotic bacterium to shrimp and fish aquaculture that increase feed digestibility, prevent microbial diseases, and avoid water pollution. Arch Microbiol 202:427–435. https://doi.org/10.1007/s00203-019-01757-2Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Pan J, Huang T, Yao F, Huang Z, Powell CA, Qiu S, Guan X (2008) Expression and characterization of aiiA gene from Bacillus subtilis BS-1. Microbiol Res 163:711–716. https://doi.org/10.1016/j.micres.2007.12.002Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Panigrahi A, Das RR, Sivakumar MR, Saravanan A, Saranya C, Sudheer NS, Vasagam KK, Mahalakshmi P, Kannappan S, Gopikrishna G (2020) Bio-augmentation of heterotrophic bacteria in biofloc system improves growth, survival, and immunity of Indian white shrimp Penaeus indicus. Fish shellfish Immun 98:477–487. https://doi.org/10.1016/j.fsi.2020.01.021Article 
+    CAS 
+    
+                    Google Scholar 
+                Patterson JA, Burkholder KM (2003) Application of prebiotics and probiotics in poultry production. Poult Sci J 82:627–631Article 
+    CAS 
+    
+                    Google Scholar 
+                Peng M, Zhang Y, Song Z (2019) Isolation and characterization of a Bacillus spp. against Vibrio Parahaemolyticus from shrimp culture ponds. Int. J Microbiol Biotechnol 4:29
+                    Google Scholar 
+                Prieto ML, O’Sullivan L, Tan SP, McLoughlin P, Hughes H, O’Connor PM, Cotter PD, Lawlor PG, Gardiner GE (2012) Assessment of the bacteriocinogenic potential of marine bacteria reveals lichenicidin production by seaweed derived Bacillus spp. Mar Drugs 10:2280–2299Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Qiao Z, Sun R, Wu Y, Hu S, Liu X, Chan J, Mi X (2020) Characteristics and metabolic pathway of the bacteria for heterotrophic nitrification and aerobic denitrification in aquatic ecosystems. Environ Res 191:110069. https://doi.org/10.1016/j.envres.2020.110069Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Queiroz JF, Boyd CE (1998) Effects of a bacterial inoculum in channel catfish ponds. J World Aquacult Soc 29:67–73. https://doi.org/10.1111/j.1749-7345.1998.tb00300.xArticle 
+    
+                    Google Scholar 
+                Raaijmakers JM, De Bruijn I, Nybroe O, Ongena M (2010) Natural functions of lipopeptides from Bacillus and Pseudomonas: more than surfactants and antibiotics. FEMS Microbiol Rev 34:1037–1062Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Raida MK, Larsen JL, Nielsen ME, Buchmann K (2003) Enhanced resistance of rainbow trout, Oncorhynchus mykiss (Walbaum), against Yersinia ruckeri challenge following oral administration of Bacillus subtilis and B. licheniformis (BioPlus2B). J Fish Dis 26:495–498. https://doi.org/10.1046/j.1365-2761.2003.00480.xArticle 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Rajesh D, Karthikeyan S, Jayaraman G (2012) Isolation and partial characterization of a new bacteriocin from Bacillus pumilus DR2 isolated from seawater. CJM 1:33–41
+                    Google Scholar 
+                Ramesh D, Souissi S (2018) Effects of potential probiotic Bacillus subtilis KADR1 and its subcellular components on immune responses and disease resistance in Labeo rohita. Aquac Res 49:367–377. https://doi.org/10.1111/are.13467Article 
+    CAS 
+    
+                    Google Scholar 
+                Ran C, Carrias A, Williams MA, Capps N, Dan BC, Newton JC, Kloepper JW, Ooi EL, Browdy CL, Terhune JS, Liles MR (2012) Identification of Bacillus strains for biological control of catfish pathogens. PLoS One 7:e45793. https://doi.org/10.1371/journal.pone.0045793Article 
+    CAS 
+    PubMed 
+    PubMed Central 
+    
+                    Google Scholar 
+                Reda RM, Selim KM (2015) Evaluation of Bacillus amyloliquefaciens on the growth performance, intestinal morphology, hematology and body composition of Nile tilapia, Oreochromis niloticus. Aquac Int 23:203–217. https://doi.org/10.1007/s10499-014-9809-zArticle 
+    CAS 
+    
+                    Google Scholar 
+                Rengpipat S, Phianphak W, Piyatiratitivorakul S, Menasveta P (1998) Effects of a probiotic bacterium on black tiger shrimp Penaeus monodon survival and growth. Aquaculture 167:301–313. https://doi.org/10.1016/S0044-8486(98)00305-6Article 
+    
+                    Google Scholar 
+                Rengpipat S, Rukpratanporn S, Piyatiratitivorakul S, Menasaveta P (2000) Immunity enhancement in black tiger shrimp (Penaeus monodon) by a probiont bacterium (Bacillus S11). Aquaculture 191:271–288. https://doi.org/10.1016/S0044-8486(00)00440-3Article 
+    CAS 
+    
+                    Google Scholar 
+                Ringø E, Myklebust R, Mayhew TM, Olsen RE (2007) Bacterial translocation and pathogenesis in the digestive tract of larvae and fry. Aquaculture 268:251–264. https://doi.org/10.1016/j.aquaculture.2007.04.047Article 
+    
+                    Google Scholar 
+                Ringø E, Van Doan H, Lee SH, Soltani M, Hoseinifar SH, Harikrishnan R, Song SK (2020) Probiotics, lactic acid bacteria and bacilli: interesting supplementation for aquaculture. J Appl Microbiol. https://doi.org/10.1111/jam.14628Romero D, de Vicente A, Rakotoaly RH, Dufour SE, Veening JW, Arrebola E, Cazorla FM, Kuipers OP, Paquot M, Pérez-García A (2007) The iturin and fengycin families of lipopeptides are key factors in antagonism of Bacillus subtilis toward Podosphaera fusca. Mol Plant-Microbe Interact 20:430–440. https://doi.org/10.1094/MPMI-20-4-0430Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Romero M, Diggle SP, Heeb S, Cámara M, Otero A (2008) Quorum quenching activity in Anabaena sp. PCC 7120: identification of AiiC, a novel AHL-acylase. FEMS Microbiol Lett 280:73–80. https://doi.org/10.1111/j.1574-6968.2007.01046.xArticle 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Romero M, Martin-Cuadrado AB, Roca-Rivada A, Cabello AM, Otero A (2011) Quorum quenching in cultivable bacteria from dense marine coastal microbial communities. FEMS Microbiol Ecol 75:205–217. https://doi.org/10.1111/j.1574-6941.2010.01011.xArticle 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Rosovitz MJ, Voskuil MI, Chambliss GH (1998) Bacillus. In: Balows A, Duerden BI (eds) Systematic Bacteriology. Arnold Press, London, pp 709–720
+                    Google Scholar 
+                Rurangwa E, Verdegem MCJ (2014) Microorganisms in recirculating aquaculture systems and their management. Rev Aquac 7:117–130. https://doi.org/10.1111/raq.12057Article 
+    
+                    Google Scholar 
+                Sakr MM, Aboshanab KMA, Aboulwafa MM, Hassouna NAH (2013) Characterization and complete sequence of lactonase enzyme from Bacillus weihenstephanensis isolate P65 with potential activity against acyl homoserine lactone signal molecules. Biomed Res Int. https://doi.org/10.1155/2013/192589Samani MN, Jafaryan H, Gholipour H, Harsij M, Farhangi M (2016) Effect of different concentration of profitable Bacillus on bioremediation of common carp (Cyprinus carpio) pond discharge. Iran J Aquat Anim Health 2:44–54 http://ijaah.ir/article-1-122-en.htmlArticle 
+    
+                    Google Scholar 
+                Sánchez-Ortiz AC, Mazón-Suástegui JM, Flores-Miranda MD, Luna-González A, Ochoa N, Melgar-Valdés CE, Campa-Córdova ÁI (2020) Probiotic bacterium and microalga interaction on rearing kumamoto oyster Crassostrea sikamea spat. Curr Microbiol 10:1–8. https://doi.org/10.1007/s00284-020-02076-2Article 
+    CAS 
+    
+                    Google Scholar 
+                Sanders ME, Morelli L, Tompkins TA (2003) Spore formers as human probiotics: Bacillus, Sporolactobacillus and Brevibacillus. Compr Rev Food Sci Food Saf 2:101–110. https://doi.org/10.1111/j.1541-4337.2003.tb00017.xArticle 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Sangma T, Kamilya D (2015) Dietary Bacillus subtilis FPTB13 and chitin, single or combined, modulate systemic and cutaneous mucosal immunity and resistance of catla, Catla catla (Hamilton) against edwardsiellosis. Comp Immunol Microbiol Infect Dis 43:8–15. https://doi.org/10.1016/j.cimid.2015.09.003Article 
+    PubMed 
+    
+                    Google Scholar 
+                Sansinenea E (2019) Bacillus spp. As plant growth-promoting bacteria. In: Singh H, Keswani C, Reddy M, Sansinenea E, García-Estrada C. (eds) Secondary Metabolites of Plant Growth Promoting Rhizo-microorganisms. Springer, Singapore 11:225–237. https://doi.org/10.1007/978-981-13-5862-311Article 
+    
+                    Google Scholar 
+                Schneitz C, Mead G (2000) Competitive exclusion. In: Wray C, Wray A (eds) Salmonella in Domestic Animals. CAB International, Wallingford, pp 301–322Chapter 
+    
+                    Google Scholar 
+                Scotts P (1993) Therapy in aquaculture. In: Brown L (ed) Aquaculture for Veterinarians. Pergamon Press, Oxford, UK, pp 131–152
+                    Google Scholar 
+                Senok AC, Ismaeel AY, Botta GA (2005) Probiotics: facts and myths. Clin Microbiol Infect 11:958–966. https://doi.org/10.1111/j.1469-0691.2005.01228.xArticle 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Shaheen AA, Eissa N, Abou-El-Gheit EN, Yao H, Wang HP (2014) Probiotic effect on molecular antioxidant profiles in yellow perch, Perca flavescens. Glob J Fish Aquac Res 1:16–29
+                    Google Scholar 
+                Shaligram NS, Singhal RS (2010) Surfactin-a review on biosynthesis, fermentation, purification and applications. Food Technol Biotechnol 48:119–134CAS 
+    
+                    Google Scholar 
+                Sheikhzadeh N, Karimi PA, Nofouzi K, Heidarieh M, Tayefi-Nasrabadi H (2012) Effects of dietary Ergosan on cutaneous mucosal immune response in rainbow trout (Oncorhynchus mykiss). Fish Shellfish Immun 32:407–410. https://doi.org/10.1016/j.fsi.2011.11.028Article 
+    CAS 
+    
+                    Google Scholar 
+                Shi F, Zi Y, Lu Z, Li F, Yang M, Zhan F, Li Y, Li J, Zhao L, Lin L, Qin Z (2020) Bacillus subtilis H2 modulates immune response, fat metabolism and bacterial flora in the gut of grass carp (Ctenopharyngodon idellus). Fish Shellfish Immun 106:8–20. https://doi.org/10.1016/j.fsi.2020.06.061Article 
+    CAS 
+    
+                    Google Scholar 
+                Silo-Suh LA, Lethbridge BJ, Raffel SJ, He H, Clardy J, Handelsman J (1994) Biological activities of two fungistatic antibiotics produced by Bacillus cereus UW85. Appl Environ Microbiol 60:2023–2030Article 
+    CAS 
+    PubMed 
+    PubMed Central 
+    
+                    Google Scholar 
+                Soltani M, Lymbery A, Song SK, Shekarabi HP (2018) Adjuvant effects of medicinal herbs and probiotics for fish vaccines. Rev Aquac 11:1325–1341. https://doi.org/10.1111/raq.12295Article 
+    
+                    Google Scholar 
+                Soltani M, Ghosh K, Hoseinifar SH, Kumar V, Lymbery AJ, Roy S, Ringø E (2019) Genus Bacillus, promising probiotics in aquaculture: aquatic animal origin, bio-active components, bioremediation and efficacy in fish and shellfish. Rev Fish Sci Aquac 27:331–379. https://doi.org/10.1080/23308249.2019.1597010Article 
+    
+                    Google Scholar 
+                Sugita H, Hirose Y, Matsuo N, Deguchi Y (1998) Production of the antibacterial substance by Baccilus sp. Strain NM 12, an intestinal bacterium of Japanese coastal fish. Aquaculture 165:269–280. https://doi.org/10.1016/S0044-8486(98)00267-1Article 
+    CAS 
+    
+                    Google Scholar 
+                Sun Y, Wen Z, Li X, Meng N, Mi R, Li Y, Li S (2012) Dietary supplement of fructo oligosaccharides and Bacillus subtilis enhances the growth rate and disease resistance of the sea cucumber Apostichopus japonicus (Selenka). Aquac Res 43:1328–1334. https://doi.org/10.1111/j.1365-2109.2011.02936.xArticle 
+    CAS 
+    
+                    Google Scholar 
+                Supono S, Hutabarat J, Prayitno SB (2013) The effect of different C: N and C: P ratio of media on the content of polyhydroxybutyrate in biofloc inoculated with bacterium Bacillus cereus. J Coast Dev 6:114–120
+                    Google Scholar 
+                Suva M, Sureja V, Kheni D (2016) Novel insight on probiotic Bacillus subtilis: mechanism of action and clinical applications. J Curr Res Sci Med 2:65. https://doi.org/10.1177/0731121417719693Article 
+    
+                    Google Scholar 
+                Talib A, Onn KK, Chowdury MA, Din WMW, Yahya K (2016) The beneficial effects of multispecies Bacillus as probiotics in enhancing culture performance for mud crab Scylla paramamosain larval culture. Aquac Int 25:849–866. https://doi.org/10.1007/s10499-016-0070-5Article 
+    
+                    Google Scholar 
+                Tarnecki AM, Wafapoor M, Phillips RN, Rhody NR (2019) Benefits of a Bacillus probiotic to larval fish survival and transport stress resistance. Sci Rep 9:1–11. https://doi.org/10.1038/s41598-019-39316-wArticle 
+    CAS 
+    
+                    Google Scholar 
+                Telli GS, Ranzani-Paiva MJT, Dias DDC, Sussel FR, Ishikawa CM, Tachibana L (2014) Dietary administration of Bacillus subtilis on hematology and non-specific immunity of Nile tilapia Oreochromis niloticus raised at different stocking densities. Fish Shellfish Immun 39:305–311. https://doi.org/10.1016/j.fsi.2014.05.025Article 
+    CAS 
+    
+                    Google Scholar 
+                Tendulkar SR, Saikumari YK, Patel V, Raghotama S, Munshi TK, Balaram P, Chattoo BB (2007) Isolation, purification and characterization of an antifungal molecule produced by Bacillus licheniformis BC98, and its effect on phytopathogen Magnaporthe grisea. J Appl Microbiol 103:2331–2339. https://doi.org/10.1111/j.1365-2672.2007.03501.xArticle 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Tepaamorndech S, Chantarasakha K, Kingcha Y, Chaiyapechara S, Phromson M, Sriariyanun M, Kirschke CP, Huang L, Visessanguan W (2019) Effects of Bacillus aryabhattai TBRC8450 on vibriosis resistance and immune enhancement in Pacific white shrimp, Litopenaeus vannamei. Fish Shellfish immun 86:4–13. https://doi.org/10.1016/j.fsi.2018.11.010Article 
+    CAS 
+    
+                    Google Scholar 
+                Thomas GM, Ward CH, Raymond RL, Wilson JT, Loehr RC (1992) Bioremediation. In: Encyclopedia of Microbiology, Leperberg, J. Ed..London,Academic Press, pp. 369–385Thompson IP, Van Der Gast CJ, Ciric L, Singer AC (2005) Bioaugmentation for bioremediation: the challenge of strain selection. Environ Microbiol 7:909–915. https://doi.org/10.1111/j.1462-2920.2005.00804.xArticle 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Thurlow CM, Williams MA, Carrias A, Ran C, Newman M, Tweedie J, Allison E, Jescovitch LN, Wilson AE, Terhune JS, Liles MR (2019) Bacillus velezensis AP193 exerts probiotic effects in channel catfish (Ictalurus punctatus) and reduces aquaculture pond eutrophication. Aquaculture 503:347–356. https://doi.org/10.1016/j.aquaculture.2018.11.051Article 
+    
+                    Google Scholar 
+                Thy HTT, Tri NN, Quy OM, Fotedar R, Kannika K, Unajak S, Areechon N (2017) Effects of the dietary supplementation of mixed probiotic spores of Bacillus amyloliquefaciens 54A, and Bacillus pumilus 47B on growth, innate immunity and stress responses of striped catfish (Pangasianodon hypophthalmus). Fish Shellfish Immun 60:391–561. https://doi.org/10.1016/j.fsi.2016.11.016Article 
+    CAS 
+    
+                    Google Scholar 
+                Tinh NTN, Dung NV, Trung CT (2013) In vitro characterization of a recombinant AHL-Lactonase from Bacillus cereus isolated from a striped catfish (Pangasianodon hypophthalmus) pond. Indian J Microbiol 53:485–487. https://doi.org/10.1007/s12088-013-0415-yArticle 
+    CAS 
+    PubMed 
+    PubMed Central 
+    
+                    Google Scholar 
+                Tsai CY, Chi CC, Liu CH (2019) The growth and apparent digestibility of white shrimp, Litopenaeus vannamei, are increased with the probiotic, Bacillus subtilis. Aquac Res 50:1475–1481. https://doi.org/10.1111/are.14022Article 
+    CAS 
+    
+                    Google Scholar 
+                Tseng DY, Ho PL, Huang SY, Cheng SC, Shiu YL, Chiu CS, Liu CH (2009) Enhancement of immunity and disease resistance in the white shrimp, Litopenaeus vannamei, by the probiotic, Bacillus subtilis E20. Fish Shellfish Immun 26:339–344. https://doi.org/10.1016/j.fsi.2008.12.003Article 
+    CAS 
+    
+                    Google Scholar 
+                Underwood GJC, Boulcott M, Raines CA, Waldron K (2004) Environmental effects on exopolymer production by marine benthic diatoms: dynamics, changes in composition and pathways of production. J Phycol 40:293–304. https://doi.org/10.1111/j.1529-8817.2004.03076.xArticle 
+    CAS 
+    
+                    Google Scholar 
+                Urdaci MC, Pinchuk I (2004) Antimicrobial activity of Bacillus probiotics. Bacterial spore formers–probiotics and emerging applications. Norfolk, UK: Horizon Bioscience. pp 171-82Van DH, Hoseinifar SH, Ringø E, Ángeles Esteban M, Dadar M, Dawood MA, Faggio C (2020) Host-associated probiotics: a key factor in sustainable aquaculture. Rev Fish Sci Aquac 28:16–42. https://doi.org/10.1080/23308249.2019.1643288Article 
+    
+                    Google Scholar 
+                Van Limbergen H, Top EM, Verstraete W (1998) Bioaugmentation in activated sludge: current features and future perspectives. Appl Microbiol Biotechnol 50:16–23. https://doi.org/10.1007/s002530051250Vaseeharan B, Ramasamy P (2003) Control of pathogenic Vibrio spp. by Bacillus subtilis BT23, a possible probiotic treatment for black tiger shrimp Penaeus monodon. Lett Appl Microbiol 36:83–87. https://doi.org/10.1046/j.1472-765X.2003.01255.xArticle 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Velmurugan S, Palanikumar P, Velayuthani P, Donio MBS, Babu MM, Lelin C, Sudhakar S, Citarasu T (2015) Bacterial white patch disease caused by Bacillus cereus, a new emerging disease in semi-intensive culture of Litopenaeus vannamei. Aquaculture 444:49–54. https://doi.org/10.1016/j.aquaculture.2015.03.017Article 
+    
+                    Google Scholar 
+                Verschuere L, Rombaut G, Sorgeloos P, Verstraete W (2000) Probiotic bacteria as biological control agents in aquaculture. Microbiol Mol Biol R 64:655–671. https://doi.org/10.1128/MMBR.64.4.655-671.2000Article 
+    CAS 
+    
+                    Google Scholar 
+                Vine NG, Leukes WD, Kaiser H (2004) In vitro growth characteristics of five candidate aquaculture probiotics and two fish pathogens grown in fish intestinal mucus. FEMS Microbiol 231:145–152. https://doi.org/10.1016/S0378-1097(03)00954-6Article 
+    CAS 
+    
+                    Google Scholar 
+                Vinoj G, Vaseeharan B, Thomas S, Spiers AJ, Shanthi S (2014) Quorum-quenching activity of the AHL-lactonase from Bacillus licheniformis DAHB1 inhibits Vibrio biofilm formation in vitro and reduces shrimp intestinal colonisation and mortality. Mar Biotechnol 16:707–715. https://doi.org/10.1007/s10126-014-9585-9Article 
+    CAS 
+    
+                    Google Scholar 
+                Vogel TM, Walter MV (2001) Bioaugmentation. In: Hurst CJ, Crawford RL, Knudsen RL, McInerney GR, Stetzenbach LD (eds) Manual of environmental microbiology. American Society for Microbiology Press, Washington DC, pp 952–959
+                    Google Scholar 
+                Vogeley JL, Interaminense JA, Buarque DS, da Silva SMBC, Coimbra MRM, Peixoto SM, Soares RB (2019) Growth and immune gene expression of Litopenaeus vannamei fed Bacillus subtilis and Bacillus circulans supplemented diets and challenged with Vibrio parahaemolyticus. Aquac Int 27:1451–1464. https://doi.org/10.1007/s10499-019-00399-xArticle 
+    
+                    Google Scholar 
+                Von Dohren H (1995) Peptides. Biotechnol 28:129–171. https://doi.org/10.1016/B978-0-7506-9095-9.50012-5Article 
+    
+                    Google Scholar 
+                Vu HT, Otsuka S, Ueda H, Senoo K (2010) Co-cultivated bacteria can increase or decrease the culture lifetime of Chlorella vulgaris. J Gen Appl Microbiol 56:413–418. https://doi.org/10.2323/jgam.56.413Article 
+    CAS 
+    
+                    Google Scholar 
+                Wagner-Dobler I (2003) Microbial inoculants: snake oil or panacea. In: Head IM, Singleton I, Milner MG (eds) Bioremediation: a critical review. Horizon Scientific Press, Wyomandham, Norfolk, UK, pp 259–289
+                    Google Scholar 
+                Wang Y (2007) Effect of probiotics on growth performance and digestive enzyme activity of the shrimp Penaeus vannamei. Aquaculture 269:259–264. https://doi.org/10.1016/j.aquaculture.2007.05.035Article 
+    CAS 
+    
+                    Google Scholar 
+                Wang YG, Lee KL, Najiah M, Shariff M, Hassan MD (2000) A new bacterial white spot syndrome (BWSS) in cultured tiger shrimp Penaeus monodon and its comparison with white spot syndrome (WSS) caused by virus. Dis Aquat Org 41:9–18. https://doi.org/10.3354/dao041009Article 
+    CAS 
+    
+                    Google Scholar 
+                Wang YB, Xu ZR, Xia MS (2005) The effectiveness of commercial probiotics in Northern White Shrimp (Penaeus vannamei L) ponds. Fish Sci 71:1034–1039Article 
+    
+                    Google Scholar 
+                Wang C, Liu Y, Sun G, Li X, Liu Z (2019a) Growth, immune response, antioxidant capability, and disease resistance of juvenile Atlantic salmon (Salmo salar L.) fed Bacillus velezensis V4 and Rhodotorula mucilaginosa compound. Aquaculture 500:65–74. https://doi.org/10.1016/j.aquaculture.2018.09.052Article 
+    CAS 
+    
+                    Google Scholar 
+                Wang N, Gao C, Zhang P, Guan L, Wang Y, Qin Y, Li Y (2019b) Effect of Bacillus cereus against cadmium induced hematological disturbances and immunosuppression in Carassius auratus gibelio. Fish Shellfish Immun 89:141–148. https://doi.org/10.1016/j.fsi.2019.03.047Article 
+    CAS 
+    
+                    Google Scholar 
+                Watanabe K, Imase M, Aoyagi H, Ohmura N, Saiki H, Tanaka H (2008) Development of a novel artificial medium based on utilization of algal photosynthetic metabolites by symbiotic heterotrophs. J Appl Microbiol 105:741–751. https://doi.org/10.1111/j.1365-2672.2008.03785.xArticle 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Wu ZX, Feng X, Xie LL, Peng XY, Yuan J, Chen XX (2012) Effect of Bacillus subtilis Ch9 for grass carp, Ctenopharyngodon idella (Valenciennes, 1844), on growth performance, digestive enzyme activities and intestinal microflora. J Appl Ichthyol 28:721–727. https://doi.org/10.1111/j.1439-0426.2012.01968.xArticle 
+    
+                    Google Scholar 
+                Wulff EG, Mguni CM, Mansfeld-Giese K, Fels J, Lu¨beck M, Hockenhull J (2002) Biochemical and molecular characterization of Bacillus amyloliquefaciens, B. subtilis and B. pumilus isolates with distinct antagonistic potential against Xanthomonas campestris pv campestris. Plant Pathol 51:574–584. https://doi.org/10.1046/j.1365-3059.2002.00753.xXie F, Zhu T, Zhang F, Zhou Z, Zhao Y, Li Z (2013) Using Bacillus amyloliquefaciens for remediation of aquaculture water. Springer plus 2:119 http://www.springerplus.com/content/2/1/119Article 
+    PubMed 
+    
+                    Google Scholar 
+                Yanbo W, Zirong X (2006) Effect of probiotics for common carp (Cyprinus carpio) based on growth performance and digestive enzyme activities. Anim Feed sci 127:283–292. https://doi.org/10.1016/j.anifeedsci.2005.09.003Article 
+    CAS 
+    
+                    Google Scholar 
+                Yang G, Shen K, Yu R, Wu Q, Yan Q, Chen W, Ding L, Kumar V, Wen C, Peng M (2020) Probiotic (Bacillus cereus) enhanced growth of Pengze crucian carp concurrent with modulating the antioxidant defense response and exerting beneficial impacts on inflammatory response via Nrf2 activation. Aquaculture 529:735691. https://doi.org/10.1016/j.aquaculture.2020.735691Article 
+    CAS 
+    
+                    Google Scholar 
+                Yeo IC, Nam KL, Chang-Jun C, Young TH (2011) Narrow antagonistic activity of antimicrobial peptide from Bacillus subtilis SCK-2 against Bacillus cereus. J Biosci Bioeng 112:338–344Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Yi Y, Zhang Z, Zhao F et al (2018) Probiotic potential of Bacillus velezensis JW: antimicrobial activity against fish pathogenic bacteria and immune enhancement effects on Carassius auratus. Fish Shellfish Immun 78:322–330. https://doi.org/10.1016/j.fsi.2018.04.055Article 
+    CAS 
+    
+                    Google Scholar 
+                Yin XT, Xu L, Fan SS, Xu LN, Li DC, Liu ZY (2010) Isolation and characterization of an AHL lactonase gene from Bacillus amyloliquefaciens. World J Microbiol Biotechnol 26:1361–1367. https://doi.org/10.1007/s11274-010-0308-8Article 
+    CAS 
+    
+                    Google Scholar 
+                Zani JL, Cruz DF, Santos AD, Gil-Turnes C (1988) Effect of probiotic CenBiot on the control of diarrhea and feed efficiency in pigs. J Appl Microbiol 84:68–71. https://doi.org/10.1046/j.1365-2672.1997.00309.xArticle 
+    
+                    Google Scholar 
+                Zhang X, Fu L, Deng B, Liang Q, Zheng J, Sun J, Zhu H, Peng L, Wang Y, Wenying S, Li W (2013) Bacillus subtilis SC02 supplementation causes alterations of the microbial diversity in grass carp water. World J Microbiol Biotechnol 29:1645–1653. https://doi.org/10.1007/s11274-013-1327-zArticle 
+    PubMed 
+    
+                    Google Scholar 
+                Zhang B, Zhuang X, Guo L, McLean RJC, Chu W (2019) Recombinant N-acyl homoserine lactone-Lactonase AiiAQSI-1 attenuates Aeromonas hydrophila virulence factors, biofilm formation and reduces mortality in crucian carp. Mar Drugs 17:499. https://doi.org/10.3390/md17090499Article 
+    CAS 
+    PubMed Central 
+    
+                    Google Scholar 
+                Zhao YC, Zhang WB, Xu W, Mai KS, Zhang YJ, Liufu ZG (2012) Effects of potential probiotic Bacillus subtilis T13 on growth, immunity and disease resistance against Vibrio splendidus infection in juvenile sea cucumber Apostichopus japonicas. Fish Shellfish Immun 32:750–755. https://doi.org/10.1016/j.fsi.2012.01.027Article 
+    CAS 
+    
+                    Google Scholar 
+                Zhou XX, Wang YB, Li WF (2009) Effect of probiotic on larvae shrimp (Penaeus vannamei) based on water quality, survival rate and digestive enzyme activities. Aquaculture 287:349–353. https://doi.org/10.1016/j.aquaculture.2008.10.046Article 
+    CAS 
+    
+                    Google Scholar 
+                Zhou X, Tian Z, Wang Y, Li W (2010) Effect of treatment with probiotics as water additives on tilapia (Oreochromis niloticus) growth performance and immune response. Fish Physiol Biochem 36:501–509. https://doi.org/10.1007/s10695-009-9320-zArticle 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Zhou S, Song D, Zhou X, Mao X, Zhou X, Wang S, Wei J, Huang Y, Wang W, Xiao SM, Qin Q (2019) Characterization of Bacillus subtilis from gastrointestinal tract of hybrid Hulong grouper (Epinephelus fuscoguttatus xE. lanceolatus) and its effects as probiotic additives. Fish Shellfish Immun 84:1115–1124. https://doi.org/10.1016/j.fsi.2018.10.058Article 
+    CAS 
+    
+                    Google Scholar 
+                Zhou Y, Li S, Pang Q, Miao Z (2020) Bacillus amyloliquefaciens BLCC1-0238 can effectively improve laying performance and egg quality via enhancing immunity and regulating reproductive hormones of laying hens. Probiotics Antimicro 12:246–252. https://doi.org/10.1007/s12602-019-9524-1Article 
+    CAS 
+    
+                    Google Scholar 
+                Zhu C, Yu L, Liu W, Jiang M, He S, Yi G, Wen H, Liang X (2019) Dietary supplementation with Bacillus subtilis LT3‐1 enhance the growth,immunity and disease resistance against Streptococcus agalactiae infection in genetically improved farmed tilapia, Oreochromis niloticus. Aquac Nutr25:1241–1249. https://doi.org/10.1111/anu.12938Ziaei-Nejad S, Rezaei MH, Takami GA, Lovett DL, Mirvaghefi AR, Shakouri M (2006) The effect of Bacillus spp. bacteria used as probiotics on digestive enzyme activity, survival and growth in the Indian white shrimp Fenneropenaeus indicus. Aquaculture 252:516–524. https://doi.org/10.1016/j.aquaculture.2005.07.021Article 
+    CAS 
+    
+                    Google Scholar 
+                Zimmerman SB, Schwartz CD, Monaghan RL, Pleak BA, Weissberger B, Gilfillan EC, Mochales S, Hernandez S, Currie SA, Tejera E (1987) Difficidin and oxydifficidin: novel broad-spectrum antibacterial antibiotics produced by Bacillus subtilis. Antibiotics 40:1677–1681. https://doi.org/10.1016/j.aquaculture.2008.10.046Article 
+    CAS 
+    
+                    Google Scholar 
+                Zokaeifar H, Balcazar JL, Che RS, Mohd SK, Kamaruzaman SAA, Naghmeh N (2012) Effects of Bacillus subtilis on the growth performance, digestive enzymes, immune gene expression and disease resistance of white shrimp, Litopenaeus vannamei. Fish Shellfish Immun 33:683–689. https://doi.org/10.1016/j.fsi.2012.05.027Article 
+    CAS 
+    
+                    Google Scholar 
+                Zokaeifar H, Babaei N, Saad CR, Kamarudin MS, Sijam K, Balcazar JL (2014) Administration of Bacillus subtilis strains in the rearing water enhances the water quality, growth performance, immune response, and resistance against Vibrio harveyi infection in juvenile white shrimp, Litopenaeus vannamei. Fish Shellfish Immunol 36:68–74. https://doi.org/10.1016/j.fsi.2013.10.007Article 
+    CAS 
+    PubMed 
+    
+                    Google Scholar 
+                Download referencesAcknowledgmentsThis work was supported by the Centre of Excellence in Sustainable Aquaculture and Aquatic Health Management (CAAHM), Plan fund 2019–2020, Kerala University of Fisheries and Ocean Studies, India.Author informationAuthors and AffiliationsDepartment of Aquaculture, Kerala University of Fisheries and Ocean Studies, Panangad, Kochi, Kerala, 682506, IndiaGreeshma James & Rejish Kumar V.JDepartment of Aquatic Animal Health Management, Kerala University of Fisheries and Ocean Studies, Panangad, Kochi, Kerala, 682506, IndiaBini C. Das & Rejish Kumar V.JNational Centre for Aquatic Animal Health, Cochin University of Science and Technology, Kochi, Kerala, 682016, IndiaSeena JoseAuthorsGreeshma JamesView author publicationsYou can also search for this author in
+                        PubMed Google ScholarBini C. DasView author publicationsYou can also search for this author in
+                        PubMed Google ScholarSeena JoseView author publicationsYou can also search for this author in
+                        PubMed Google ScholarRejish Kumar V.JView author publicationsYou can also search for this author in
+                        PubMed Google ScholarCorresponding authorCorrespondence to
+                Rejish Kumar V.J.Ethics declarations
+Conflict of interest
+The authors declare that they have no conflict of interest.
+Additional informationPublisher’s noteSpringer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.Rights and permissionsReprints and permissionsAbout this articleCite this articleJames, G., Das, B.C., Jose, S. et al. Bacillus as an aquaculture friendly microbe.
+                    Aquacult Int 29, 323–353 (2021). https://doi.org/10.1007/s10499-020-00630-0Download citationReceived: 07 June 2020Accepted: 01 December 2020Published: 09 January 2021Issue Date: February 2021DOI: https://doi.org/10.1007/s10499-020-00630-0Share this articleAnyone you share the following link with will be able to read this content:Get shareable linkSorry, a shareable link is not currently available for this article.Copy to clipboard
+                            Provided by the Springer Nature SharedIt content-sharing initiative
+                        KeywordsBacillusProbioticsBioremediatorBioaugmenterQuorum quenchingSustainable aquaculture
+
+
+
+
+
+
+
+Use our pre-submission checklist
+
+
+Avoid common mistakes on your manuscript.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Advertisement
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Search
+
+
+
+Search by keyword or author
+
+
+
+
+
+
+Search
+
+
+
+
+
+
+
+Navigation
+
+
+
+                        Find a journal
+                    
+
+
+
+                        Publish with us
+                    
+
+
+
+                        Track your research
+                    
+
+
+
+
+
+
+
+
+Discover content
+
+Journals A-Z
+Books A-Z
+
+
+
+Publish with us
+
+Publish your research
+Open access publishing
+
+
+
+Products and services
+
+Our products
+Librarians
+Societies
+Partners and advertisers
+
+
+
+Our imprints
+
+Springer
+Nature Portfolio
+BMC
+Palgrave Macmillan
+Apress
+
+
+
+
+
+
+
+
+Your privacy choices/Manage cookies
+
+
+Your US state privacy rights
+
+
+Accessibility statement
+
+
+Terms and conditions
+
+
+Privacy policy
+
+
+Help and support
+
+
+
+
+
+117.240.195.179
+
+INDEST AICTE Consortium C/o Indian Institute of Technology (3000188743)  - National Institute of Technology Jalandhar (3000189154)  - Dr. B. R. Ambedkar National Institute of Technology (3901354050)  - Information and Library Network (INFLIBNET) Centre (3994475188)  - INDEST AICTE Consortium Indian Institute of Technology (3000185589) 
+
+
+
+
+© 2024 Springer Nature
+
+
+
+
+
+

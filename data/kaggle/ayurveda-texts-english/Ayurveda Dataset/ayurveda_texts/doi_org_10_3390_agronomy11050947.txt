@@ -1,0 +1,4014 @@
+
+
+
+
+
+
+
+
+Agronomy | Free Full-Text | Effect of Bacillus spp. on Lettuce Growth and Root Associated Bacterial Community in a Small-Scale Aquaponics System
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Next Article in Journal
+Poppy (Papaver somniferum L.) Intercropping with Spring Barley and with White Clover: Benefits and Competitive Effects
+Next Article in Special Issue
+Regulated Salinity Eustress in a Floating Hydroponic Module of Sequentially Harvested Lettuce Modulates Phytochemical Constitution, Plant Resilience, and Post-Harvest Nutraceutical Quality
+
+
+
+
+
+
+
+Previous Article in Journal
+Estimating Farm Wheat Yields from NDVI and Meteorological Data
+Previous Article in Special Issue
+Managing pH of Organic Matrices and New Commercial Substrates for Ornamental Plant Production: A Methodological Approach
+
+
+
+
+
+
+
+
+Journals
+
+
+
+
+Active Journals
+Find a Journal
+Proceedings Series
+
+
+
+
+
+Topics
+
+
+
+Information
+
+
+
+
+For Authors
+For Reviewers
+For Editors
+For Librarians
+For Publishers
+For Societies
+For Conference Organizers
+
+
+Open Access Policy
+Institutional Open Access Program
+Special Issues Guidelines
+Editorial Process
+Research and Publication Ethics
+Article Processing Charges
+Awards
+Testimonials
+
+
+
+
+
+Author Services
+
+
+
+Initiatives
+
+
+
+
+Sciforum
+MDPI Books
+Preprints.org
+Scilit
+SciProfiles
+Encyclopedia
+JAMS
+Proceedings Series
+
+
+
+
+
+
+About
+
+
+
+
+Overview
+Contact
+Careers
+News
+Press
+Blog
+
+
+
+
+
+
+Sign In / Sign Up
+
+
+
+
+
+Notice
+
+
+
+
+
+You can make submissions to other journals
+here.
+
+
+
+
+clear
+
+
+
+
+
+Notice
+
+You are accessing a machine-readable page. In order to be human-readable, please install an RSS reader.
+
+
+
+
+
+Continue
+Cancel
+
+
+
+clear
+
+
+
+
+All articles published by MDPI are made immediately available worldwide under an open access license. No special
+permission is required to reuse all or part of the article published by MDPI, including figures and tables. For
+articles published under an open access Creative Common CC BY license, any part of the article may be reused without
+permission provided that the original article is clearly cited. For more information, please refer to
+https://www.mdpi.com/openaccess.
+
+
+
+
+Feature papers represent the most advanced research with significant potential for high impact in the field. A Feature
+Paper should be a substantial original Article that involves several techniques or approaches, provides an outlook for
+future research directions and describes possible research applications.
+
+
+Feature papers are submitted upon individual invitation or recommendation by the scientific editors and must receive
+positive feedback from the reviewers.
+
+
+
+
+Editor’s Choice articles are based on recommendations by the scientific editors of MDPI journals from around the world.
+Editors select a small number of articles recently published in the journal that they believe will be particularly
+interesting to readers, or important in the respective research area. The aim is to provide a snapshot of some of the
+most exciting work published in the various research areas of the journal.
+
+
+
+
+
+
+
+
+Original Submission Date Received: .
+
+
+
+
+
+                        You seem to have javascript disabled. Please note that many of the page functionalities won't work as expected without javascript enabled.
+                    
+
+
+
+
+
+
+
+
+
+
+
+
+clear
+
+
+zoom_out_map
+
+
+search
+
+
+menu
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Journals
+
+
+
+
+
+
+
+Active Journals
+
+
+
+
+Find a Journal
+
+
+
+
+Proceedings Series
+
+
+
+
+
+
+
+
+
+Topics
+
+
+Information
+
+
+
+
+
+
+For Authors
+
+
+For Reviewers
+
+
+For Editors
+
+
+For Librarians
+
+
+For Publishers
+
+
+For Societies
+
+
+For Conference Organizers
+
+
+
+
+
+
+Open Access Policy
+
+
+Institutional Open Access Program
+
+
+Special Issues Guidelines
+
+
+Editorial Process
+
+
+Research and Publication Ethics
+
+
+Article Processing Charges
+
+
+Awards
+
+
+Testimonials
+
+
+
+
+
+
+
+
+Author Services
+
+
+Initiatives
+
+
+
+
+
+
+
+Sciforum
+
+
+
+
+MDPI Books
+
+
+
+
+Preprints.org
+
+
+
+
+Scilit
+
+
+
+
+SciProfiles
+
+
+
+
+Encyclopedia
+
+
+
+
+JAMS
+
+
+
+
+Proceedings Series
+
+
+
+
+
+
+
+
+
+About
+
+
+
+
+
+
+
+Overview
+
+
+
+
+Contact
+
+
+
+
+Careers
+
+
+
+
+News
+
+
+
+
+Press
+
+
+
+
+Blog
+
+
+
+
+
+
+
+
+
+
+
+
+Sign In / Sign Up
+Submit
+
+
+
+
+ 
+
+
+
+
+
+ 
+
+Search for Articles:
+
+
+
+
+Title / Keyword
+
+
+
+
+
+Author / Affiliation / Email
+
+
+
+
+
+Journal
+
+
+All Journals
+
+Acoustics
+
+
+Acta Microbiologica Hellenica (AMH)
+
+
+Actuators
+
+
+Administrative Sciences
+
+
+Adolescents
+
+
+Advances in Respiratory Medicine (ARM)
+
+
+Aerobiology
+
+
+Aerospace
+
+
+Agriculture
+
+
+AgriEngineering
+
+
+Agrochemicals
+
+
+Agronomy
+
+
+AI
+
+
+Air
+
+
+Algorithms
+
+
+Allergies
+
+
+Alloys
+
+
+Analytica
+
+
+Analytics
+
+
+Anatomia
+
+
+Anesthesia Research
+
+
+Animals
+
+
+Antibiotics
+
+
+Antibodies
+
+
+Antioxidants
+
+
+Applied Biosciences
+
+
+Applied Mechanics
+
+
+Applied Microbiology
+
+
+Applied Nano
+
+
+Applied Sciences
+
+
+Applied System Innovation (ASI)
+
+
+AppliedChem
+
+
+AppliedMath
+
+
+Aquaculture Journal
+
+
+Architecture
+
+
+Arthropoda
+
+
+Arts
+
+
+Astronomy
+
+
+Atmosphere
+
+
+Atoms
+
+
+Audiology Research
+
+
+Automation
+
+
+Axioms
+
+
+Bacteria
+
+
+Batteries
+
+
+Behavioral Sciences
+
+
+Beverages
+
+
+Big Data and Cognitive Computing (BDCC)
+
+
+BioChem
+
+
+Bioengineering
+
+
+Biologics
+
+
+Biology
+
+
+Biology and Life Sciences Forum
+
+
+Biomass
+
+
+Biomechanics
+
+
+BioMed
+
+
+Biomedicines
+
+
+BioMedInformatics
+
+
+Biomimetics
+
+
+Biomolecules
+
+
+Biophysica
+
+
+Biosensors
+
+
+BioTech
+
+
+Birds
+
+
+Blockchains
+
+
+Brain Sciences
+
+
+Buildings
+
+
+Businesses
+
+
+C
+
+
+Cancers
+
+
+Cardiogenetics
+
+
+Catalysts
+
+
+Cells
+
+
+Ceramics
+
+
+Challenges
+
+
+ChemEngineering
+
+
+Chemistry
+
+
+Chemistry Proceedings
+
+
+Chemosensors
+
+
+Children
+
+
+Chips
+
+
+CivilEng
+
+
+Clean Technologies (Clean Technol.)
+
+
+Climate
+
+
+Clinical and Translational Neuroscience (CTN)
+
+
+Clinics and Practice
+
+
+Clocks & Sleep
+
+
+Coasts
+
+
+Coatings
+
+
+Colloids and Interfaces
+
+
+Colorants
+
+
+Commodities
+
+
+Complications
+
+
+Compounds
+
+
+Computation
+
+
+Computer Sciences & Mathematics Forum
+
+
+Computers
+
+
+Condensed Matter
+
+
+Conservation
+
+
+Construction Materials
+
+
+Corrosion and Materials Degradation (CMD)
+
+
+Cosmetics
+
+
+COVID
+
+
+Crops
+
+
+Cryptography
+
+
+Crystals
+
+
+Current Issues in Molecular Biology (CIMB)
+
+
+Current Oncology
+
+
+Dairy
+
+
+Data
+
+
+Dentistry Journal
+
+
+Dermato
+
+
+Dermatopathology
+
+
+Designs
+
+
+Diabetology
+
+
+Diagnostics
+
+
+Dietetics
+
+
+Digital
+
+
+Disabilities
+
+
+Diseases
+
+
+Diversity
+
+
+DNA
+
+
+Drones
+
+
+Drugs and Drug Candidates (DDC)
+
+
+Dynamics
+
+
+Earth
+
+
+Ecologies
+
+
+Econometrics
+
+
+Economies
+
+
+Education Sciences
+
+
+Electricity
+
+
+Electrochem
+
+
+Electronic Materials
+
+
+Electronics
+
+
+Emergency Care and Medicine
+
+
+Encyclopedia
+
+
+Endocrines
+
+
+Energies
+
+
+Eng
+
+
+Engineering Proceedings
+
+
+Entropy
+
+
+Environmental Sciences Proceedings
+
+
+Environments
+
+
+Epidemiologia
+
+
+Epigenomes
+
+
+European Burn Journal (EBJ)
+
+
+European Journal of Investigation in Health, Psychology and Education (EJIHPE)
+
+
+Fermentation
+
+
+Fibers
+
+
+FinTech
+
+
+Fire
+
+
+Fishes
+
+
+Fluids
+
+
+Foods
+
+
+Forecasting
+
+
+Forensic Sciences
+
+
+Forests
+
+
+Fossil Studies
+
+
+Foundations
+
+
+Fractal and Fractional (Fractal Fract)
+
+
+Fuels
+
+
+Future
+
+
+Future Internet
+
+
+Future Pharmacology
+
+
+Future Transportation
+
+
+Galaxies
+
+
+Games
+
+
+Gases
+
+
+Gastroenterology Insights
+
+
+Gastrointestinal Disorders
+
+
+Gastronomy
+
+
+Gels
+
+
+Genealogy
+
+
+Genes
+
+
+Geographies
+
+
+GeoHazards
+
+
+Geomatics
+
+
+Geometry
+
+
+Geosciences
+
+
+Geotechnics
+
+
+Geriatrics
+
+
+Glacies
+
+
+Gout, Urate, and Crystal Deposition Disease (GUCDD)
+
+
+Grasses
+
+
+Hardware
+
+
+Healthcare
+
+
+Hearts
+
+
+Hemato
+
+
+Hematology Reports
+
+
+Heritage
+
+
+Histories
+
+
+Horticulturae
+
+
+Hospitals
+
+
+Humanities
+
+
+Humans
+
+
+Hydrobiology
+
+
+Hydrogen
+
+
+Hydrology
+
+
+Hygiene
+
+
+Immuno
+
+
+Infectious Disease Reports
+
+
+Informatics
+
+
+Information
+
+
+Infrastructures
+
+
+Inorganics
+
+
+Insects
+
+
+Instruments
+
+
+International Journal of Environmental Research and Public Health (IJERPH)
+
+
+International Journal of Financial Studies (IJFS)
+
+
+International Journal of Molecular Sciences (IJMS)
+
+
+International Journal of Neonatal Screening (IJNS)
+
+
+International Journal of Plant Biology (IJPB)
+
+
+International Journal of Topology
+
+
+International Journal of Translational Medicine (IJTM)
+
+
+International Journal of Turbomachinery, Propulsion and Power (IJTPP)
+
+
+International Medical Education (IME)
+
+
+Inventions
+
+
+IoT
+
+
+ISPRS International Journal of Geo-Information (IJGI)
+
+
+J
+
+
+Journal of Ageing and Longevity (JAL)
+
+
+Journal of Cardiovascular Development and Disease (JCDD)
+
+
+Journal of Clinical & Translational Ophthalmology (JCTO)
+
+
+Journal of Clinical Medicine (JCM)
+
+
+Journal of Composites Science (J. Compos. Sci.)
+
+
+Journal of Cybersecurity and Privacy (JCP)
+
+
+Journal of Developmental Biology (JDB)
+
+
+Journal of Experimental and Theoretical Analyses (JETA)
+
+
+Journal of Functional Biomaterials (JFB)
+
+
+Journal of Functional Morphology and Kinesiology (JFMK)
+
+
+Journal of Fungi (JoF)
+
+
+Journal of Imaging (J. Imaging)
+
+
+Journal of Intelligence (J. Intell.)
+
+
+Journal of Low Power Electronics and Applications (JLPEA)
+
+
+Journal of Manufacturing and Materials Processing (JMMP)
+
+
+Journal of Marine Science and Engineering (JMSE)
+
+
+Journal of Market Access & Health Policy (JMAHP)
+
+
+Journal of Molecular Pathology (JMP)
+
+
+Journal of Nanotheranostics (JNT)
+
+
+Journal of Nuclear Engineering (JNE)
+
+
+Journal of Otorhinolaryngology, Hearing and Balance Medicine (JOHBM)
+
+
+Journal of Personalized Medicine (JPM)
+
+
+Journal of Pharmaceutical and BioTech Industry (JPBI)
+
+
+Journal of Respiration (JoR)
+
+
+Journal of Risk and Financial Management (JRFM)
+
+
+Journal of Sensor and Actuator Networks (JSAN)
+
+
+Journal of Theoretical and Applied Electronic Commerce Research (JTAER)
+
+
+Journal of Vascular Diseases (JVD)
+
+
+Journal of Xenobiotics (JoX)
+
+
+Journal of Zoological and Botanical Gardens (JZBG)
+
+
+Journalism and Media
+
+
+Kidney and Dialysis
+
+
+Kinases and Phosphatases
+
+
+Knowledge
+
+
+Laboratories
+
+
+Land
+
+
+Languages
+
+
+Laws
+
+
+Life
+
+
+Limnological Review
+
+
+Lipidology
+
+
+Liquids
+
+
+Literature
+
+
+Livers
+
+
+Logics
+
+
+Logistics
+
+
+Lubricants
+
+
+Lymphatics
+
+
+Machine Learning and Knowledge Extraction (MAKE)
+
+
+Machines
+
+
+Macromol
+
+
+Magnetism
+
+
+Magnetochemistry
+
+
+Marine Drugs
+
+
+Materials
+
+
+Materials Proceedings
+
+
+Mathematical and Computational Applications (MCA)
+
+
+Mathematics
+
+
+Medical Sciences
+
+
+Medical Sciences Forum
+
+
+Medicina
+
+
+Medicines
+
+
+Membranes
+
+
+Merits
+
+
+Metabolites
+
+
+Metals
+
+
+Meteorology
+
+
+Methane
+
+
+Methods and Protocols (MPs)
+
+
+Metrology
+
+
+Micro
+
+
+Microbiology Research
+
+
+Micromachines
+
+
+Microorganisms
+
+
+Microplastics
+
+
+Minerals
+
+
+Mining
+
+
+Modelling
+
+
+Molbank
+
+
+Molecules
+
+
+Multimodal Technologies and Interaction (MTI)
+
+
+Muscles
+
+
+Nanoenergy Advances
+
+
+Nanomanufacturing
+
+
+Nanomaterials
+
+
+NDT
+
+
+Network
+
+
+Neuroglia
+
+
+Neurology International
+
+
+NeuroSci
+
+
+Nitrogen
+
+
+Non-Coding RNA (ncRNA)
+
+
+Nursing Reports
+
+
+Nutraceuticals
+
+
+Nutrients
+
+
+Obesities
+
+
+Oceans
+
+
+Onco
+
+
+Optics
+
+
+Oral
+
+
+Organics
+
+
+Organoids
+
+
+Osteology
+
+
+Oxygen
+
+
+Parasitologia
+
+
+Particles
+
+
+Pathogens
+
+
+Pathophysiology
+
+
+Pediatric Reports
+
+
+Pets
+
+
+Pharmaceuticals
+
+
+Pharmaceutics
+
+
+Pharmacoepidemiology
+
+
+Pharmacy
+
+
+Philosophies
+
+
+Photochem
+
+
+Photonics
+
+
+Phycology
+
+
+Physchem
+
+
+Physical Sciences Forum
+
+
+Physics
+
+
+Physiologia
+
+
+Plants
+
+
+Plasma
+
+
+Platforms
+
+
+Pollutants
+
+
+Polymers
+
+
+Polysaccharides
+
+
+Poultry
+
+
+Powders
+
+
+Proceedings
+
+
+Processes
+
+
+Prosthesis
+
+
+Proteomes
+
+
+Psychiatry International
+
+
+Psychoactives
+
+
+Psychology International
+
+
+Publications
+
+
+Quantum Beam Science (QuBS)
+
+
+Quantum Reports
+
+
+Quaternary
+
+
+Radiation
+
+
+Reactions
+
+
+Real Estate
+
+
+Receptors
+
+
+Recycling
+
+
+Religions
+
+
+Remote Sensing
+
+
+Reports
+
+
+Reproductive Medicine (Reprod. Med.)
+
+
+Resources
+
+
+Rheumato
+
+
+Risks
+
+
+Robotics
+
+
+Ruminants
+
+
+Safety
+
+
+Sci
+
+
+Scientia Pharmaceutica (Sci. Pharm.)
+
+
+Sclerosis
+
+
+Seeds
+
+
+Sensors
+
+
+Separations
+
+
+Sexes
+
+
+Signals
+
+
+Sinusitis
+
+
+Smart Cities
+
+
+Social Sciences
+
+
+Société Internationale d’Urologie Journal (SIUJ)
+
+
+Societies
+
+
+Software
+
+
+Soil Systems
+
+
+Solar
+
+
+Solids
+
+
+Spectroscopy Journal
+
+
+Sports
+
+
+Standards
+
+
+Stats
+
+
+Stresses
+
+
+Surfaces
+
+
+Surgeries
+
+
+Surgical Techniques Development
+
+
+Sustainability
+
+
+Sustainable Chemistry
+
+
+Symmetry
+
+
+SynBio
+
+
+Systems
+
+
+Targets
+
+
+Taxonomy
+
+
+Technologies
+
+
+Telecom
+
+
+Textiles
+
+
+Thalassemia Reports
+
+
+Therapeutics
+
+
+Thermo
+
+
+Time and Space
+
+
+Tomography
+
+
+Tourism and Hospitality
+
+
+Toxics
+
+
+Toxins
+
+
+Transplantology
+
+
+Trauma Care
+
+
+Trends in Higher Education
+
+
+Tropical Medicine and Infectious Disease (TropicalMed)
+
+
+Universe
+
+
+Urban Science
+
+
+Uro
+
+
+Vaccines
+
+
+Vehicles
+
+
+Venereology
+
+
+Veterinary Sciences
+
+
+Vibration
+
+
+Virtual Worlds
+
+
+Viruses
+
+
+Vision
+
+
+Waste
+
+
+Water
+
+
+Wind
+
+
+Women
+
+
+World
+
+
+World Electric Vehicle Journal (WEVJ)
+
+
+Youth
+
+
+Zoonotic Diseases
+
+
+
+
+
+Article Type
+
+
+All Article Types
+Article
+Review
+Communication
+Editorial
+Abstract
+Book Review
+Brief Report
+Case Report
+Comment
+Commentary
+Concept Paper
+Conference Report
+Correction
+Creative
+Data Descriptor
+Discussion
+Entry
+Essay
+Expression of Concern
+Extended Abstract
+Guidelines
+Hypothesis
+Interesting Images
+Letter
+New Book Received
+Obituary
+Opinion
+Perspective
+Proceeding Paper
+Project Report
+Protocol
+Registered Report
+Reply
+Retraction
+Short Note
+Study Protocol
+Systematic Review
+Technical Note
+Tutorial
+Viewpoint
+
+
+
+ 
+
+
+
+ 
+Advanced Search
+
+
+
+
+
+ 
+
+
+Section
+
+
+
+
+
+
+
+Special Issue
+
+
+
+
+
+
+Volume
+
+
+
+Issue
+
+
+
+Number
+
+
+
+Page
+
+
+
+
+
+
+
+
+
+
+ 
+
+Logical OperatorOperator
+
+AND
+OR
+
+
+
+Search Text
+
+
+
+Search Type
+
+All fields
+Title
+Abstract
+Keywords
+Authors
+Affiliations
+Doi
+Full Text
+References
+
+
+
+ 
+
+
+add_circle_outline
+
+
+
+
+remove_circle_outline
+
+
+
+
+ 
+
+
+
+
+
+
+
+ 
+
+
+Journals
+
+
+Agronomy
+
+
+Volume 11
+
+
+Issue 5
+
+
+10.3390/agronomy11050947
+
+
+
+
+
+
+
+
+
+
+
+
+Submit to this Journal
+
+
+Review for this Journal
+
+
+Propose a Special Issue
+
+
+
+
+►
+▼
+Article Menu
+
+
+
+
+Article Menu
+
+
+
+Academic Editors
+
+
+
+
+
+Nikos Tzortzakis
+
+
+
+
+
+
+
+Daniele Massa
+
+
+
+
+
+
+
+Bart Vandecasteele
+
+
+
+
+
+
+Subscribe SciFeed
+
+
+Recommended Articles
+
+
+Related Info Link
+
+
+
+Google Scholar
+
+
+
+
+
+More by Authors Links
+
+
+
+on DOAJ
+
+
+
+
+Kasozi, N.
+
+
+
+Kaiser, H.
+
+
+
+Wilhelmi, B.
+
+
+
+
+
+on Google Scholar
+
+
+
+
+Kasozi, N.
+
+
+
+Kaiser, H.
+
+
+
+Wilhelmi, B.
+
+
+
+
+
+on PubMed
+
+
+
+
+Kasozi, N.
+
+
+
+Kaiser, H.
+
+
+
+Wilhelmi, B.
+
+
+
+
+
+
+
+
+
+/ajax/scifeed/subscribe
+
+
+
+
+
+
+
+Article Views
+
+
+
+
+
+
+
+Citations
+-
+
+
+
+
+
+
+
+
+
+Table of Contents
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Altmetric
+
+
+share
+Share
+
+
+announcement
+Help
+
+
+format_quote
+Cite
+
+
+question_answer
+Discuss in SciProfiles
+
+
+thumb_up
+
+...
+
+Endorse
+
+
+textsms
+
+...
+
+Comment
+
+
+
+
+
+Need Help?
+
+
+Support
+
+Find support for a specific problem in the support section of our website.
+
+
+Get Support
+
+
+
+Feedback
+
+Please let us know what you think of our products and services.
+
+
+Give Feedback
+
+
+
+Information
+
+Visit our dedicated information section to learn more about MDPI.
+
+
+Get Information
+
+
+
+
+clear
+
+
+
+
+
+
+
+JSmol Viewer
+
+
+
+
+
+
+
+clear
+
+
+
+
+
+
+
+
+first_page
+
+
+
+Download PDF
+
+
+settings
+
+
+Order Article Reprints
+
+
+
+
+
+
+
+Font Type:
+
+
+Arial
+Georgia
+Verdana
+
+
+
+
+
+Font Size:
+
+Aa
+Aa
+Aa
+
+
+
+
+
+
+
+Line Spacing:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Column Width:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Background:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Open AccessEditor’s ChoiceArticle
+
+Effect of Bacillus spp. on Lettuce Growth and Root Associated Bacterial Community in a Small-Scale Aquaponics System 
+
+by
+
+Nasser KasoziNasser Kasozi
+SciProfiles
+
+Scilit
+
+Preprints.org
+
+Google Scholar
+ 1,2, 
+Horst KaiserHorst Kaiser
+SciProfiles
+
+Scilit
+
+Preprints.org
+
+Google Scholar
+ 3 and 
+Brendan WilhelmiBrendan Wilhelmi
+SciProfiles
+
+Scilit
+
+Preprints.org
+
+Google Scholar
+ 1,* 
+
+
+
+
+
+
+1
+Department of Biochemistry and Microbiology, Rhodes University, P.O. Box 94, Grahamstown 6140, South Africa
+
+
+2
+Animal Resources Research Programme, Abi Zonal Agricultural Research and Development Institute, National Agricultural Research Organisation, Arua P.O. Box 219, Uganda
+
+
+3
+Department of Ichthyology and Fisheries Science, Rhodes University, P.O. Box 94, Grahamstown 6140, South Africa
+
+
+*
+Author to whom correspondence should be addressed. 
+
+
+
+
+Agronomy 2021, 11(5), 947; https://doi.org/10.3390/agronomy11050947
+
+
+Submission received: 24 March 2021
+/
+Revised: 19 April 2021
+/
+Accepted: 5 May 2021
+/
+Published: 11 May 2021
+
+
+(This article belongs to the Special Issue The Tripartite of Soilless Systems, Growing Media, and Plants through An Intensive Crop Production Scheme)
+
+
+
+
+Download keyboard_arrow_down
+
+
+Download PDF
+
+Download PDF with Cover
+
+Download XML
+
+Download Epub
+
+
+
+Browse Figures
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Review Reports
+Versions Notes
+
+
+
+
+
+
+
+
+Abstract:
+The integration of probiotics in aquaponics systems is a strategy for mitigating environmental impacts and for promoting sustainable agriculture. In order to understand the role of probiotics, we investigated the effect of a commercial probiotic mixture of Bacillus subtilis and B. licheniformis on the growth of lettuce (Lactuca sativa L.) under deep-water culture integrated with Mozambique tilapia (Oreochromis mossambicus). We determined plant growth, water quality parameters, and leaf mineral analysis, and assessed the influence of a probiotic mixture on the microbiota. Bacterial communities were analyzed by high-throughput 16S rRNA gene sequencing. Compared to the control systems, the addition of the probiotic Bacillus significantly increased the concentration of nitrate and phosphate in deep water culture solution, which contributed to improved lettuce growth. In both the growth trials, the Fv/Fm, the mean shoot dry weight, and the mean fresh weight of the harvested shoots from the Bacillus treatment were significantly higher than those observed for the control plants. Higher concentrations of phosphorus, potassium, and zinc in the lettuce leaves were found in systems that received the Bacillus. Although differences were observed at the phylum level, Proteobacteria and Bacteroidetes were predominant in both the Bacillus-treatment and the control systems. At the genus level, however, the communities present in the two types of systems were heterogeneous with Bacillus-treated systems, containing significantly higher numbers of Chryseobacterium, Bacillus, Nitrospira, Polynucleobacter, and Thermomonas. The results indicate that Bacillus supplementation can effectively alleviate nutrient deficiencies, improve water quality, and modify the composition of bacterial communities in aquaponics systems.
+
+
+Keywords: aquaponics; lettuce; plant growth; probiotics; Mozambique tilapia
+
+
+
+
+
+
+
+
+
+
+
+
+ 1. IntroductionAquaponics involves cultivation of plants and fish in a recirculating system. In this system, plants use dissolved nutrients excreted by fish or generated from the microbial breakdown of their excretions for growth [1]. Enhancing the productivity in an aquaponics system involves monitoring and managing environmental variables in order to provide optimal growth conditions for microbes, fish, and plants [2]. If the bacterial community diversity is not balanced, or if the environmental conditions are not suitable for plants, fish, and microbes, water quality may fluctuate in such a way that the environment becomes harmful to both fish and plants. As a result, operational parameters need to be managed to ensure optimal and stable growth conditions [3].Microbial communities play important roles in nutrient recycling, degradation of organic matter, and control of plant pathogens in aquaponics systems [4]. The need to increase resistance to diseases in aquatic species, optimize growth of all farmed aquatic organisms, and improve feed conversion efficiency has motivated research designed to test the effect of probiotics in aquaculture practices. The term probiotics refers to microorganisms that are associated with beneficial effects for the host [5]. Currently, there are commercial probiotic products comprised of various bacterial species such as Bacillus sp., Lactobacillus sp., Enterococcus sp., Carnobacterium sp., and the yeast Saccharomyces cerevisiae [5]. Research on the application of Bacillus as probiotics in recirculating aquaculture systems has focused mainly on enhancing feed utilization and health improvement supplements for aquatic animals [6,7], but there is a paucity of work on their use in aquaponic crop production.In traditional agricultural systems, research has demonstrated that inoculating plants with plant-growth promoting bacteria (PGPB) such as Bacillus spp. can be an effective strategy to stimulate crop growth [8]; however, research on the application of PGPB in aquaponics is still limited [9,10]. In soil-based systems, PGPB are effective substitutes for chemical inputs to meet both plant growth requirements and to reduce the impact of biotic stress [8]. The direct promotion by PGPB entails either providing the plant with growth promoting substances that are synthesized by the bacteria or facilitating the uptake of certain plant nutrients from the environment. PGPB are capable of stimulating plant growth through a variety of mechanisms, including nitrogen fixation [8], stimulation of root growth [11], organic matter mineralization, suppression of disease-causing organisms [12], improvement of plant nutrition, and increasing the bioavailability of nutrients [13]. Bacteria beneficial to plants form stable biofilms on the roots [14]. Various genera of bacteria, such as Pseudomonas, Enterobacter, Bacillus, Variovorax, Klebsiella, Burkholderia, Azospirillum, Serratia, and Azotobacter have been reported to exhibit plant growth-promoting characteristics [8,15]. The activity of these rhizobacteria has been attributed to a number of factors, such as their ability to produce antimicrobial compounds as well as competing for space and nutrients on the root system, thereby inducing resistance to plant-pathogenic organisms [8,12,15].Regardless of the type of agricultural system, root health is essential to the growth of plants. In addition to advancing aquaponic crop production, research into the use of PGPB in soilless-based environments has the potential to advance our understanding of rhizosphere microorganism associations. Among Bacilli, strains of Bacillus subtilis are the most widely used PGPB because of their disease-reducing and antibiotic-producing capabilities when applied as seed treatments [9,16]. In this study, we investigated the effect of supplementation of a commercial product (Sanolife®PRO-W) containing a mixture of Bacillus subtilis and Bacillus licheniformis on the growth of ‘Locarno’ leaf lettuce cultivar (Lactuca sativa) under deep water culture integrated with Mozambique tilapia (Oreochromis mossambicus) in modular-coupled aquaponics systems, in comparison with a control treatment that did not receive the product. We tested whether integrating Bacillus spp. into an aquaponics system could influence plant growth, nutrient availability, and bacterial community diversity. 2. Materials and Methods 2.1. Ethics StatementThe study was conducted in accordance with the ethical guidelines for the use of animals in research and was approved by the Animal Research Ethics Committee (AREC) of Rhodes University, South Africa (RU-AREC references: 29102018 and 2019-1145-2120). 2.2. Study LocationThe small-scale aquaponics systems were operated in an indoor plant growth room. This study consisted of two separate 30-day experimental phases of lettuce growth and data collection. The first trial started on 8 June 2019 while the second trial commenced on 9 September 2020. In each trial, plants were grown under fluorescent lighting (Sylvania F58W/GRO Gro-Lux fluorescent tubes) with a 13 h light phase and an 11 h dark phase. The temperature in the growth room for both trials was maintained in a range between 18 to 22 °C. 2.3. System Set Up and OperationFour small-scale aquaponics systems were set up, with each consisting of a 100 L fish tank, a 50 L sump with a submersible pump (SOBO 6000, 85 W), a 125 L flood-and-drain gravel media bed for biological filtration, and a 125 L deep-water hydroponic culture unit. These units were connected by pipes to form a closed water cycle. Due to overflow, water exiting the fish tank was fed by gravity to the sump (lowest point), from where it was pumped up to the gravel media bed at 180 L h−1. As the water volume increased in the gravel bed (highest point), water was delivered to the deep-water hydroponic unit through an outlet pipe by gravity and returned to the fish rearing tank, thus completing the cycle. Each gravel media bed was fitted with a bell siphon, which maintained a flood-and-drain system. From the media bed, water drained into a deep-water hydroponic floating raft unit to achieve a water cycling rate of 4 cycles h−1. Water then flowed by gravity to the fish tank. Each aquaponics system was one experimental unit (Figure 1).The gravel media grow-beds acted as both a mechanical and biological filter. Each media bed contained crushed granite stone (19 mm), purchased from a local quarry. Netting (20 mm mesh size) was used to cover the fish tanks, and each tank was fitted with a submerged heater set at 26 °C. The fish tanks and deep-water hydroponic culture units were aerated using a 35 W magnetic piston air pump (40 L min−1). 2.4. Biofilter EstablishmentFor establishing the gravel bed biofilters, fishless cycling over 25 days was undertaken [17]. In the first week, sodium bicarbonate, 1.6 g 100 L−1, was added to provide a carbon source to support the growth of bacterial cells and to maintain a pH range of 6.5 to 7.5. During this period of cycling, the cycle rate was reduced from 10 cycles h−1 to 4 cycles h−1, which was then maintained throughout the experiment. In the second week, ammonia was added in the form of SeaGro, a commercial product (SEAGRO, Premier Fishing, Pty, Ltd., Cape town, South Africa), at a rate of 25 mL 100 L−1 of water until total ammonia nitrogen reached a concentration of 2.5 to 3 mg L−1 N. During the last five days, the systems were inoculated with the commercial product FINCO (Filter start®,Hikari, Japan; supplied by KoiPetCo, Johannesburg, South Africa), which provided a source of nitrifying bacteria at an application rate of 0.5 g 100 L−1 of water. The total ammonia nitrogen and nitrite concentrations were monitored during this period prior to the addition of fish, until they decreased below 0.12 mg L−1 and 0.1 mg L−1, respectively. 2.5. Fish Rearing ConditionsRed Mozambique tilapia (Oreochromis mossambicus) juveniles were obtained from the Aquaculture Innovations farm located in Grahamstown, South Africa. Initial stocking densities varied over two trials because of the dynamic nature of each trial. The initial fish biomass was 3.45 kg m−3 and 1.13 kg m−3 for the first and second trial, respectively; however, stocking densities in each tank were similar within each trial. Fish were fed a commercial floating pellet (Avi Products Pty Ltd., Cato Ridge, South Africa) containing 40% crude protein, 0.7% phosphorus, 5% crude fat, and 3.0% calcium at between 2 and 3.0% of body mass day−1, distributed over three feedings (09h00, 13h00, and 16h00). Water temperature in the fish rearing tanks was maintained above 21.0 °C using thermostat heaters. 2.6. Lettuce ConditionsThree-week-old ‘Locarno’ lettuce seedlings at a four-leaf stage were transplanted as this stage presents a root system that is able to access nutrients through the floating rafts. Prior to planting, each plant root was submerged in sterilized water for 60 s and then rinsed and cleaned under running ultrapure water. After cleaning the roots, plants were individually weighed and randomly planted into polystyrene floating rafts. Each aquaponic unit had 16 plants with a spacing of 15 cm × 15 cm between plants, with only the roots submerged in the water using grip plant holders. Lettuce trials were only initiated when nitrate levels were above 10 mg L−1 and oxygen levels above 6.0 mg L−1 in the deep-water hydroponic unit. Aquaponics units assigned to the Bacillus treatment received 5.31 g of a commercial Bacillus mixture (Sanolife®PRO-W; 5.0 × 1010 CFU g−1, INVE Technologies, Dendermonde, Belgium) twice a week until the end of the experiment by following manufacturer’s instructions (0.02 g product L−1 of water). The product was dissolved before being introduced into the sump component of the aquaponics system. Because lettuce is a short-cycle single harvest leafy green crop, each growth cycle was conducted for 30 days. The only nutrient supplementation in the plant growth bed of the aquaponic system was Fe, in its chelated form (6% Fe-EDDHA), at an application rate of 2 mg L−1 once every two weeks. The pH was periodically adjusted with 2 g of calcium hydroxide (Ca(OH)2) added to the sump only when the pH dropped below 6.5. 2.7. Data CollectionWater temperature, pH, total dissolved solids, and electrical conductivity were measured daily using multi-parameter water quality monitor analysis (PHT–027, China). The concentration of dissolved oxygen was measured twice a week using a dissolved oxygen meter (Pen–850045, Sper Scientific Ltd., Scottsdale, AZ, USA). Nitrite (NO2−) was measured twice a week using Sera nitrite-test kit, while nitrate (NO3−), total ammonium nitrogen (TAN), and phosphate (PO43−) were measured thrice a week using Spectroquant test kits following standard methods (Merck Pty Ltd., products; 1.14773.0001, 1.14752.0001, and 1.14848.0001, respectively) and recorded using a spectrophotometer (Merck Spectroquant® Pharo 300 spectrophotometer, Merck, Darmstadt, Germany). The concentration of free ammonia (NH3) in the water samples from the fish rearing tanks was determined following the calculations of Emerson et al. [18] using the values of temperature and pH on the day samples were taken. The chlorophyll content index (CCI) was measured on three leaves per plant using a portable meter (Apogee MC–100, Apogee Instruments, Inc., Logan, UT, USA) prior to harvesting. Chlorophyll fluorescence was measured using a plant efficiency Analyser, Handy PEA+ (Hansatech Instruments Ltd., Norfolk, UK). Maximal quantum yield of PSII photochemistry (Fv/Fm) was calculated using the software supplied by the manufacturer.A total of 16 plants from each deep-water hydroponic unit were harvested after 30 days. At the end of each crop cycle, the fresh weight of shoots and roots was recorded immediately after removing free surface moisture with soft paper towel. Plant height (from the base to the growing tip) was measured to the nearest mm. Shoot and root samples were oven-dried at 72 °C for 48 h to determine their dry mass. Roots were removed and the fresh weight of the individual shoot vegetation was recorded at an accuracy of 0.01 g. 2.8. Water and Leaf Mineral AnalysisLeaf and root samples were oven-dried at 72 °C for 48 h separately to determine their dry mass. Dried leaf samples were ground through a 1-mm sieve to ensure homogeneity. The ground leaf samples were dry-ashed for 4 h at 500 °C in a muffle furnace [19]. After cooling, 1 g from each representative sample was dissolved in 5 mL HCl (20%), and the solution was filtered through a Whatman 40 grade filter paper and diluted to a total volume of 50 mL with distilled water. The concentrations of iron (Fe), phosphorus (P), potassium (K), magnesium (Mg), calcium (Ca), zinc (Zn), sodium (Na), and copper (Cu) were determined using Inductively Coupled Plasma Optical Emission Spectrometry (ICP-OES) (715-ES, Varian Associates, Walnut Creek, CA, USA). The analytes were injected through a peristaltic pump. At the end of the study period, samples for water quality analysis were collected from each of the growth bed tanks and were also analyzed by ICP-OES. 2.9. DNA Extraction and PCR AmplificationAt the end of the first trial, four samples of lettuce roots were assembled by cutting one entire root from four plants from each of the four aquaponic units (total of 16 roots). The tools for cutting were held in a propane gas flame before use and disinfected with 70% ethanol. Each sample was placed into a 50 mL falcon tube filled with 50 mL sterile ultrapure water and vortexed at maximum speed for 20 min. In order to concentrate the bacteria, the samples were filtered through 0.2-µm filters (Supor® Membrane disc filters, PALL Life Sciences, Ann Arbor, MI, USA) with a vacuum pump (Rocker Model 801, vacuum pump 167801-22, Taiwan).DNA was extracted from microbial cells associated with 0.2-µm filters using a ZymoBIOMICSTM DNA Miniprep Kit, USA, according to the manufacturer’s instructions. DNA concentration was measured using a NanoDropTM 2000 (Thermo Fisher Scientific, Waltham, MA, USA). In addition, agarose gel electrophoresis of the isolated DNA samples was carried out in a 1% agarose gel solution, and the gel was visualized using a ChemiDoc™ XRS+ (Bio-Rad, Hercules, CA, USA). Amplification of the variable region V3–V4 of the 16S rRNA was performed using a universal primer set 16Sa-F (5′–TCG TCG GCA GCG TCA GAT GTG TAT AAG AGA CAG CAG CAG CCG CGG TAA- 3′) and 16Sa-R (5′–GTC TCG TGG GCT CGG AGA TGT GTA TAA GAG ACA GGT AAG GTT CYT CGC GT-3′). Each reaction mixture contained 50 ng of template DNA, 0.3 µM of each oligonucleotide primer, 0.3 mM of dNTP mix, 1× reaction buffer, 2.5 mM of MgCl2, and 1 unit of AccupolTM DNA polymerase and was made-up to 25 µL with PCR-grade water. A control, in which nuclease free water was added instead of DNA, was included in the samples used for PCR.The samples were amplified using a T100™ Thermal Cycler (BioRad Laboratories, Hercules, CA, USA) with the following conditions: initial denaturation at 98 °C for 5 min, then 7 cycles of 98 °C for 45 s, 45 °C for 30 s, and 72 °C for 1 min, followed by 18 cycles of 98 °C for 30 s, 50 °C for 30 s, and 72 °C for 1 min. A final extension was done at 72 °C for 5 min. Electrophoresis was performed for 45 min at 100 V. PCR products were visualized on a 1% agarose gel under a ChemiDoc™ XRS+ (Bio-Rad, Hercules, CA, USA). The amplified PCR products were examined by 1% gel electrophoresis (Figure 2). The expected size of amplicons was approximately 550 bp. The amplicon band was excised from the gel and purified using the ZymocleanTM Gel DNA recovery Kit (Zymo Research, Tustin, CA, USA) according to kit instructions. The gel purification was confirmed by electrophoresis on a 1% agarose gel under a ChemiDoc™ XRS+ (Bio-Rad, Hercules, CA, USA). A final volume of 15 μL of purified amplicon products was obtained. After purification, DNA was quantified using the PicoGreen assay (Invitrogen), and the quality was checked using a Bioanalyzer (Agilent). The Illumina MiSeq integrated next-generation sequencer (Illumina® Inc., San Diego, CA, USA) and a MiSeq Reagent Kit v3 (600 cycles) (Illumina® Inc., San Diego, CA, USA) were used to sequence the prepared amplicon libraries. The Nextera XT adaptors were used to multiplex the amplicon libraries before loading onto the MiSeq and sequencing. 2.10. Statistical Analysis and Bioinformatics ProcessingResults were expressed as mean ± standard error (SE), and treatment mean differences were analyzed using Student’s t-test for equal sample variance for all data except for the phosphorus and nitrate concentrations. Student’s t-test has been suggested to be suitable for small sample sizes [20], as used in this study, as compared to the use of non-parametric alternative tests. Where necessary, results from t-tests for unequal variances were used. A repeated measure analysis of variance (RM ANOVA) was used to determine the effect of Bacillus supplementation on changes of nutrient concentrations over time. An alpha error level of 5% (p < 0.05) was used to test the null hypothesis of no differences between treatment means or, in the case of RM ANOVA, the interaction term between treatment and repeated measures (time). The statistical software package TIBCO Statistica® (version 13.5.0) was used for all tests. To avoid bias caused by pseudo-replication [21], each aquaponic system was treated as an experimental unit, so that values of all plants in each experimental unit were averaged before they were used for statistical analyses.The sequence fastq files from the Illumina MiSeq were analyzed using Mothur platform version 1.41.3 release [22]. Dataset curation included removal of reads shorter than 100 bases, reads longer than 550 bases, and those with ambiguous nucleotides. Furthermore, chimeric sequences were removed using the VSEARCH [23] command within Mothur. Subsequently, unique reads were checked for chimeric sequences followed by their removal from the datasets. Classification of the sequence reads was done using Naïve Bayesian classifier against the Silva bacterial database (release version 132) and then plotted as a percentage of the total number of reads per sample. Non-bacterial, chloroplast, and mitochondrial operational taxonomic units (OTUs) were considered as contaminating sequences and removed prior to downstream analysis. All OTUs were clustered at a cut-off of 0.03. The taxonomical classification was performed down to genus level. Alpha diversity metrics were calculated using observed species, inverse Simpson diversity estimate, and Good’s coverage index were generated using Mothur. The analysis of the common and unique OTUs was conducted to investigate the root bacterial community from the two replicates per treatment through a Venn diagram. Only those taxa with an overall abundance of more than 0.2% (phylum level) and 0.1% at genus level were considered for statistical analysis. 3. Results 3.1. Water Quality Parameters in Fish Rearing TanksIn Growth Trial 1, water temperature fluctuated between 21.3 °C and 25.6 °C for the control tanks and 21.0 and 25.3 °C for the Bacillus-treated tanks (Table 1). The changes in temperature over time were similar between the Bacillus-treated and control systems (RM-ANOVA, p = 0.91). Both the levels of TDS and EC were not influenced by the addition of the Bacillus product (RM-ANOVA, p = 0.50 and p = 0.41, respectively). The levels of dissolved oxygen were maintained above 5 mg L−1. During this growth trial, nitrite levels were maintained below 1.0 mg L−1. With fish present, the average NH3 concentration for the control tanks was 0.002 mg L−1, while the Bacillus-treated tanks averaged 0.003 mg L−1 (Table 1). The treatment did not have a significant effect on the changes of ammonia over time (RM-ANOVA, p = 0.56). The average value of TAN for the control tanks was 0.33 mg L−1, while the Bacillus-treated tanks averaged 0.27 mg L−1, and this average was not influenced by the addition of Bacillus (RM-ANOVA, p = 0.42).In Growth Trial 2, water temperature varied between 26.2 °C and 26.7 °C for the control tanks and 25.5 and 26.7 °C for the Bacillus-treated tanks (Table 1). The fluctuations in temperature were not influenced by Bacillus (RM ANOVA, p = 0.28) The levels of dissolved oxygen and nitrite levels were maintained above 5 mg L−1 and below 1.0 mg L−1, respectively, during this trial. Average pH was not significantly affected by probiotic addition (RM ANOVA, p = 0.55). During this trial, TDS fluctuated between 330 and 471 mg L−1 for the control tanks and 331 and 446 mg L−1 for the Bacillus-treated tanks (Table 1). The changes in the levels of TDS and EC over time were not significantly affected by inclusion of Bacillus in the fish water tanks (RM ANOVA, p = 0.95; p = 0.83, respectively).The average value of TAN, for the control tanks, was 0.14 mg L−1, while the treatment averaged 0.15 mg L−1 and was not influenced by the addition of Bacillus (RM-ANOVA, p = 0.15). The addition of Bacillus did not have a significant effect on the changes of NH3 over time (RM-ANOVA, p = 0.17). At the end of the trial, NH3 in the control systems averaged 0.0006 mg L−1 as compared to 0.0005 mg L−1 in the Bacillus-treated systems (Table 1). 3.2. Nitrate and Phosphate Concentration Dynamics in the Deep-Water Culture SolutionIn Growth Trial 1, there was a significant increase in the concentration of nitrate and phosphate over the 30-day period in the Bacillus-treated systems compared to the control systems (RM ANOVA, F4,8 = 5.5, p = 0.019; F4,8 = 26.5, p = 0.00011, respectively). After approximately 21 days, the average nitrate level in the Bacillus-treated deep-water culture tanks increased significantly relative to the control systems. At the end of the experiment, nitrate in the control averaged 35.87 mg L−1, compared to 45.80 mg L−1 in the Bacillus treatment (Figure 3A). The Bacillus product significantly increased the phosphate concentrations in the Bacillus-treated systems from day 14 to the end of the experiment. The phosphate concentration reached 1.37 mg L−1 in the control, while the Bacillus treatment averaged 3.08 mg L−1 (Figure 3B).In Growth Trial 2, a similar trend was observed, with a significant increase in the concentration of nitrate and phosphate in the Bacillus-treated systems (RM ANOVA, F4,8 = 64.2, p < 0.00001; F4,8 = 84.7, p < 0.00001, respectively). The Bacillus product significantly increased the nitrate concentrations in the Bacillus-treated systems from day 7 until the end of the experiment (p < 0.0001). At the end of 30 days, nitrate in the control averaged 14.52 mg L−1 as compared to 26.27 mg L−1 in the Bacillus treatment (Figure 3C). The highest phosphate concentration in the control systems and Bacillus treatment was 1.14 mg L−1 and 2.35 mg L−1, respectively (Figure 3D). 3.3. Lettuce Growth and Chlorophyll ConcentrationIn the two trials, the Fv/Fm, the mean shoot dry weight, and the mean fresh weight of the harvested shoots from the Bacillus treatment was significantly higher (p < 0.05) than that of the control treatment (Table 2). In growth cycle one, shoot fresh weight at harvest was 23.8% higher (24.84 ± 0.18 g) in plants from the Bacillus treatment than in the control (20.07 ± 0.02 g) (Table 2). Corresponding dry weight of the lettuce shoot from the Bacillus treatment (0.76 ± 0.03 g) was 38.2% higher than in the control (0.55 ± 0.006 g). The chlorophyll fluorescence parameter Fv/Fm for the Bacillus treatment was 0.83 compared to 0.71 for the control.In the second growth cycle, shoot fresh weight at harvest was 29.4% higher (33.08 ± 1.36 g) in plants from the Bacillus treatment than in the control (25.57 ± 0.53 g) (Table 2). Corresponding average root fresh weight of plants from the Bacillus-treated systems (2.11 ± 0.04 g) was 27.9% higher than in the control (1.65 ± 0.05 g). No significant differences were observed in the CCI between the Bacillus treatment and the control (p = 0.30). 3.4. Water Chemical Analysis and Lettuce NutritionThere were no significant differences between treatment means for Ca, Cu, Fe, and Mg (p > 0.05) (Table 3) from water samples collected at the last day of the first trial. At the end of the study, water samples from the Bacillus treatment had higher concentrations of K, Na, P, and Zn than the control. For instance, Bacillus-treated systems accumulated approximately four times as much total phosphorus as the control (Table 3). The control systems recorded the highest Na content of 116.8 ± 1.6 mg L−1 compared to 98.6 ± 1.35 mg L−1 in the Bacillus treatment (Table 3).The average leaf K, P, and Zn contents in the Bacillus treatment were significantly higher than in the control (t-test, t = 5.14, p = 0.03; t = 11.94, p = 0.007; t = 5.85, p = 0.02, respectively, Table 4). However, there were no significant differences between treatment means for Ca, Mg, Na, Cu, and Fe concentrations (Table 4). 3.5. Taxonomic Assignment of ReadsA total of 179,490 raw sequence reads from two replicate samples were obtained with Bacillus-treated systems had a total of 76,751, while the control systems had a total of 102,739 raw sequence reads (Table 5). After removing poor-quality reads, a total of 65,906 sequences for the Bacillus treatment and 91,014 sequences for the control systems were generated. In addition, a total of 66,607 unique sequences for both Bacillus-treated samples and control samples were also generated. Removal of chimeras resulted into a total of 56,543 and 79,279 sequences for Bacillus-treated samples and control samples, respectively. The total percentage of sequences flagged as chimeric was 13.4% for all samples. After screening and filtering, a total of 47,044 and 68,125 reads were obtained for Bacillus-treated samples and control samples, respectively.Based on the taxonomic assignment of the reads, the bacterial communities in the two systems differed from each other (Table 6). Irrespective of the treatment, the dominant phyla were Proteobacteria, Bacteroidetes, Planctomycetes, Actinobacteria, and Verrucomicrobia (Figure 4A). The Proteobacteria phylum accounted for more than half of the total number of reads in both the control and the Bacillus-treatment. All sequences were identified into 30 classified phyla, but only 19 were found to have a relative abundance more than 0.2% in the control and the Bacillus-treated systems (Table 6). A small fraction (0.34–0.38%) of the total sequences could not be classified into any known phyla and were labelled as unclassified (Figure 4A). Other major phyla, including Firmicutes (3.24%), Actinobacteria (4.05%), and Acidobacteria (2.21%), were also identified in samples from the Bacillus-treatment.At the genus level, only 38 genera were identified as being dominant, with relative abundance greater than 0.2% of total bacteria reads (Figure 4B). The samples from the Bacillus-treated systems and the control largely contained the same genera, but the abundance of each genus varied between treatments (Figure 4B). Members of the genus Arenimonas were the most abundant in root samples, representing 11.29% and 8.67% of the total community in the control and Bacillus-treated systems, respectively (Table 7). In addition, Flavobacterium and Luteolibacter were abundant in the two systems, with Flavobacterium representing 2.78% for control and 1.67% for the Bacillus system, and Luteolibacter representing 1.18% and 1.62% of the total community, respectively.In the Bacillus-treated systems, the top two predominant genera were Thermomonas (7.7%) and Arenimonas (8.67%), which belong to the phylum Proteobacteria. In addition, Bacillus (2.90%) and Chryseobacterium (2.38%), which belong to the phyla Firmicutes and Bacteroidetes, respectively, were abundant. Samples from the Bacillus-treated systems contained relatively higher numbers of Nitrospira (0.37%) compared to 0.09% in the control systems. 3.6. Alpha Diversity and RarefactionSamples from Bacillus-treated aquaponic units contained a more diverse community as the Shannon index was higher than in the control (Figure 5). The Shannon index yielded an average of 5.60 for Bacillus-treated samples and 5.30 for the control samples, suggesting a relatively higher diversity of bacterial sequences in the Bacillus-treated samples. The average Good’s coverage was 95.16% and 95.60% for the Bacillus treatment and the control systems, respectively. The subsampling of the sequences still yielded sufficient resolution of bacterial communities, as suggested by the Good’s coverage index. Consistently, the community richness (total number of observed OTUs) and inverse Simpson in Bacillus-treated samples were higher than those in the control.Rarefaction curves were used as the method to compare species diversity in the two systems (Figure 6). The rarefaction curves of these samples did not approach the asymptote, which indicated that each system showed highly diversified bacterial communities. In this study, these curves indicated that OTUs were higher in samples from the Bacillus-treated systems than in the control systems. 3.7. Common and Unique Bacterial Communities from Replicate SystemsThe average number of unique OTUs were 355 and 327 for the Bacillus and control treatments, respectively (Figure 7). There was low variation in the number of OTUs between replicate systems. For instance, the total number of OTUs from B1 and B2 of the Bacillus-treated system were 1351 and 1348, respectively. Similarly, the total number of OTUs from C1 and C2 of the control were 1234 and 1226, respectively. The number of shared OTUs between the Bacillus-treated systems were 867, and 761 for the control. The number of unique OTUs, as shown by the Venn diagram, suggests that Bacillus samples contained the majority of OTUs in the dataset. 4. Discussion 4.1. Water Quality Management in Fish Rearing TanksWater temperature, NH3, TAN, NO2−, pH, and dissolved oxygen were maintained at similar levels between Trial 1 and Trial 2. These parameters were within acceptable levels as reported for aquaponics [24,25,26]. The water temperature for the fish tanks in both the control and Bacillus-treated systems across the two trials ranged from 21.0 to 26.7 °C. NH3 and NO2− concentrations remained below 1 mg L−1 during the trials. These low concentrations allow tilapia to be reared without negative effects on their health [24,26,27]. The pH values ranged between 6.63 and 7.8 in Growth Trial 1 and between 6.52 and 7.09 for Growth Trial 2. Fish tolerate a wide range of pH but do best at levels of 6.5–8.5 [24,28]. Even at the higher pH-values, the concentrations of free ammonia (NH3) remained below harmful levels for tilapia. In addition, the dissolved oxygen concentrations were above 5 mg L−1, which is an acceptable level for aquaponics as recommended by Sallenave [17].EC and TDS values increased in both systems across the two trials over time, indicating the presence of ions released from both the fish feed and from the mineralization of accumulated organic matter. However, levels of EC and TDS did not differ between treatments for each trial. In our study, EC levels ranged from 0.55 to 0.84 mScm−1 for Trial 1, and from 0.46 to 0.78 mScm−1 for Trial 2. The TDS ranged from 350 to 584 mg L−1 and 330 to 471 mg L−1 for Trial 1 and Trial 2, respectively. Both EC and TDS were within the optimum range for culturing fish [26,29,30]. 4.2. Lettuce GrowthIn general, lettuce growth was relatively low. After 30 days in Trial 1, the average final shoot weight was 24.84 and 20.07 g plant−1 for the Bacillus-treated and the control systems, respectively, compared to 33.08 and 25.57 g plant−1 in Trial 2. Hernandez et al. [31] reported higher average final lettuce fresh weight in the range of 53.42 g and 62.7 g plant−1 with a crop cycle of 55 days. Our study used the same cultivar as reported by Hernandez et al. [31]; however, there were variations in systems design. The differences in growth could be due to differences in growth duration, the scale and maturity of the systems, type of systems (hydroponics vs. aquaponics), and the light intensity. However, the growth trials demonstrated improved growth in the Bacillus-treated aquaponics systems.The fresh weight of the harvested shoots and the shoot dry weight were significantly higher in the Bacillus-treated systems compared to the control systems in both crop cycles. Higher shoot weight could possibly be attributed to the higher nitrate and phosphate levels in the Bacillus-treatments. A study by Cerozi et al. [9] showed enhanced lettuce growth and phosphorus accumulation in aquaponics systems treated with Bacillus. In addition, Bacillus may influence factors that stimulate root growth, leading to greater nutrient uptake. Bacillus spp. are also known plant growth enhancers, with the ability to protect plants against pathogens through mechanisms associated with induced systemic resistance [13,32,33].The Fv/Fm was significantly higher in the Bacillus-treated systems. According to Murchie and Lawson [34], the value of Fv/Fm for unstressed leaves is approximately 0.81–0.83. Similar values were observed in the Bacillus-treated systems in our study, suggesting that the lettuce plants were not stressed. 4.3. Nutrient Accumulation in Lettuce and WaterAt the end of Trial 1, significantly higher levels of P, K, and Zn were observed in lettuce when Bacillus was added to the system. A gradual increase in phosphate concentration in deep water culture systems treated with Bacillus was reflected in phosphorus accumulation in leaves, implying that the uptake of phosphorus by plants was influenced by the phosphate concentration in the deep-water culture growth beds. Plants grown in Bacillus-treated systems accumulated approximately four times as much total phosphorus as the control. Bacillus spp. possess strong growth-promoting activities such as solubilization of minerals, nitrogen fixation, production of antibiotics, siderophore production, and production of secondary metabolites [35]. Through oxido-reductive systems and proton extrusion, Bacillus strains can increase bioavailability of Zn by producing chelating ligands and secreting organic acids [36], such as 2-ketogluconic acid and gluconic acid, which solubilize Zn. 4.4. Dissolved Nitrate and Phosphate in the Deep-Water Culture Growth BedsIn the two trials, the levels of nitrate in the deep-water nutrient solution were within tolerable limits (<150 mg L−1) for plants under aquaponics systems [17,37]. The average nitrate values in the Bacillus-treated systems were significantly higher than in the control systems. The increase in phosphate and nitrate concentrations in aquaponic systems treated with Bacillus enhanced lettuce growth. Although aquaponics systems were inoculated with a commercial product FINCO as a source of nitrifying bacteria during biofilter establishment, the levels of nitrate and phosphate accumulated faster in the Bacillus-treated systems than in the control systems during the growth trials. It could be possible that Bacillus might have enhanced biological nitrification that resulted in significant changes in nitrate levels. The different nitrate and phosphate levels observed between the trials was because each was run independently and could be attributed to the total fish biomass at the beginning of each trial.The phosphate levels in the control systems remained relatively low in both trials. Most plants need a phosphate concentration of 1.9–2.8 mg L−1 for adequate growth in culture solutions [38]. The systems treated with Bacillus in contrast showed significant increases in the phosphate concentrations in the deep-water nutrient solution. Since Bacillus can mineralize different forms of phosphorus, it is possible that the addition of the probiotic increased organic phosphorus mineralization in the deep-water culture solutions. It has been reported that species belonging to Bacillus are able to produce phytase enzymes for the mineralization of phytates [13,16,39], which could possibly have contributed to increased phosphate levels. Despite variations between trials in the changes in nitrate and phosphate levels over time, the addition of Bacillus product increased nitrate and phosphate levels in both trials, which further strengthens the conclusion that Bacillus can increase the levels of these plant nutrients. However, whether the increased levels of nutrients reported in our study are partly due to inherent capacity of the commercial Bacillus product to supply nutrients requires further investigation. 4.5. Root Associated Core MicrobiotaAt the phylum level, our results suggest that there was a predominance of Proteobacteria and Bacteroidetes in both the control and Bacillus-treatments. Proteobacteria and Bacteroidetes are known to respond rapidly to carbon sources and are generally considered to be r-strategists and fast-growing bacteria [40,41]. The enrichment of Proteobacteria and Bacteroidetes in aquaponics was reported by Schmautz [42] and Eck et al. [43], but with different relative abundances to our study. Our results confirmed that these organisms predominate in the roots. In reference to soil-based studies, Proteobacteria and Bacteroidetes were described as effective rhizosphere and root colonizers in several plants such as rice [44] and wheat [45] because of their ability to utilize root exudates [46].Members of the bacterial phyla Acidobacteria, Verrucomicrobia, Firmicutes, and Planctomycetes, were more abundant in Bacillus-treated systems than in the control systems. These phyla are mostly involved in physiological functions such as carbon usage, nitrogen assimilation, metabolism of iron, antimicrobials, and abundance of transporters [47,48]. For example, Acidobacteria have a large proportion of genes encoding for transporters. The high number of different transport systems facilitates the acquisition of a broad range of substrate categories, including amino acids, peptides, siderophores, cations, or anions [48]. The phylum Verrucomicrobia has been detected in different soil, freshwater, and marine environments [49]. One of the most notable features of freshwater Verrucomicrobia is their role in polysaccharide degradation [49,50]. Firmicutes have been reported to utilize carbon sources and produce lactic acid, acetone, butanol, and ethanol, which contribute to nutrient turnover [51]. The high abundance of Planctomycetes in our study may be an indication of nitrogen cycling in the aquaponics system. Members of the Planctomycetes are known to perform anaerobic ammonium oxidation (anammox). They oxidise ammonium with nitrite as the electron acceptor to yield nitrogen [52]. Schmautz et al. [42] reported high numbers of unclassified planctomycetes in a lettuce-tilapia aquaponic system.At genus level, there were relatively high numbers of Arenimonas and Flavobacterium enriched in the lettuce roots in both the control and the Bacillus-treatments. The enrichment of Arenimonas could possibly be due to their versatile abilities to utilize root metabolites, degrade aromatic compounds, and produce anti-microbial substances. Li et al. [53] found Arenimonas to appear at early stages of succession, indicating that they may be copiotrophic and fast-growing bacteria, which are able to exploit a transient niche for nutrition at the early growth stage. It has been reported that abundance of the genus Flavobacterium is often associated with the capacity to degrade complex organic compounds [54]. In nature, Flavobacterium are known to mineralize organic substrates (e.g., carbohydrates, amino acids, and proteins) and degrade organic matter and some organisms (bacteria, fungi, and insects) using a variety of enzymes [54].Thermomonas was among the genus that was most influenced by Bacillus addition to the systems. The relative abundance of this group was 1.72% and 7.70% of the total genus-defined root-associated bacteria in control samples and Bacillus-treated samples, respectively. Thermomonas spp. are filamentous aerobic chemoorganotrophs that do not reduce nitrate to nitrite and do not usually utilize carbohydrates, suggesting the presence of several organic compounds in the aquaponics environment. Wongkiew et al. [41] also reported dominant OTUs belonging to Thermomonas spp. in plant roots of aquaponic systems. Thermomonas has been previously demonstrated to play a role in denitrification, but not all denitrifiers can perform complete denitrification by reducing nitrate to molecular nitrogen. Some of them lack critical enzymes to reduce nitrate to nitrite, nitrite to nitric oxide, or nitrous oxide to nitrogen gas [55]. This may explain the gradual increase of nitrate in Bacillus-treated systems. Further investigations are needed to determine if Thermomonas can be considered true denitrifiers.In our study, a relatively high proportion of reads (2.9%) from the plant roots was assigned to the genus Bacillus and (0.08%) to Pseudomonas in samples from Bacillus-treated systems, indicating that lettuce plants could have selected a community that is able to perform inherent biocontrol on its roots. Schmautz et al. [42] reported similar findings with lettuce plants in aquaponics systems integrated with tilapia, although with different relative abundances. However, the potential of plant root communities for inherent biocontrol of plant pathogens in aquaponics is not yet known. A large group of Pseudomonas spp. and Bacillus spp. have been reported to produce antimicrobial compounds that can inhibit growth of a wide range of pathogens [56]. It has been reported that Bacillus spp. and Pseudomonas spp. possess large gene clusters involved in detoxification, as well as the production of antibiotics and siderophores [14,57].Bacillus-treated systems were characterized by a significantly higher abundance of bacteria assigned to Chryseobacterium, Nitrospira, and Cloacibacterium. It has been demonstrated that siderophore production by Chryseobacterium spp. alleviates iron starvation in tomato plants [58]. We identified Nitrospira as the dominant nitrite-oxidising bacteria (NOB). A similar observation was reported by Schmautz et al. [42] and Eck et al. [43], demonstrating Nitrospira as the most prevalent genus among the known nitrifiers in aquaponic systems. Nitrospira are generally considered K-strategists NOB, favoring oligotrophic environments [59]. The abundance of Nitrospira in Bacillus-treated systems shows a versatile metabolic network driving nitrification in biofilters of aquaponics systems. For instance, nitrite oxidizing Nitrospira spp. possess a diverse array of metabolic pathways, such as complete ammonium oxidation [60], hydrolysis of urea, and cyanate to ammonia, thereby initiating nitrification [59,61]. This metabolic versatility enables Nitrospira to adapt to different environments characterized by low NH4+ and NO2− concentrations [61]. Whether Nitrospira in aquaponic systems transform complete nitrification through these alternate pathways requires further research. 5. ConclusionsThe study has demonstrated the value of Bacillus supplementation in aquaponic systems. The addition of a commercial mixture of Bacillus spp. increased lettuce growth in two independent growth trials compared to control systems with no supplementation. The addition of the probiotic also increased the relative levels of phosphate and nitrate, which very likely contributed to the increased lettuce growth in the Bacillus-treated systems.Bacillus supplementation resulted in significant changes in the composition of bacterial communities associated with lettuce roots. We found that several members of the bacterial phyla Acidobacteria, Verrucomicrobia, Firmicutes, and Planctomycetes were more abundant in the Bacillus-treated systems than in the control systems. Our study also found that Bacillus-treated systems were characterized by a significantly higher abundance of bacterial genera assigned to Thermomonas, Pseudomonas, Bacillus, Chryseobacterium, Nitrospira, and Cloacibacterium. From this study, we can conclude that the positive effects (lettuce growth, increased levels of phosphorus and nitrate) observed in systems treated with the Bacillus mixture might be due to bacterial activity, although this will require further investigation.
+
+
+Author ContributionsConceptualization, N.K. and B.W.; methodology, N.K.; H.K. and B.W.; data curation, N.K. and H.K.; writing of original draft, N.K.; reviewing and editing, H.K. and B.W. All authors have read and agreed to the published version of the manuscript.FundingThis study was carried out with financial support from Rhodes University and the DAAD scholarship Programme for In-Region Rhodes University of South Africa, 2018.Institutional Review Board StatementEthics statement is included in this article under Section 2.1.Informed Consent StatementNot applicable.Data Availability StatementThe sequence datasets generated in this study have been deposited in the sequence reads archive (SRA) database of the National Centre of Biotechnology Information (SRA accession: SRR11496721).AcknowledgmentsWe acknowledge the Aquatic Genomics Research Platform at the South African Institute of Aquatic Biodiversity (SAIAB) and Gwynneth F. Matcher for her assistance in the high-throughput sequencing application. The design of the small-scale aquaponics systems used in this study were adapted from commercial systems used by local aquaponics practitioners, and in this regard the authors acknowledge Martin Fick of Practical Aquaponics.Conflicts of InterestThe authors declare that they have no conflict of interest.ReferencesRakocy, J.E.; Masser, M.P.; Losordo, T.M. Recirculating Aquaculture Tank Production Systems: Aquaponics—Integrating Fish and Plant Culture; Southern Regional Aquaculture Center: Stoneville, MS, USA, 2006; pp. 1–16. [Google Scholar]Kasozi, N.; Tandlich, R.; Fick, M.; Kaiser, H.; Wilhelmi, B. Iron supplementation and management in aquaponic systems: A review. Aquac. Rep. 2019, 15, 1–10. [Google Scholar] [CrossRef]Joyce, A.; Timmons, M.; Goddek, S.; Pentz, T. Bacterial Relationships in Aquaponics: New Research Direction. In Aquaponics Food Production Systems; Goddek, S., Joyce, A., Kotzen, B., Burnell, G.M., Eds.; Springer: Cham, Switzerland, 2019; pp. 145–161. [Google Scholar]Kasozi, N.; Abraham, B.; Kaiser, H.; Wilhelmi, B. The complex microbiome in aquaponics: Significance of the bacterial ecosystem. Ann. Microbiol. 2021, 71, 1–13. [Google Scholar] [CrossRef]Gatesoupe, F.J. The use of probiotics in aquaculture. Aquaculture 1999, 180, 147–165. [Google Scholar] [CrossRef]Kuebutornye, F.K.A.; Abarike, E.D.; Lu, Y. A review on the application of Bacillus as probiotics in aquaculture. Fish Shellfish Immunol. 2019, 87, 820–828. [Google Scholar] [CrossRef]Irianto, A.; Austin, B. Probiotics in aquaculture. J. Fish Dis. 2002, 25, 633–642. [Google Scholar] [CrossRef]Ahmad, F.; Ahmad, I.; Khan, M.S. Screening of free-living Rhizospheric bacteria for their multiple plant growth promoting activities. Microbiol. Res. 2008, 163, 173–181. [Google Scholar] [CrossRef]Cerozi, B.D.S.; Fitzsimmons, K. Use of Bacillus spp. to enhance phosphorus availability and serve as a plant growth promoter in aquaponics systems. Sci. Hortic. 2016, 211, 277–282. [Google Scholar] [CrossRef] [Green Version]Bartelme, R.P.; Oyserman, B.O.; Blom, J.E.; Sepulveda-Villet, O.J.; Newton, R.J. Stripping away the Soil: Plant growth promoting microbiology opportunities in aquaponics. Front. Microbiol. 2018, 9, 1–7. [Google Scholar] [CrossRef] [PubMed] [Green Version]Lugtenberg, B.; Kamilova, F. Plant-Growth-Promoting rhizobacteria. Annu. Rev. Microbiol. 2009, 63, 541–556. [Google Scholar] [CrossRef] [PubMed] [Green Version]Zahir, A.A.; Arshad, M.; Frankenberger, W.T. Plant growth promoting rhizobacteria: Applications and perspectives in agriculture. Adv. Agron. 2004, 81, 97–168. [Google Scholar]Martínez-Viveros, O.; Jorquera, M.A.; Crowley, D.E.; Gajardo, G.; Mora, M.L. Mechanisms and practical considerations involved in plant growth promotion by rhizobacteria. J. Soil Sci. Plant Nutr. 2010, 10, 293–319. [Google Scholar] [CrossRef] [Green Version]Lareen, A.; Burton, F.; Schafer, P. Plant root-microbe communication in shaping root microbiomes. Plant Mol. Biol. 2016, 90, 575–587. [Google Scholar] [CrossRef] [Green Version]Nadeem, S.M.; Ahmad, M.; Zahir, Z.A.; Javaid, A.; Ashraf, M. The role of mycorrhizae and plant growth promoting rhizobacteria (PGPR) in improving crop productivity under stressful environments. Biotechnol. Adv. 2014, 32, 429–448. [Google Scholar] [CrossRef]Hayat, R.; Ali, S.; Amara, U.; Khalid, R.; Ahmed, I. Soil beneficial bacteria and their role in plant growth promotion: A review. Ann. Microbiol. 2010, 60, 579–598. [Google Scholar] [CrossRef]Sallenave, R. Important Water Quality Parameters in Aquaponics Systems; New Mexico State University: Las Cruces, NM, USA, 2016; Volume 680, pp. 1–8. [Google Scholar]Emerson, K.; Russo, R.C.; Lund, R.E.; Thurston, R.V. Aqueous ammonia equilibrium calculations: Effect of pH and temperature. J. Fish. Res. Board Can. 1975, 32, 2379–2383. [Google Scholar] [CrossRef]Kalra, Y.P. Handbook of Reference Methods for Plant Analysis; CRC Press: Boca Raton, FL, USA, 1998; pp. 165–170. [Google Scholar]De Winter, J.C.F. Using the Student’s t-test with extremely small sample sizes. Pract. Asses. Res. Eval. 2013, 18, 1–12. [Google Scholar]Hurlbert, S.H. Pseudoreplication and the design of ecological field experiments. Ecol. Monogr. 1984, 54, 187–211. [Google Scholar] [CrossRef] [Green Version]Schloss, P.D.; Westcott, S.L.; Ryabin, T.; Hall, J.R.; Hartmann, M.; Hollister, E.B.; Lesniewski, R.A.; Oakley, B.B.; Parks, D.H.; Robinson, C.J.; et al. Introducing mothur: Open-Source, platform-independent, community supported software for describing and comparing microbial communities. Appl. Environ. Microbiol. 2009, 75, 7537–7541. [Google Scholar] [CrossRef] [Green Version]Rognes, T.; Flouri, T.; Nichols, B.; Quince, C.; Mahé, F. VSEARCH: A versatile open-source tool for metagenomics. PeerJ 2016, 4, e2409v1. [Google Scholar] [CrossRef]Somerville, C.; Cohen, M.; Pantanella, E.; Stankus, A.; Lovatelli, A. Small-Scale Aquaponic Food Production. Integrated Fish and Plant Farming; Technical Paper No. 589; FAO Fisheries and Aquaculture: Rome, Italy, 2014; pp. 133–134. [Google Scholar]DeLong, D.P.; Losordo, T.M.; Rakocy, J.E. Tank Culture of Tilapia; Southern Regional Aquaculture Centre: Stoneville, MS, USA, 2009; p. 282. [Google Scholar]Reyes Yanes, A.; Martinez, P.; Ahmad, R. Towards automated aquaponics: A review on monitoring, IoT, and smart systems. J. Clean. Prod. 2020, 263, 1–15. [Google Scholar]Stone, N.M.; Thomforde, H.K. Understanding Your Fishpond Water Analysis Report; University of Arkansas: Pine Bluff, AR, USA, 2004. [Google Scholar]Tyson, R.V.; Treadwell, D.D.; Simonne, E.H. Opportunities and challenges to sustainability in aquaponic systems. HortTechnology 2011, 21, 6–13. [Google Scholar] [CrossRef]Lennard, W.; Goddek, S. Aquaponics: The basics. In Aquaponics Food Production Systems; Goddek, S., Joyce, A., Kotzen, B., Burnell, G.M., Eds.; Springer: Cham, Switzerland, 2019; pp. 129–131. [Google Scholar]Yildiz, H.Y.; Robaina, L.; Pirhonen, J.; Mente, E.; Domínguez, D.; Parisi, G. Fish welfare in aquaponic systems: Its relation to water quality with an emphasis on feed and faeces—A review. Water 2017, 9, 13. [Google Scholar] [CrossRef] [Green Version]Hernandez, E.; Timmons, M.B.; Mattson, N.S. Quality, yield, and biomass efficacy of several hydroponic lettuce (Lactuca sativa L.) cultivars in response to high pressure sodium lights or light emitting diodes for greenhouse supplemental lighting. Horticulturae 2020, 6, 7. [Google Scholar] [CrossRef] [Green Version]García, J.A.L.; Probanza, A.; Ramos, B.; Palomino, M.R.; Manero, F.J.G. Effect of inoculation of Bacillus licheniformis on tomato and pepper. Agronomie 2004, 24, 169–176. [Google Scholar] [CrossRef] [Green Version]Niazi, A.; Manzoor, S.; Asari, S.; Bejai, S.; Meijer, J.; Bongcam-Rudloff, E.; Gijzen, M. Genome analysis of Bacillus amyloliquefaciens subsp. plantarum UCMB5113: A Rhizobacterium that improves plant growth and stress management. PLoS ONE 2014, 9, e104651. [Google Scholar] [CrossRef] [PubMed]Murchie, E.H.; Lawson, T. Chlorophyll fluorescence analysis: A guide to good practice and understanding some new applications. J. Exp. Bot. 2013, 64, 3983–3998. [Google Scholar] [CrossRef] [Green Version]Chen, X.H.; Koumoutsi, A.; Scholz, R.; Eisenreich, A.; Schneider, K.; Heinemeyer, I.; Morgenstern, B.; Voss, B.; Hess, W.R.; Reva, O.; et al. Comparative analysis of the complete genome sequence of the plant growth promoting bacterium Bacillus amyloliquefaciens FZB42. Nat. Biotechnol. 2007, 25, 1007–1014. [Google Scholar] [CrossRef] [Green Version]Mumtaz, M.Z.; Ahmad, M.; Jamil, M.; Hussain, T. Zinc solubilizing Bacillus spp potential candidates for biofortification of maize. Microbiol. Res. 2017, 202, 51–60. [Google Scholar] [CrossRef]Graber, A.; Junge, R. Aquaponic systems: Nutrient recycling from fish wastewater by vegetable production. Desalination 2009, 246, 147–156. [Google Scholar] [CrossRef]Asher, C.J.; Loneragan, J.F. Response of plants to phosphate concentration in solution culture: I. Growth and phosphorus content. Soil Sci. 1967, 103, 225–233. [Google Scholar] [CrossRef]Rodríguez, H.; Fraga, R. Phosphate solubilizing bacteria and their role in plant growth promotion. Biotechnol. Adv. 1999, 17, 319–339. [Google Scholar] [CrossRef]Peiffer, J.A.; Spor, A.; Koren, O.; Jin, Z.; Green, S.; Dangl, J.L. Diversity and heritability of the maize rhizosphere microbiome under field conditions. Proc. Natl. Acad. Sci. USA 2013, 110, 6548–6553. [Google Scholar] [CrossRef] [Green Version]Wongkiew, S.; Park, M.R.; Chandran, K.; Khanal, S.K. Aquaponic systems for sustainable resource recovery: Linking nitrogen transformations to microbial communities. Environ. Sci. Technol. 2018, 52, 12728–12739. [Google Scholar] [CrossRef]Schmautz, Z.; Graber, A.; Jaenicke, S.; Goesmann, A.; Junge, R.; Smits, T.H.M. Microbial diversity in different compartments of an aquaponics system. Arch. Microbiol. 2017, 199, 613–620. [Google Scholar] [CrossRef] [PubMed]Eck, M.; Sare, A.R.; Massart, S.; Schmautz, Z.; Junge, R.; Smits, T.H.; Mjijakli, M.H. Exploring bacterial communities in aquaponic systems. Water 2019, 11, 260. [Google Scholar] [CrossRef] [Green Version]Edwards, J.; Johnson, C.; Santos-Medellín, C.; Lurie, E.; Podishetty, N.K.; Bhatnagar, S.; Bhatnagar, S.; Eisen, J.A.; Sundaresan, V. Structure, variation, and assembly of the root-associated microbiomes of rice. Proc. Natl. Acad. Sci. USA 2015, 112, E911–E920. [Google Scholar] [CrossRef] [PubMed] [Green Version]Ai, C.; Liang, G.; Sun, J.; Wang, X.; He, P.; Zhou, W.; He, X. Reduced dependence of rhizosphere microbiome on plant-derived carbon in 32-year long-term inorganic and organic fertilized soils. Soil Biol. Biochem. 2015, 80, 70–78. [Google Scholar] [CrossRef]Fierer, N.; Bradford, M.A.; Jackson, R.B. Toward an ecological classification of soil bacteria. Ecology 2007, 88, 1354–1364. [Google Scholar] [CrossRef] [PubMed]Hu, Z.; Lee, J.W.; Chandran, K.; Kim, S.; Brotto, A.C.; Khanal, S.K. Effect of plant species on nitrogen recovery in aquaponics. Bioresour. Technol. 2015, 188, 92–98. [Google Scholar] [CrossRef] [PubMed]Kielak, A.M.; Barreto, C.C.; Kowalchuk, G.A.; van Veen, J.A.; Kuramae, E.E. The ecology of Acidobacteria: Moving beyond genes and genomes. Front. Microbiol. 2016, 7, 1–16. [Google Scholar] [CrossRef] [PubMed] [Green Version]Cabello-Yeves, P.J.; Ghai, R.; Mehrshad, M.; Picazo, A.; Camacho, A.; Rodriguez-Valera, F. Reconstruction of diverse verrucomicrobial genomes from metagenome datasets of freshwater reservoirs. Front. Microbiol. 2017, 8, 1–17. [Google Scholar] [CrossRef] [Green Version]Cardman, Z.; Arnosti, C.; Durbin, A.; Ziervogel, K.; Cox, C.; Steen, A.; Teske, A. Verrucomicrobia are candidates for polysaccharide-degrading bacterioplankton in an Arctic fjord of Svalbard. Appl. Environ. Microbiol. 2014, 80, 3749–3756. [Google Scholar] [CrossRef] [PubMed] [Green Version]Gu, Y.; Ding, Y.; Ren, C.; Sun, Z.; Rodionov, D.A.; Zhang, W.; Yang, S.; Yang, C.; Jiang, W. Reconstruction of xylose utilization pathway and regulons in Fermicutes. BMC Genom. 2010, 11, 255–268. [Google Scholar] [CrossRef] [Green Version]Kuenen, J.G. Anammox bacteria: From discovery to application. Nat. Rev. Microbiol. 2008, 6, 320–326. [Google Scholar] [CrossRef]Li, X.Z.; Rui, J.P.; Mao, Y.J.; Yannarell, A.; Mackie, R. Dynamics of the bacterial community structure in the rhizosphere of a maize cultivar. Soil Biol. Biochem. 2014, 68, 392–401. [Google Scholar] [CrossRef]Kolton, M.; Erlacher, A.; Berg, G.; Cytryn, E. The Flavobacterium genus in the plant holobiont: Ecological, physiological, and applicative insights. In Microbial Models: From Environmental to Industrial Sustainability. Microorganisms for Sustainability; Castro-Sowinski, S., Ed.; Springer: Singapore, 2016; pp. 189–207. [Google Scholar]Holmes, D.E.; Dang, Y.; Smith, J.A. Nitrogen cycling during wastewater treatment. Adv. Appl. Microbiol. 2019, 106, 113–192. [Google Scholar] [PubMed]Raaijmakers, J.M.; Brunijn, I.; Nybrow, O.; Ongena, M. Natural functions of lipopeptides from Bacillus and Pseudomonas: More than surfactants and antibiotics. FEMS Microbiol. Rev. 2010, 34, 1037–1062. [Google Scholar] [CrossRef] [Green Version]Van Loon, L.C.; Bakker, P.A.H.M. Induced systemic resistance as a mechanism of disease suppression by rhizobacteria. In PGPR: Biocontrol and Biofertilization; Siddiqui, Z.A., Ed.; Springer: Dordrecht, The Netherlands, 2006; pp. 39–66. [Google Scholar]Radzki, W.; Manero, F.G.; Algar, E.; García, J.L.; García-Villaraco, A.; Solano, B.R. Bacterial siderophores efficiently provide iron to iron-starved tomato plants in hydroponics culture. Antonie Van Leeuwenhoek 2013, 104, 321–330. [Google Scholar] [CrossRef] [Green Version]Bartelme, R.P.; McLellan, S.L.; Newton, R.J. Freshwater recirculating aquaculture system operations drive biofilter bacterial community shifts around a stable nitrifying consortium of ammonia-oxidizing archaea and comammox Nitrospira. Front. Microbiol. 2017, 8, 1–18. [Google Scholar] [CrossRef] [PubMed] [Green Version]Daims, H.; Lebedeva, E.V.; Pjevac, P.; Han, P.; Herbold, C.; Albertsen, M.; Jehmlich, N.; Palatinszky, M.; Vierheilig, J.; Bulaev, A.; et al. Complete nitrification by Nitrospira bacteria. Nature 2015, 528, 555–559. [Google Scholar] [CrossRef] [PubMed]Palatinszky, M.; Herbold, C.; Jehmlich, N.; Pogoda, M.; Han, P.; von Bergen, M.; Lagkouvardos, I.; Karst, S.M.; Galushko, A.; Koch, H.; et al. Cyanate as an energy source for nitrifiers. Nature 2015, 524, 105–108. [Google Scholar] [CrossRef] [PubMed] [Green Version]
+
+
+
+
+
+
+
+Figure 1.
+Schematic diagram of a single experimental aquaponics unit and directions of flow of water. Each deep-water culture unit consisted of 16 plants with a spacing of 15 cm × 15 cm between plants. The dissolved oxygen in each deep water culture unit was maintained above 6.0 mg L−1.
+
+
+
+
+ Figure 1.
+Schematic diagram of a single experimental aquaponics unit and directions of flow of water. Each deep-water culture unit consisted of 16 plants with a spacing of 15 cm × 15 cm between plants. The dissolved oxygen in each deep water culture unit was maintained above 6.0 mg L−1.
+
+
+
+
+
+
+
+
+
+Figure 2.
+Agarose gel electrophoresis of the PCR products amplified from the roots of lettuce with or without Bacillus treatment. Lane L shows the 100-bp DNA ladder, followed by a negative control. Lanes A and B are the amplification products from root samples from the control, and lanes C and D are the root samples from systems supplemented with a Bacillus probiotic.
+
+
+
+
+ Figure 2.
+Agarose gel electrophoresis of the PCR products amplified from the roots of lettuce with or without Bacillus treatment. Lane L shows the 100-bp DNA ladder, followed by a negative control. Lanes A and B are the amplification products from root samples from the control, and lanes C and D are the root samples from systems supplemented with a Bacillus probiotic.
+
+
+
+
+
+
+
+
+
+Figure 3.
+Nitrate and phosphate concentration changes (A–D) in deep-water culture solution in the control and Bacillus treatment for the two trials. Each data point is the mean ± SE. Water samples were collected three days in each week from each system. RM-ANOVA was used to compare means for phosphate and nitrate concentrations between treatments over time (weeks). Tukey’s HSD post-hoc test at α = 0.05 was used to compare treatment means between treatments and treatment × time. 0* time at planting.
+
+
+
+
+ Figure 3.
+Nitrate and phosphate concentration changes (A–D) in deep-water culture solution in the control and Bacillus treatment for the two trials. Each data point is the mean ± SE. Water samples were collected three days in each week from each system. RM-ANOVA was used to compare means for phosphate and nitrate concentrations between treatments over time (weeks). Tukey’s HSD post-hoc test at α = 0.05 was used to compare treatment means between treatments and treatment × time. 0* time at planting.
+
+
+
+
+
+
+
+
+
+Figure 4.
+(A): Bar charts representing the average relative abundance of bacterial phyla from lettuce roots in aquaponic systems in the control and Bacillus treatment. Phyla that represented less than 0.2% of the total reads are displayed under “other phyla”, which contain the phyla Elusimicrobia, Epsilonbacteraeota, Dadabacteria, Fibrobacteres, Spirochaetes, Omnitrophicaeota, Hydrogenedentes, Kiritimatiellaeota, Fibrobacteres, candidate division FCPU426, BRC1, and WS4. (B): Bar charts representing the average relative abundance of bacterial genera from lettuce roots in aquaponic systems in the control and Bacillus treatment. Only genera representing more than 0.2% of the total reads are shown.
+
+
+
+
+ Figure 4.
+(A): Bar charts representing the average relative abundance of bacterial phyla from lettuce roots in aquaponic systems in the control and Bacillus treatment. Phyla that represented less than 0.2% of the total reads are displayed under “other phyla”, which contain the phyla Elusimicrobia, Epsilonbacteraeota, Dadabacteria, Fibrobacteres, Spirochaetes, Omnitrophicaeota, Hydrogenedentes, Kiritimatiellaeota, Fibrobacteres, candidate division FCPU426, BRC1, and WS4. (B): Bar charts representing the average relative abundance of bacterial genera from lettuce roots in aquaponic systems in the control and Bacillus treatment. Only genera representing more than 0.2% of the total reads are shown.
+
+
+
+
+
+
+
+
+
+Figure 5.
+Comparison of bacterial community alpha diversities between the control and Bacillus-treated root samples of the aquaponics systems. The graphs presented are: (A) Observed richness; (B) Good’s coverage index; (C) An inverse Simpson index; (D) A Shannon index. The bottom and top of the box are the first and third quartiles, and the line inside the box is the median.
+
+
+
+
+ Figure 5.
+Comparison of bacterial community alpha diversities between the control and Bacillus-treated root samples of the aquaponics systems. The graphs presented are: (A) Observed richness; (B) Good’s coverage index; (C) An inverse Simpson index; (D) A Shannon index. The bottom and top of the box are the first and third quartiles, and the line inside the box is the median.
+
+
+
+
+
+
+
+
+
+Figure 6.
+Rarefaction analysis for the lettuce root samples. Curves were generated for 97% levels of OTU.
+
+
+
+
+ Figure 6.
+Rarefaction analysis for the lettuce root samples. Curves were generated for 97% levels of OTU.
+
+
+
+
+
+
+
+
+
+Figure 7.
+Venn diagram showing shared and specific OTUs in the control and Bacillus treatment. OTUs are defined at the 97% sequence similarity level from replicate samples. B and C represent systems for Bacillus and control, respectively.
+
+
+
+
+ Figure 7.
+Venn diagram showing shared and specific OTUs in the control and Bacillus treatment. OTUs are defined at the 97% sequence similarity level from replicate samples. B and C represent systems for Bacillus and control, respectively.
+
+
+
+
+
+
+
+
+
+Table 1.
+Comparison of water quality in the control and Bacillus-treated systems from the fish rearing tanks. The ranges of water quality variables during the two lettuce production trials are given. Mean values followed by the range in parentheses.
+
+
+
+Table 1.
+Comparison of water quality in the control and Bacillus-treated systems from the fish rearing tanks. The ranges of water quality variables during the two lettuce production trials are given. Mean values followed by the range in parentheses.
+
+VariablesGrowth Trial 1Growth Trial 2ControlBacillus TreatmentControlBacillus TreatmentTemperature (°C)24.46(21.29–25.56)24.37(21.0–25.33)26.40(26.20–26.74)26.26(25.53–26.73)Dissolved oxygen (mg L−1)6.0(5.90–6.10)6.1(5.90–6.20)5.5(5.30–5.90)5.6(5.20–6.0)Total dissolved solids (mg L−1)521(401–584)452(350–541)398(330–471)370(331–446)pH7.15(6.78–7.47)7.23(6.63–7.80)6.80(6.61–7.09)6.72(6.52–6.89)Electrical conductivity (mS cm−1)0.69(0.55–0.84)0.61(0.50–0.71)0.57(0.46– 0.78)0.54(0.46–0.72)Total ammonia nitrogen (mg L−1)0.33(0.10–0.72)0.27(0.13–0.52)0.14(0.10–0.29)0.15(0.04–0.35)Free ammonia (mg L−1)0.002(0.001–0.004)0.003(0.001–0.007)0.0006(0.0003–0.002)0.0005(0.0001–0.002)Nitrite (mg L−1)<0.1<0.1<0.1<0.1
+
+
+
+
+
+
+
+
+
+Table 2.
+Growth of ‘Locarno’ lettuce cultivar in deep-water culture solution in the control and Bacillus treatment for two crop cycles. Data are means ± standard error (SE) of 32 plants for each crop cycle and for each treatment. * indicate means were significantly different at p < 0.05.
+
+
+
+Table 2.
+Growth of ‘Locarno’ lettuce cultivar in deep-water culture solution in the control and Bacillus treatment for two crop cycles. Data are means ± standard error (SE) of 32 plants for each crop cycle and for each treatment. * indicate means were significantly different at p < 0.05.
+
+ Initial Weight(g Plant−1)Initial Height(cm Plant−1)Final Fresh Shoot Weight(g Plant−1)Final Root Fresh Weight(g Plant−1)Final Height(cm Plant−1)Fv/FmCCIShoot Dry Weight(g Plant−1)Root Dry Weight(g Plant−1)Growth Trial 1Bacillus3.51 ± 0.00513.30 ± 0.1024.84 ± 0.181.58 ± 0.00434.22 ± 1.560.83 ± 0.0072.20 ± 0.090.76 ± 0.030.104 ± 0.004Control3.50 ± 0.0913.25 ± 0.1520.07 ± 0.021.06 ± 0.00933.49 ± 0.490.71 ± 0.012.06 ± 0.050.55 ± 0.0060.09 ± 0.005p-value0.290.800.001 *0.070.690.01 *0.300.02 *0.07Growth Trial 2Bacillus4.62 ± 0.0512.35 ± 0.3033.08 ± 1.362.11 ± 0.0441.68 ± 1.980.82 ± 0.042.46 ± 0.031.47 ± 0.0310.24 ± 0.01Control4.63 ± 0.0112.63 ± 0.1525.57 ± 0.531.65 ± 0.0532.94 ± 0.290.72 ± 0.012.41 ± 0.0040.85 ± 0.010.14 ± 0.01p-value0.700.490.03 *0.02 *0.01 *0.03 *0.300.001 *0.02 *
+
+
+
+
+
+
+
+
+
+Table 3.
+Water chemical analysis of the deep-water culture solution. Each value is the mean ± SE. * indicate means that were significantly different at p < 0.05.
+
+
+
+Table 3.
+Water chemical analysis of the deep-water culture solution. Each value is the mean ± SE. * indicate means that were significantly different at p < 0.05.
+
+VariablesControlBacillusp-ValueCalcium (mg L−1)27.90 ± 1.5027.58 ± 3.350.94Copper (mg L−1)0.15 ± 0.00050.14 ± 0.030.71Iron (mg L−1)0.14 ± 0.0020.14 ± 0.0020.80Potassium (mg L−1)18.48 ± 0.8220.31 ± 0.010.004 *Magnesium (mg L−1)16.15 ± 0.6115.17 ± 0.010.25Sodium (mg L−1)116.8 ± 1.6098.6 ± 1.350.01 *Phosphorus (mg L−1)1.13 ± 0.134.26 ± 0.260.008 *Zinc (mg L−1)0.03 ± 0.0020.08 ± 0.0010.002 *
+
+
+
+
+
+
+
+
+
+Table 4.
+Leaf mineral composition of lettuce grown under deep-water culture. Each value is the mean ± SE. * indicates means were significantly different at p < 0.05.
+
+
+
+Table 4.
+Leaf mineral composition of lettuce grown under deep-water culture. Each value is the mean ± SE. * indicates means were significantly different at p < 0.05.
+
+Mineral CompositionControlBacillusp-ValueCalcium (g kg−1)51.40 ± 1.5050.65 ± 0.690.69Potassium (g kg−1)50.95 ± 0.2054.87 ± 0.730.03 *Magnesium (g kg−1)29.86 ± 0.6629.38 ± 0.260.57Sodium (g kg−1)25.20 ± 0.4421.21 ± 1.090.07Phosphorus (g kg−1)4.83 ± 0.227.95 ± 0.120.007 *Copper (mg kg−1)4.96 ± 0.094.04 ± 0.510.22Iron (mg kg−1)48.36 ± 1.8147.99 ± 1.220.88Zinc (mg kg−1)6.25 ± 0.3914.75 ± 1.390.02 *
+
+
+
+
+
+
+
+
+
+Table 5.
+Summary of metagenomics data.
+
+
+
+Table 5.
+Summary of metagenomics data.
+
+TreatmentNumber of Raw SequencesNumber of Sequences before ChimerasNumber of Sequences after ChimerasChloroplast and Mitochondria ReadsNumber of Reads after Screening and FilteringBacillus     Sample B156,28547,93540,85924634,348Sample B220,46617,97115,68410212,696Control     Sample C142,89937,66333,101154728,145Sample C259,84053,35146,178236639,980
+
+Total raw sequences: 179,490; Total number of sequences before chimeras: 156,920; Total number of sequences after removal of chimeras: 135,822.
+
+
+
+
+
+
+
+
+Table 6.
+Relative abundance (%) ± SE of bacterial phyla from lettuce roots in aquaponic systems in the control and Bacillus treatment. Statistical significance between taxonomic group abundances was performed by Student’s t-test. Values are represented as means ± SE. * indicates means that were significantly different at p < 0.05. Only phyla with relative abundance of more than 0.2% of the total community in at least one of the investigated samples were considered for statistical analysis.
+
+
+
+Table 6.
+Relative abundance (%) ± SE of bacterial phyla from lettuce roots in aquaponic systems in the control and Bacillus treatment. Statistical significance between taxonomic group abundances was performed by Student’s t-test. Values are represented as means ± SE. * indicates means that were significantly different at p < 0.05. Only phyla with relative abundance of more than 0.2% of the total community in at least one of the investigated samples were considered for statistical analysis.
+
+PhylaControlBacillusp-ValueAcidobacteria0.76 ± 0.082.21 ± 0.120.009 *Actinobacteria3.64 ± 0.254.05 ± 0.020.246Armatimonadetes0.28 ± 0.010.24 ± 0.000.095Bacteria_unclassified0.38 ± 0.050.35 ± 0.000.542Bacteroidetes17.74 ± 0.7417.35 ± 0.130.657Chlamydiae0.24 ± 0.0080.42 ± 0.050.072Chloroflexi3.93 ± 0.092.23 ± 0.090.006 *Cyanobacteria2.75 ± 0.110.18 ± 0.0010.002 *Deinococcus-Thermus0.27 ± 0.040.11 ± 0.0010.060Dependentiae0.23 ± 0.020.42 ± 0.070.121FBP0.086 ± 0.000.89 ± 0.00<0.001 *Firmicutes0.53 ± 0.063.24 ± 0.070.001 *Gemmatimonadetes0.10 ± 0.0060.37 ± 0.030.009 *Nitrospirae0.09 ± 0.0250.37 ± 0.030.022 *Patescibacteria1.34 ± 0.080.36 ± 0.040.008 *Planctomycetes3.75 ± 0.357.49 ± 0.240.012 *Proteobacteria60.44 ± 1.9655.35 ± 0.380.125Verrucomicrobia2.89 ± 0.233.89 ± 0.030.048 *WPS-20.39 ± 0.080.16 ± 0.030.115
+
+
+
+
+
+
+
+
+
+Table 7.
+Relative abundance (%) ± SE of genera from lettuce roots from the control and the Bacillus-treated systems. Means for taxonomic group abundances were compared using Student’s t-test. Values are represented as means ± SE. * indicates means that were significantly different at p < 0.05. Only genera with relative abundance of more than 0.1% of the total community in at least one of the investigated samples were considered for statistical analysis.
+
+
+
+Table 7.
+Relative abundance (%) ± SE of genera from lettuce roots from the control and the Bacillus-treated systems. Means for taxonomic group abundances were compared using Student’s t-test. Values are represented as means ± SE. * indicates means that were significantly different at p < 0.05. Only genera with relative abundance of more than 0.1% of the total community in at least one of the investigated samples were considered for statistical analysis.
+
+GeneraControlBacillusp-ValueAcinetobacter1.78 ± 0.031.42 ± 0.030.012 *Arenimonas11.29 ± 0.588.67 ± 0.070.046 *Bacillus0.24 ± 0.022.90 ± 0.08<0.001 *Brevifollis0.02 ± 0.0090.11 ± 0.0090.018 *Chryseobacterium0.08 ± 0.0072.38 ± 0.007<0.001 *Chthoniobacter0.11 ± 0.0090.39 ± 0.030.013 *Cloacibacterium0.00 ± 0.00060.49 ± 0.020.002 *Defluviimonas0.02 ± 0.0040.12 ± 0.00010.002 *Dinghuibacter0.04 ± 0.0020.25 ± 0.010.005 *Dysgonomonas0.60 ± 0.090.28 ± 0.000030.083Emticicia0.53 ± 0.0090.19 ± 0.030.007 *Ferruginibacter1.76 ± 0.152.31 ± 0.040.072Fimbriiglobus0.20 ± 0.0090.50 ± 0.030.009 *Flavihumibacter0.04 ± 0.0070.33 ± 0.010.002 *Flavobacterium2.78 ± 0.121.67 ± 0.0080.011 *Fodinicola0.28 ± 0.020.91 ± 0.060.010 *Gemmata0.22 ± 0.020.49 ± 0.0350.023 *Haloferula0.18 ± 0.020.08 ± 0.030.144Herbaspirillum0.11 ± 0.030.15 ± 0.0070.257Herpetosiphon2.34 ± 0.040.17 ± 0.02<0.001 *Hydrogenophaga0.47 ± 0.020.24 ± 0.030.026 *Hyphomicrobium0.31 ± 0.00020.37 ± 0.050.337Ideonella0.23 ± 0.0090.11 ± 0.010.015 *Larkinella0.02 ± 0.0040.23 ± 0.0050.001 *Legionella0.42 ± 0.020.30 ± 0.030.059Luteolibacter1.18 ± 0.091.62 ± 0.050.056Mycobacterium0.37 ± 0.030.65 ± 0.0050.012 *Nakamurella0.03 ± 0.0030.29 ± 0.030.015 *Niastella0.02 ± 0.0090.22 ± 0.020.012 *Nitrospira0.09 ± 0.030.37 ± 0.030.023 *Nocardia0.06 ± 0.0090.35 ± 0.010.002 *Pirellula0.55 ± 0.040.44 ± 0.020.127Polynucleobacter0.05 ± 0.011.08 ± 0.060.003 *Pseudomonas0.15 ± 0.010.08 ± 0.020.089Pseudoxanthomonas0.35 ± 0.030.20 ± 0.020.050Reyranella0.28 ± 0.040.42 ± 0.030.090Runella0.09 ± 0.0090.24 ± 0.010.010 *Sphingomonas0.10 ± 0.00040.14 ±0.0030.006 *Terrimonas1.61 ± 0.081.32 ± 0.020.062Thermomonas1.72 ± 0.107.70 ± 0.330.003 *
+
+Publisher’s Note: MDPI stays neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+© 2021 by the authors. Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (https://creativecommons.org/licenses/by/4.0/).
+
+
+
+Share and Cite
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+MDPI and ACS Style
+
+Kasozi, N.; Kaiser, H.; Wilhelmi, B.
+Effect of Bacillus spp. on Lettuce Growth and Root Associated Bacterial Community in a Small-Scale Aquaponics System. Agronomy 2021, 11, 947.
+https://doi.org/10.3390/agronomy11050947
+
+
+AMA Style
+
+Kasozi N, Kaiser H, Wilhelmi B.
+Effect of Bacillus spp. on Lettuce Growth and Root Associated Bacterial Community in a Small-Scale Aquaponics System. Agronomy. 2021; 11(5):947.
+https://doi.org/10.3390/agronomy11050947
+
+Chicago/Turabian Style
+
+Kasozi, Nasser, Horst Kaiser, and Brendan Wilhelmi.
+2021. "Effect of Bacillus spp. on Lettuce Growth and Root Associated Bacterial Community in a Small-Scale Aquaponics System" Agronomy 11, no. 5: 947.
+https://doi.org/10.3390/agronomy11050947
+
+
+
+
+Note that from the first issue of 2016, this journal uses article numbers instead of page numbers. See further details here.
+
+Article Metrics
+
+
+No
+
+No
+
+
+
+
+Article Access Statistics
+
+For more information on the journal statistics, click here.
+
+Multiple requests from the same IP address are counted as one view.
+
+
+
+
+
+
+
+
+
+
+Zoom
+|
+ Orient 
+|
+ As Lines 
+|
+ As Sticks 
+|
+ As Cartoon 
+|
+ As Surface 
+|
+Previous Scene
+|
+Next Scene
+
+
+
+
+
+
+
+
+
+
+Cite
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Export citation file:
+BibTeX |
+EndNote |
+RIS
+
+
+
+
+MDPI and ACS Style
+
+Kasozi, N.; Kaiser, H.; Wilhelmi, B.
+Effect of Bacillus spp. on Lettuce Growth and Root Associated Bacterial Community in a Small-Scale Aquaponics System. Agronomy 2021, 11, 947.
+https://doi.org/10.3390/agronomy11050947
+
+
+AMA Style
+
+Kasozi N, Kaiser H, Wilhelmi B.
+Effect of Bacillus spp. on Lettuce Growth and Root Associated Bacterial Community in a Small-Scale Aquaponics System. Agronomy. 2021; 11(5):947.
+https://doi.org/10.3390/agronomy11050947
+
+Chicago/Turabian Style
+
+Kasozi, Nasser, Horst Kaiser, and Brendan Wilhelmi.
+2021. "Effect of Bacillus spp. on Lettuce Growth and Root Associated Bacterial Community in a Small-Scale Aquaponics System" Agronomy 11, no. 5: 947.
+https://doi.org/10.3390/agronomy11050947
+
+
+
+
+Note that from the first issue of 2016, this journal uses article numbers instead of page numbers. See further details here.
+
+
+
+
+clear
+
+
+
+
+
+
+
+
+
+
+Agronomy,
+EISSN 2073-4395,
+Published by MDPI
+
+
+
+RSS
+
+
+Content Alert
+
+
+
+
+
+
+Further Information
+
+
+Article Processing Charges
+
+
+Pay an Invoice
+
+
+Open Access Policy
+
+
+Contact MDPI
+
+
+Jobs at MDPI
+
+
+
+
+Guidelines
+
+
+For Authors
+
+
+For Reviewers
+
+
+For Editors
+
+
+For Librarians
+
+
+For Publishers
+
+
+For Societies
+
+
+For Conference Organizers
+
+
+
+
+MDPI Initiatives
+
+
+Sciforum
+
+
+MDPI Books
+
+
+Preprints.org
+
+
+Scilit
+
+
+SciProfiles
+
+
+Encyclopedia
+
+
+JAMS
+
+
+Proceedings Series
+
+
+
+
+Follow MDPI
+
+
+LinkedIn
+
+
+Facebook
+
+
+Twitter
+
+
+
+
+
+
+
+Subscribe to receive issue release notifications and newsletters from MDPI journals
+
+
+Acoustics
+Acta Microbiologica Hellenica
+Actuators
+Administrative Sciences
+Adolescents
+Advances in Respiratory Medicine
+Aerobiology
+Aerospace
+Agriculture
+AgriEngineering
+Agrochemicals
+Agronomy
+AI
+Air
+Algorithms
+Allergies
+Alloys
+Analytica
+Analytics
+Anatomia
+Anesthesia Research
+Animals
+Antibiotics
+Antibodies
+Antioxidants
+Applied Biosciences
+Applied Mechanics
+Applied Microbiology
+Applied Nano
+Applied Sciences
+Applied System Innovation
+AppliedChem
+AppliedMath
+Aquaculture Journal
+Architecture
+Arthropoda
+Arts
+Astronomy
+Atmosphere
+Atoms
+Audiology Research
+Automation
+Axioms
+Bacteria
+Batteries
+Behavioral Sciences
+Beverages
+Big Data and Cognitive Computing
+BioChem
+Bioengineering
+Biologics
+Biology
+Biology and Life Sciences Forum
+Biomass
+Biomechanics
+BioMed
+Biomedicines
+BioMedInformatics
+Biomimetics
+Biomolecules
+Biophysica
+Biosensors
+BioTech
+Birds
+Blockchains
+Brain Sciences
+Buildings
+Businesses
+C
+Cancers
+Cardiogenetics
+Catalysts
+Cells
+Ceramics
+Challenges
+ChemEngineering
+Chemistry
+Chemistry Proceedings
+Chemosensors
+Children
+Chips
+CivilEng
+Clean Technologies
+Climate
+Clinical and Translational Neuroscience
+Clinics and Practice
+Clocks & Sleep
+Coasts
+Coatings
+Colloids and Interfaces
+Colorants
+Commodities
+Complications
+Compounds
+Computation
+Computer Sciences & Mathematics Forum
+Computers
+Condensed Matter
+Conservation
+Construction Materials
+Corrosion and Materials Degradation
+Cosmetics
+COVID
+Crops
+Cryptography
+Crystals
+Current Issues in Molecular Biology
+Current Oncology
+Dairy
+Data
+Dentistry Journal
+Dermato
+Dermatopathology
+Designs
+Diabetology
+Diagnostics
+Dietetics
+Digital
+Disabilities
+Diseases
+Diversity
+DNA
+Drones
+Drugs and Drug Candidates
+Dynamics
+Earth
+Ecologies
+Econometrics
+Economies
+Education Sciences
+Electricity
+Electrochem
+Electronic Materials
+Electronics
+Emergency Care and Medicine
+Encyclopedia
+Endocrines
+Energies
+Eng
+Engineering Proceedings
+Entropy
+Environmental Sciences Proceedings
+Environments
+Epidemiologia
+Epigenomes
+European Burn Journal
+European Journal of Investigation in Health, Psychology and Education
+Fermentation
+Fibers
+FinTech
+Fire
+Fishes
+Fluids
+Foods
+Forecasting
+Forensic Sciences
+Forests
+Fossil Studies
+Foundations
+Fractal and Fractional
+Fuels
+Future
+Future Internet
+Future Pharmacology
+Future Transportation
+Galaxies
+Games
+Gases
+Gastroenterology Insights
+Gastrointestinal Disorders
+Gastronomy
+Gels
+Genealogy
+Genes
+Geographies
+GeoHazards
+Geomatics
+Geometry
+Geosciences
+Geotechnics
+Geriatrics
+Glacies
+Gout, Urate, and Crystal Deposition Disease
+Grasses
+Hardware
+Healthcare
+Hearts
+Hemato
+Hematology Reports
+Heritage
+Histories
+Horticulturae
+Hospitals
+Humanities
+Humans
+Hydrobiology
+Hydrogen
+Hydrology
+Hygiene
+Immuno
+Infectious Disease Reports
+Informatics
+Information
+Infrastructures
+Inorganics
+Insects
+Instruments
+International Journal of Environmental Research and Public Health
+International Journal of Financial Studies
+International Journal of Molecular Sciences
+International Journal of Neonatal Screening
+International Journal of Plant Biology
+International Journal of Topology
+International Journal of Translational Medicine
+International Journal of Turbomachinery, Propulsion and Power
+International Medical Education
+Inventions
+IoT
+ISPRS International Journal of Geo-Information
+J
+Journal of Ageing and Longevity
+Journal of Cardiovascular Development and Disease
+Journal of Clinical & Translational Ophthalmology
+Journal of Clinical Medicine
+Journal of Composites Science
+Journal of Cybersecurity and Privacy
+Journal of Developmental Biology
+Journal of Experimental and Theoretical Analyses
+Journal of Functional Biomaterials
+Journal of Functional Morphology and Kinesiology
+Journal of Fungi
+Journal of Imaging
+Journal of Intelligence
+Journal of Low Power Electronics and Applications
+Journal of Manufacturing and Materials Processing
+Journal of Marine Science and Engineering
+Journal of Market Access & Health Policy
+Journal of Molecular Pathology
+Journal of Nanotheranostics
+Journal of Nuclear Engineering
+Journal of Otorhinolaryngology, Hearing and Balance Medicine
+Journal of Personalized Medicine
+Journal of Pharmaceutical and BioTech Industry
+Journal of Respiration
+Journal of Risk and Financial Management
+Journal of Sensor and Actuator Networks
+Journal of Theoretical and Applied Electronic Commerce Research
+Journal of Vascular Diseases
+Journal of Xenobiotics
+Journal of Zoological and Botanical Gardens
+Journalism and Media
+Kidney and Dialysis
+Kinases and Phosphatases
+Knowledge
+Laboratories
+Land
+Languages
+Laws
+Life
+Limnological Review
+Lipidology
+Liquids
+Literature
+Livers
+Logics
+Logistics
+Lubricants
+Lymphatics
+Machine Learning and Knowledge Extraction
+Machines
+Macromol
+Magnetism
+Magnetochemistry
+Marine Drugs
+Materials
+Materials Proceedings
+Mathematical and Computational Applications
+Mathematics
+Medical Sciences
+Medical Sciences Forum
+Medicina
+Medicines
+Membranes
+Merits
+Metabolites
+Metals
+Meteorology
+Methane
+Methods and Protocols
+Metrology
+Micro
+Microbiology Research
+Micromachines
+Microorganisms
+Microplastics
+Minerals
+Mining
+Modelling
+Molbank
+Molecules
+Multimodal Technologies and Interaction
+Muscles
+Nanoenergy Advances
+Nanomanufacturing
+Nanomaterials
+NDT
+Network
+Neuroglia
+Neurology International
+NeuroSci
+Nitrogen
+Non-Coding RNA
+Nursing Reports
+Nutraceuticals
+Nutrients
+Obesities
+Oceans
+Onco
+Optics
+Oral
+Organics
+Organoids
+Osteology
+Oxygen
+Parasitologia
+Particles
+Pathogens
+Pathophysiology
+Pediatric Reports
+Pets
+Pharmaceuticals
+Pharmaceutics
+Pharmacoepidemiology
+Pharmacy
+Philosophies
+Photochem
+Photonics
+Phycology
+Physchem
+Physical Sciences Forum
+Physics
+Physiologia
+Plants
+Plasma
+Platforms
+Pollutants
+Polymers
+Polysaccharides
+Poultry
+Powders
+Proceedings
+Processes
+Prosthesis
+Proteomes
+Psychiatry International
+Psychoactives
+Psychology International
+Publications
+Quantum Beam Science
+Quantum Reports
+Quaternary
+Radiation
+Reactions
+Real Estate
+Receptors
+Recycling
+Religions
+Remote Sensing
+Reports
+Reproductive Medicine
+Resources
+Rheumato
+Risks
+Robotics
+Ruminants
+Safety
+Sci
+Scientia Pharmaceutica
+Sclerosis
+Seeds
+Sensors
+Separations
+Sexes
+Signals
+Sinusitis
+Smart Cities
+Social Sciences
+Société Internationale d’Urologie Journal
+Societies
+Software
+Soil Systems
+Solar
+Solids
+Spectroscopy Journal
+Sports
+Standards
+Stats
+Stresses
+Surfaces
+Surgeries
+Surgical Techniques Development
+Sustainability
+Sustainable Chemistry
+Symmetry
+SynBio
+Systems
+Targets
+Taxonomy
+Technologies
+Telecom
+Textiles
+Thalassemia Reports
+Therapeutics
+Thermo
+Time and Space
+Tomography
+Tourism and Hospitality
+Toxics
+Toxins
+Transplantology
+Trauma Care
+Trends in Higher Education
+Tropical Medicine and Infectious Disease
+Universe
+Urban Science
+Uro
+Vaccines
+Vehicles
+Venereology
+Veterinary Sciences
+Vibration
+Virtual Worlds
+Viruses
+Vision
+Waste
+Water
+Wind
+Women
+World
+World Electric Vehicle Journal
+Youth
+Zoonotic Diseases
+
+
+Subscribe
+
+
+
+
+
+
+
+© 1996-2024 MDPI (Basel, Switzerland) unless otherwise stated
+
+
+
+Disclaimer
+
+
+Disclaimer/Publisher’s Note: The statements, opinions and data contained in all publications are solely
+those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or
+the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas,
+methods, instructions or products referred to in the content.
+
+
+Terms and Conditions
+
+
+Privacy Policy
+
+
+
+
+
+
+
+We use cookies on our website to ensure you get the best experience.
+Read more about our cookies here.
+
+
+Accept
+
+
+
+
+
+
+Share Link
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Copy
+
+
+
+clear
+
+
+
+
+
+Share
+
+
+
+
+
+https://www.mdpi.com/1103970
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+clear
+
+
+Back to TopTop
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

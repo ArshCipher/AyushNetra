@@ -1,0 +1,391 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Calcium Channel Blockers - StatPearls - NCBI Bookshelf
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Warning:
+	The NCBI web site requires JavaScript to function. 
+	more...
+
+
+
+
+
+
+
+
+
+
+
+
+
+An official website of the United States government
+
+Here's how you know
+
+
+
+
+
+
+
+
+The .gov means it's official.
+
+							Federal government websites often end in .gov or .mil. Before
+							sharing sensitive information, make sure you're on a federal
+							government site.
+						
+
+
+
+
+
+
+The site is secure.
+
+							The https:// ensures that you are connecting to the
+							official website and that any information you provide is encrypted
+							and transmitted securely.
+						
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Log in
+
+
+
+
+
+
+
+
+
+
+Show account info
+
+
+
+
+
+
+
+
+
+
+
+Close
+Account
+
+
+							Logged in as:
+username
+
+
+
+Dashboard
+Publications
+Account settings
+Log out
+
+
+
+
+
+
+
+
+Access keys
+NCBI Homepage
+MyNCBI Homepage
+Main Content
+Main Navigation
+
+
+
+
+
+
+Bookshelf
+Search databaseBooksAll DatabasesAssemblyBiocollectionsBioProjectBioSampleBooksClinVarConserved DomainsdbGaPdbVarGeneGenomeGEO DataSetsGEO ProfilesGTRIdentical Protein GroupsMedGenMeSHNLM CatalogNucleotideOMIMPMCPopSetProteinProtein ClustersProtein Family ModelsPubChem BioAssayPubChem CompoundPubChem SubstancePubMedSNPSRAStructureTaxonomyToolKitToolKitAllToolKitBookghSearch termSearch
+Browse Titles
+
+Advanced
+
+Help
+
+Disclaimer
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+NCBI Bookshelf. A service of the National Library of Medicine, National Institutes of Health.StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2024 Jan-. StatPearls [Internet].Show detailsTreasure Island (FL): StatPearls Publishing; 2024 Jan-.Search term 
+Calcium Channel BlockersRita G. McKeever; Preeti Patel; Richard J. Hamilton.Author Information and AffiliationsAuthorsRita G. McKeever1; Preeti Patel; Richard J. Hamilton2.Affiliations1 Drexel University School of Medicine2 Drexel UniversityLast Update: February 22, 2024.Continuing Education ActivityCalcium channel blockers (CCBs), also known as calcium channel antagonists, have been approved by the US Food and Drug Administration (FDA) and are widely used to treat various conditions such as hypertension, coronary heart disease, and chronic stable angina. However, despite their widespread use, this class of cardiovascular drugs is one of the primary contributors to drug-related fatalities. CCBs are often classified into 2 major categories—non-dihydropyridines or dihydropyridines. The non-dihydropyridines include verapamil, classified as a phenylalkylamine, and diltiazem, categorized as a benzothiazepine. Cardiovascular indications include hypertension, coronary spasm, angina pectoris, supraventricular dysrhythmias, hypertrophic cardiomyopathy, and pulmonary hypertension. In addition, CCBs can also be used to treat certain off-label indications, such as Raynaud phenomenon, subarachnoid hemorrhage, and migraine headaches. This activity reviews the indications, mechanism of action, adverse event profile, toxicity, dosing, pharmacokinetics, and monitoring of therapy using CCBs essential for the interprofessional healthcare team to recognize and utilize these agents effectively for their intended therapeutic purposes. This activity also helps clinicians distinguish CCBs from other classes of cardiovascular drugs, thereby enhancing their practice within a spectrum of medical settings and patient outcomes.
+Objectives:
+Identify appropriate indications for calcium channel blockers in cardiovascular and non-cardiovascular conditions.Implement evidence-based dosing strategies and monitoring protocols for patients prescribed calcium channel blockers.Select appropriate calcium channel blocker formulations and dosages tailored to the patient's clinical condition and comorbidities.Collaborate with the interprofessional healthcare team to optimize the use of calcium channel blockers, coordinate patient care, and ensure their safe and effective use in clinical practice.
+Access free multiple choice questions on this topic.
+IndicationsIn the 1970s, calcium channel blockers (CCBs), also known as calcium channel antagonists, were widely used for several indications. CCBs have been approved by the US Food and Drug Administration (FDA) to treat various conditions such as hypertension, coronary heart disease, and chronic stable angina. However, despite their widespread use, this class of cardiovascular drugs is one of the primary contributors to drug-related fatalities. CCBs are often classified into 2 major categories—non-dihydropyridines or dihydropyridines. The non-dihydropyridines include verapamil, classified as a phenylalkylamine, and diltiazem, categorized as a benzothiazepine. Dihydropyridines include many other drugs, most of which end in "pine," such as amlodipine, felodipine, nisoldipine, and nicardipine.[1][2][3][4]
+FDA-Approved Indications
+Each drug has distinct FDA-approved indications, with some being utilized off-label. Verification is essential for each drug.Dihydropyridine drugs are used to treat hypertension, coronary artery disease, and chronic stable angina.Non-dihydropyridine drugs are used to treat hypertension, paroxysmal supraventricular tachycardia (PSVT) conversion, PSVT prophylaxis, atrial fibrillation/flutter, chronic stable angina, and vasospastic angina.
+Off-Label Uses
+Notably, although CCBs can also be used to treat certain off-label indications, as mentioned below, it is crucial to verify the specific agent under consideration, as discussed previously.The off-label uses of CCBs include migraine prophylaxis, Raynaud phenomenon, hypertrophic cardiomyopathy, pulmonary hypertension, anal fissures, and high-altitude pulmonary edema.Mechanism of ActionCCBs block the inward movement of calcium by binding to the L-type “long-acting” voltage-gated calcium channels in the heart, vascular smooth muscle, and pancreas. Two major categories of CCBs are based on their primary physiological effects. The non-dihydropyridines exert inhibitory effects on the SA and AV nodes, thereby slowing cardiac conduction and contractility. This property allows for the treatment of hypertension, reduces oxygen demand, and helps to control the rate of tachydysrhythmias.The dihydropyridines exert minimal direct effects on the myocardium and are primarily peripheral vasodilators at therapeutic doses. This property renders them useful for conditions such as hypertension, post-intracranial hemorrhage-associated vasospasm, and migraines.[5][6][7]
+Pharmacokinetics
+Absorption: CCBs are readily absorbed orally. However, many exhibit low bioavailability because of hepatic first-pass metabolism, primarily mediated by CYP3A4.Distribution: CCBs are highly protein-bound, and many have high volumes of distribution.Metabolism: CCBs are extensively hepatically metabolized. In repeated doses or overdose, the hepatic enzymes responsible for metabolism become saturated and reduce first-pass effects, increasing absorption of the active drug. Modified release formulations and saturation of metabolism of these drugs increase the half-life of various CCBs. The potential for drug-drug interactions is because CCBs are metabolized by CYP3A4, which is responsible for the metabolism of many other xenobiotics.Elimination: CCBs are primarily excreted renally after metabolism.Administration
+Available Dosage Forms and Strengths
+CCBs are available in oral or injectable formulations. A selection of various agents in each class, along with their dose forms, are mentioned below.Dihydropyridine agents:
+Amlodipine is available as oral tablets.Felodipine is available as an extended-release (ER) oral tablet.Nicardipine is available in oral capsules and injectable formulations.Nisoldipine is available as an ER oral tablet.
+Non-dihydropyridine agents:
+Diltiazem is available in oral formulations of 12- and 24-hour ER capsules, immediate-release tablets, ER tablets, and injectable formulations.Verapamil is available in oral formulations such as 24-hour ER capsules (for morning dosing), 24-hour ER capsules (for evening dosing), immediate-release tablets, ER tablets, and injectable formulations.
+
+Specific Patient Populations
+Hepatic impairment: As these drugs undergo hepatic metabolism, patients with hepatic impairment often necessitate dosage adjustments. Thus, it is advisable to consult the information for the specific agent in the package insert or other reliable resources.Renal impairment: Patients with renal impairment generally require no dosage adjustments. However, depending on the specific agent, clinicians should verify the renal dosing for that drug.Pregnant patients: Based on limited data on human studies, fetal harm is generally not expected with either class of CCBs. Clinicians are advised to weigh the risks versus benefits when using CCBs in pregnant patients.Breastfeeding females: Based on limited data on human studies, no infant harm is expected from either class of CCBs. However, data are unavailable to assess the effect of these drugs on milk production.Pediatric patients: Studies have researched amlodipine and felodipine in children aged 6 to 18. Researchers found that amlodipine significantly lowered systolic blood pressure levels by 6.9 mm Hg using the 2.5 and 8.7 mm Hg with the 5-mg dose.[8] Verapamil is approved for PSVT conversion in pediatric patients. As some CCBs are occasionally used off-label in children, clinicians should exercise caution and refer to facility protocols and drug manufacturer inserts for precise dosing guidelines.Older patients: As CCBs are excreted at a lower rate in older patients, caution is advised in those with hepatic impairment. CCBs are effective in managing hypertension in any age group and safe in older patients.[9]Adverse EffectsThe 2 classes of CCBs—dihydropyridines and non-dihydropyridines—have different adverse event profiles.Dihydropyridines may lead to lightheadedness, flushing, headaches, and peripheral edema. The peripheral edema is likely related to the redistribution of fluid from the intravascular space to the interstitium. More severe adverse events include acute myocardial infarction (AMI), exacerbated angina, acute hypotension, syncope, erythema multiforme, and hepatitis, which can vary slightly depending on the chosen agent.[10][11]Non-dihydropyridines may cause constipation, orthostatic hypotension, elevated liver enzymes, dizziness, constipation, and fatigue. More severe adverse reactions with non-dihydropyridine agents include bradycardia, reflex tachycardia, AV block, arrhythmias, severe hypotension, Stevens-Johnson syndrome, paralytic ileus, congestive heart failure, peripheral edema, and hepatotoxicity.[12][13] As with dihydropyridine agents, these adverse events can vary somewhat by the specific drug.
+Drug-Drug Interactions
+Many drug-drug interactions involving CCBs result from their extensive first-pass metabolism via the CYP450 enzyme system. The following summarizes some of the potential interactions with CCBs.[14] Reduced doses of interacting medications may be needed.CYP3A isoenzyme inhibition by verapamil and diltiazem:CiclosporinStatinsBenzodiazepinesBuspironeSildenafilInhibition of CYP3A isoenzyme:CimetidineErythromycinClarithromycinAzole antifungalsProtease inhibitorsGrapefruit juiceInduction of CYP3A isoenzyme:CarbamazepineOxcarbazepinePhenytoinNevirapineRifampicinPioglitazoneP-glycoprotein inhibition by verapamil and diltiazemCarbamazepineCiclosporinFexofenadineDaunrubicinContraindicationsNon-dihydropyridines are contraindicated in those with heart failure with reduced ejection fraction, second or third-degree AV blockade, systolic blood pressure <90 mm Hg, and sick sinus syndrome because of the possibility of causing bradycardia and worsening cardiac output.CCBs are also contraindicated in patients with known hypersensitivity to the drug or its components. Other contraindications include sick sinus syndrome (except in patients with an artificial pacemaker), severe hypotension, AMI, and pulmonary congestion. CCBs may cause AV blockade or sinus bradycardia, especially if taken with agents known to slow cardiac conduction. Reports of dermatologic reactions are pertinent, and hypotension with or without syncope with CCB use. Peripheral edema may occur within 2 to 3 weeks of initiating CCBs. They should be used with caution in cases of renal and hepatic impairment. Consideration should be given to initiating treatment at a lower dose.[15]MonitoringPatients on CCBs require close monitoring. Those initiating diltiazem or verapamil treatment should undergo liver function tests, blood pressure monitoring, heart rate assessment, and electrocardiogram (ECG) monitoring. For patients on dihydropyridine CCBs, monitoring blood pressure and heart rate is typically sufficient. Symptomatic improvement of angina or maintenance of blood pressure is an indication of efficacy. A patient should undergo regular assessment if the clinician is titrating these medications quickly.[16][17][18]Toxicity
+Managing CCB Overdose
+Hypotension and bradycardia are the primary features of CCB poisoning, particularly with diltiazem and verapamil. These findings are due to peripheral vasodilatation and reduced cardiac contractility.[14] Hypotension may be profound and life-threatening and results from peripheral vasodilation, bradycardia, and decreased ionotropy. Cardiac conduction may also cause impairment with AV conduction abnormalities, complete heart block, and idioventricular rhythms.Patients may present asymptomatic initially and progress rapidly to severe hypoperfusion and cardiovascular collapse. Symptoms may include lightheadedness, fatigue, change in mentation, syncope, coma, and sudden death. Non-cardiac symptoms may include nausea and vomiting, metabolic acidosis secondary to hypoperfusion, and hyperglycemia from the blockade of insulin release in the pancreas. The insulin blockade also impairs glucose uptake by myocardial cells, which further contributes to the reduction of cardiac contractility and worsens hypotension. Severe poisoning can lead to pulmonary edema, presumably due to precapillary vasodilation and increased transcapillary pressure. Dihydropyridines in mild-to-moderate overdose may cause reflex tachycardia; however, receptor selectivity may be lost in severe overdose, leading to bradycardia.Many factors may affect the severity of overdose, including the CCB dose, the formulation, ingestion with other cardioactive medications such as β-blockers, the patient's age, and comorbidities. These medications may also be life-threatening, with only 1 tablet in small pediatric patients.Hyperglycemia has been considered a prognostic indicator of the severity of CCB toxicity. Beta-islet cells in the pancreas depend on calcium influx through the L-type calcium channels to release insulin. In the case of CCB overdose, a reduction in the release of insulin and subsequent hyperglycemia ensues.As in any other overdose, it is crucial to maintain a patent airway. Healthcare providers should obtain an ECG and place the patient on continuous monitoring, including pulse oximetry. Healthcare providers should obtain a chest x-ray and conduct basic labs, including acetaminophen and salicylate levels, if necessary. Early initiation of gastrointestinal decontamination is recommended, particularly in cases involving large ingestions or sustained-release formulations, within appropriate settings, such as normal mental status and recent ingestion. Activated charcoal should be administered if the patient presents early and is awake, alert, oriented, and able to protect their airway. Whole bowel irrigation is an important option for patients with massive overdoses or overdoses of sustained or extended-release formulations that do not already cause an ileus.
+Managing CCB-Induced Hypotension
+In cases of hypotension, initial treatment with intravenous (IV) fluids requires caution in those with congestive heart failure, pulmonary edema, or kidney disease. IV calcium administration may reverse the decreased cardiac contractility. Calcium chloride 10% (10 mL for 0.1 to 0.2 mL/kg) or calcium gluconate 10% (20 to 30 mL for 0.3 to 0.4 mL/kg) may be administered IV and repeated every 5 to 10 minutes. Caution is necessary with calcium chloride as it may cause dermal necrosis when given through a peripheral line.[2]Atropine is a reasonable initial treatment option, but it typically does not reverse the effects of CCB poisoning. Glucagon may be administered as a bolus of 5 to 10 mg IV, with close monitoring for nausea and vomiting; patients may receive antiemetics as a pre-medication to mitigate these adverse effects. In cases where patients are refractory to these interventions, healthcare providers should consider initiating vasopressor therapy using IV norepinephrine or push-dose phenylephrine while simultaneously preparing hyperinsulinemia/euglycemia (HIE) therapy. HIE increases cardiac contractility through enhanced glucose transport into myocardial cells, thereby correcting hypo-insulinemia. A bolus of insulin of 1 unit/kg should be administered, followed by an infusion of 1 to 10 units/kg/h.[19][20] The patient's glucose levels should be monitored for hypoglycemia initially every 10 minutes and then every 30 to 60 minutes to maintain glucose levels between 100 and 200 mg/dL. To sustain these levels, healthcare providers should utilize a concurrent dextrose infusion as needed.If the initial glucose is less than 200 mg/dL, a bolus dose of glucose should be administered to patients, and their glucose and potassium levels should be closely monitored. IV lipid emulsion therapy lacks clear evidence for efficacy but may be considered if all other interventions fail. A bolus of IV lipid emulsion 20% at a dose of 1.5 mL/kg should be administered, repeated if necessary, followed by an infusion of 0.25 to 0.5 mL/kg/min for 1 hour. Reports suggest that methylene blue, particularly in amlodipine overdose patients, may be effective in managing vasodilatory shock.[21] Phosphodiesterase inhibitors represent another option in CCB therapy; they increase cardiac output by inhibiting the breakdown of cAMP. In cases refractory to the aforementioned interventions, extracorporeal membrane oxygenation has succeeded as it sustains perfusion to vital organs and continues hepatic metabolism.Enhancing Healthcare Team Outcomes Healthcare providers responsible for prescribing, administering, or dispensing CCBs should thoroughly understand their indications, interactions, and potential adverse effects. Patients receiving CCBs are at risk of experiencing hypotension and bradycardia, which could pose life-threatening risks and necessitate immediate attention. Close monitoring of patients throughout their treatment course is imperative. Any symptomatic patients manifesting hypotension or bradycardia should be promptly transported to the emergency department. Medication administration should be suspended for asymptomatic patients, and consideration should be given to dosage adjustments or alternative medications. Nurses in intensive care settings should be proficient in managing hypotension and bradycardia.Due to the adverse event profile and the numerous interactions associated with CCBs, optimal therapeutic outcomes and prevention of adverse events necessitate the involvement of an interprofessional healthcare team. This team comprises physicians, advanced practice practitioners, nursing staff, and pharmacists collaborating to coordinate actions, maintain open communication, and uphold meticulous record-keeping. They strive to achieve the best patient outcomes with CCB therapy by working together.Review Questions
+Access free multiple choice questions on this topic.
+
+Comment on this article.
+References1.Dabush-Elisha I, Goren O, Herscovici A, Matot I. Bradycardia During Laparoscopic Surgeries: A Retrospective Cohort Study. World J Surg. 2019 Jun;43(6):1490-1496. [PubMed: 30737550]2.Chakraborty RK, Hamilton RJ.  StatPearls [Internet]. StatPearls Publishing; Treasure Island (FL): Jul 28, 2023. Calcium Channel Blocker Toxicity. [PubMed: 30725832]3.Kim J, Kim YA, Hwangbo B, Kim MJ, Cho H, Hwangbo Y, Lee ES. Effect of Antihypertensive Medications on Sepsis-Related Outcomes: A Population-Based Cohort Study. Crit Care Med. 2019 May;47(5):e386-e393. [PubMed: 30688717]4.Liss B, Striessnig J. The Potential of L-Type Calcium Channels as a Drug Target for Neuroprotective Therapy in Parkinson's Disease. Annu Rev Pharmacol Toxicol. 2019 Jan 06;59:263-289. [PubMed: 30625283]5.Lin Y, Ma L. Blood pressure lowering effect of calcium channel blockers on perioperative hypertension: A systematic review and meta-analysis. Medicine (Baltimore). 2018 Nov;97(48):e13152. [PMC free article: PMC6283187] [PubMed: 30508892]6.Pavasini R, Camici PG, Crea F, Danchin N, Fox K, Manolis AJ, Marzilli M, Rosano GMC, Lopez-Sendon JL, Pinto F, Balla C, Ferrari R. Anti-anginal drugs: Systematic review and clinical implications. Int J Cardiol. 2019 May 15;283:55-63. [PubMed: 30538056]7.Wang JG, Palmer BF, Vogel Anderson K, Sever P. Amlodipine in the current management of hypertension. J Clin Hypertens (Greenwich). 2023 Sep;25(9):801-807. [PMC free article: PMC10497034] [PubMed: 37551050]8.Flynn JT, Newburger JW, Daniels SR, Sanders SP, Portman RJ, Hogg RJ, Saul JP., PATH-1 Investigators.  A randomized, placebo-controlled trial of amlodipine in children with hypertension. J Pediatr. 2004 Sep;145(3):353-9. [PubMed: 15343191]9.Caballero-Gonzalez FJ. Calcium channel blockers in the management of hypertension in the elderly. Cardiovasc Hematol Agents Med Chem. 2015;12(3):160-5. [PubMed: 25761102]10.Wiwanitkit S, Wiwanitkit V. Oral mucositis, Steven Johnson syndrome and amlodipine usage in a case with metabolic syndrome. Diabetes Metab Syndr. 2012 Apr-Jun;6(2):112. [PubMed: 23153981]11.Baetz BE, Patton ML, Guilday RE, Reigart CL, Ackerman BH. Amlodipine-induced toxic epidermal necrolysis. J Burn Care Res. 2011 Sep-Oct;32(5):e158-60. [PubMed: 21772148]12.Skovbjerg BK, Helgestad OK, Oxlund CS, Christensen B, Henriksen JN. [Not Available]. Ugeskr Laeger. 2023 Apr 17;185(16) [PubMed: 37114573]13.Odeh M, Oliven A. [Verapamil-associated liver injury]. Harefuah. 1998 Jan 01;134(1):36-7. [PubMed: 9517278]14.Alshaya OA, Alhamed A, Althewaibi S, Fetyani L, Alshehri S, Alnashmi F, Alharbi S, Alrashed M, Alqifari SF, Alshaya AI. Calcium Channel Blocker Toxicity: A Practical Approach. J Multidiscip Healthc. 2022;15:1851-1862. [PMC free article: PMC9440664] [PubMed: 36065348]15.Elliott WJ, Ram CV. Calcium channel blockers. J Clin Hypertens (Greenwich). 2011 Sep;13(9):687-9. [PMC free article: PMC8108866] [PubMed: 21896151]16.Hernandorena I, Bailly H, Piccoli M, Beunardeau M, Cohen A, Hanon O. [Hypertension in the elderly]. Presse Med. 2019 Feb;48(2):127-133. [PubMed: 30665788]17.Jurić D, Pavličević I, Marušić A, Malički M, Buljan I, Šarotić V, Mrduljaš-Đujić N, Komparak A, Vujević M, De Micheli-Vitturi D, Šušnjar P, Puljiz T, Jerčić M, Leskur D, Marušić M. Effectiveness of treatment of newly diagnosed hypertension in family medicine practices in South Croatia. BMC Fam Pract. 2019 Jan 14;20(1):10. [PMC free article: PMC6330736] [PubMed: 30642264]18.Prosser HCG, Azzam O, Schlaich MP. Resistant Hypertension: Which Agent? Heart Lung Circ. 2018 Aug;27(8):911-916. [PubMed: 29526418]19.Mégarbane B. High-dose insulin should be used before vasopressors/inotropes in calcium-channel blocker toxicity. Br J Clin Pharmacol. 2023 Apr;89(4):1269-1274. [PubMed: 36604796]20.Engebretsen KM, Kaczmarek KM, Morgan J, Holger JS. High-dose insulin therapy in beta-blocker and calcium channel-blocker poisoning. Clin Toxicol (Phila). 2011 Apr;49(4):277-83. [PubMed: 21563902]21.Pellegrini JR, Munshi R, Tiwana MS, Abraham T, Tahir H, Sayedy N, Iqbal J. "Feeling the Blues": A Case of Calcium Channel Blocker Overdose Managed With Methylene Blue. Cureus. 2021 Oct;13(10):e19114. [PMC free article: PMC8627593] [PubMed: 34868762]Disclosure: Rita McKeever declares no relevant financial relationships with ineligible companies.Disclosure: Preeti Patel declares no relevant financial relationships with ineligible companies.Disclosure: Richard Hamilton declares no relevant financial relationships with ineligible companies.
+Copyright © 2024, StatPearls Publishing LLC.
+This book is distributed under the terms of the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)
+(
+http://creativecommons.org/licenses/by-nc-nd/4.0/
+), which permits others to distribute the work, provided that the article is not altered or used commercially. You are not required to obtain permission to distribute this article, provided that you credit the author and journal.
+Bookshelf ID: NBK482473PMID: 29494080
+
+
+
+
+
+
+
+
+
+
+
+
+Share
+
+ViewsPubReaderPrint ViewCite this PageMcKeever RG, Patel P, Hamilton RJ. Calcium Channel Blockers. [Updated 2024 Feb 22]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2024 Jan-. In this PageContinuing Education ActivityIndicationsMechanism of ActionAdministrationAdverse EffectsContraindicationsMonitoringToxicityEnhancing Healthcare Team Outcomes Review QuestionsReferencesBulk DownloadBulk download StatPearls data from FTPRelated informationPMCPubMed Central citationsPubMedLinks to PubMedSimilar articles in PubMedReview Calcium channel antagonists. Part III: Use and comparative efficacy in hypertension and supraventricular arrhythmias. Minor indications.[Cardiovasc Drugs Ther. 1988]Review Calcium channel antagonists. Part III: Use and comparative efficacy in hypertension and supraventricular arrhythmias. Minor indications.Opie LH. Cardiovasc Drugs Ther. 1988 Mar; 1(6):625-56. Review [Calcium channel blockers in the treatment of cardiovascular disease].[Pol Merkur Lekarski. 2001]Review [Calcium channel blockers in the treatment of cardiovascular disease].Halawa B. Pol Merkur Lekarski. 2001 Jul; 11(61):83-7. Review Calcium antagonists.[Prog Cardiovasc Dis. 2004]Review Calcium antagonists.Grossman E, Messerli FH. Prog Cardiovasc Dis. 2004 Jul-Aug; 47(1):34-57. Diltiazem.[StatPearls. 2024]Diltiazem.Talreja O, Cassagnol M. StatPearls. 2024 JanReview Calcium channel blockers in cardiovascular pharmacotherapy.[J Cardiovasc Pharmacol Ther. 2...]Review Calcium channel blockers in cardiovascular pharmacotherapy.Godfraind T. J Cardiovasc Pharmacol Ther. 2014 Nov; 19(6):501-15. Epub 2014 May 28.See reviews...See all...Recent ActivityClearTurn OffTurn OnCalcium Channel Blockers - StatPearlsCalcium Channel Blockers - StatPearlsYour browsing activity is empty.Activity recording is turned off.Turn recording back onSee more...
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Follow NCBI
+
+
+
+
+
+
+Twitter
+
+
+
+
+Facebook
+
+
+
+
+LinkedIn
+
+
+
+
+
+
+
+GitHub
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+NCBI Insights Blog
+
+
+
+
+
+
+
+
+
+
+Connect with NLM
+
+
+
+Twitter
+
+
+
+
+
+
+
+
+
+
+
+
+Facebook
+
+
+
+
+
+
+
+
+
+Youtube
+
+
+
+
+
+
+
+
+
+National Library of Medicine
+8600 Rockville Pike
+							Bethesda, MD 20894
+
+
+Web Policies
+FOIA
+HHS Vulnerability Disclosure
+
+
+Help
+Accessibility
+Careers
+
+
+
+
+
+
+
+NLM
+
+
+NIH
+
+
+HHS
+
+
+USA.gov
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

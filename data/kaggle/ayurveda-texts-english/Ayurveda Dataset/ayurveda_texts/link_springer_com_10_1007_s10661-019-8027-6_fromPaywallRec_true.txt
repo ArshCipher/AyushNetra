@@ -1,0 +1,702 @@
+
+
+
+
+
+
+
+
+
+
+Inventory of main greenhouse gas emissions from energy sector in Palestine | Environmental Monitoring and Assessment
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Skip to main content
+
+
+
+Advertisement
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Log in
+
+
+
+
+
+
+
+Menu
+
+
+
+
+                            Find a journal
+                        
+
+                            Publish with us
+                        
+
+                            Track your research
+                        
+
+
+
+
+
+
+Search
+
+
+
+
+
+
+Cart
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Home
+
+
+
+
+
+Environmental Monitoring and Assessment
+
+
+
+
+
+Article
+
+
+
+Inventory of main greenhouse gas emissions from energy sector in Palestine
+
+
+                            Published: 23 December 2019
+
+
+
+
+Volume 192, article number 63, (2020)
+            
+                        
+
+Cite this article
+
+
+
+
+
+
+Download PDF
+
+
+
+
+
+
+                                Access provided by Dr. B. R. Ambedkar National Institute of Technology
+
+
+
+
+
+
+
+
+Environmental Monitoring and Assessment
+
+
+                                Aims and scope
+                                
+
+
+                                Submit manuscript
+                                
+
+
+
+
+
+
+
+
+
+
+                                Inventory of main greenhouse gas emissions from energy sector in Palestine
+                            
+
+
+
+
+Download PDF
+
+
+
+
+
+
+
+
+
+George Qureitem1, Issam A. Al-Khatib 
+            ORCID: orcid.org/0000-0001-9303-09272 & Fathi Anayah3 
+
+
+
+
+
+451 Accesses
+
+
+
+
+6 Citations
+
+
+Explore all metrics 
+
+
+
+
+
+
+
+
+
+
+AbstractThis paper analyzes the building process of the main greenhouse gas (GHG) emissions (CO2, CH4 and N2O) inventory from the energy sector in Palestine. The paper includes determination tools, i.e., emission factors, to estimate the amounts of national GHG emissions from sub-sectors of energy including energy industries, manufacturing industries and construction, transport and other sectors (households, agriculture and commerce and public services). The results show that the total amount of national GHG emissions from the energy sector in 2016 was 4131 thousand metric tons of CO2-equivalent (TtCO2e), which represented 0.011% of the total global GHG emissions. The average value of GHG emissions per capita from the energy sector was 0.86 tCO2e in Palestine, and its gross domestic product was estimated at 3212 $/ton of CO2e. The estimated amounts of CO2, CH4 and N2O emission from the energy sector were 4022, 49 and 60 TtCO2e, respectively. The transport and household sub-sectors dominated the national GHG emissions from the entire energy sector by 58 and 32%, respectively. In general, fuels including diesel, gasoline, wood and charcoal and liquefied petroleum gas made most of the total amount of the national GHG emissions from the energy sector at 50, 18, 18 and 12%, respectively. Finally, the mitigation actions included in the first nationally determined contribution of Palestine and recommendations to help lower the national GHG emissions from the Palestinian energy sector are provided.
+
+
+
+
+
+Similar content being viewed by others
+
+
+
+
+
+
+Contribution of anthropogenic pollutant sources to greenhouse gas emissions: a case study from a developing country
+                                        
+
+
+Article
+05 May 2023
+
+
+
+
+
+
+
+
+
+Sectoral roles in greenhouse gas emissions and policy implications for energy utilization and carbon emissions trading: a case study of Beijing, China
+                                        
+
+
+Article
+Open access
+08 August 2016
+
+
+
+
+
+
+
+
+
+Thailand’s mid-century greenhouse gas emission pathways to achieve the 2 degrees Celsius target
+                                        
+
+
+Article
+Open access
+16 May 2022
+
+
+
+
+
+
+
+
+
+
+Use our pre-submission checklist
+
+
+Avoid common mistakes on your manuscript.
+
+
+
+
+
+
+
+
+IntroductionEnergy is one of the main factors related to, and a continuous driving force for, improved quality of life, sustainable economic development and social enhancement (El Chaar and Lamont 2010; Juaidi et al. 2016). Without viable and reliable energy sources, sustainable development is impossible (WHO 2013). Energy has major impacts on the environment since household and industrial activities increase pollutant emissions due to population growth, rapid development of technology and improvement in living standards (Abu-Madi and Rayyan 2013). The average annual increase of global primary energy consumption was 1.8% in the past 10 years (Global Energy Business 2017).The energy sector and its reliance on fossil fuels contribute the major emissions into the air, which lead to air pollution (Bauer et al. 2018). The combustion of fossil fuels such as natural gas, coal and oil from human activities including power industrial processes, motor vehicle transport and other activities might certainly lead to catastrophic impacts. The combustion of fossil fuels results in harmful constituents into the atmosphere such as carbon oxides (CO and CO2), nitrogen oxides (NOx), particulate matter (PM), sulfur dioxide (SO2) and volatile organic compounds (VOCs). These constituents form clouds that reflect more sunrays back into space and lead to global cooling whereby less heat and energy reach the earth (Shah 2005; Abu-Madi and Rayyan 2013). There are four major greenhouse gases (GHGs): carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O) and fluorinated gases (IPCC 2014; US EPA 2017a, b). The emissions of CO2 dominated the global GHG emissions in 2010 at 65%, most of which came from fossil fuel combustion and industrial processes (IPCC 2014; US EPA 2017a). GHG emissions have worldwide impacts since GHGs remain in the atmosphere for periods ranging from few years to thousands of years depending on the type of gas emissions, no matter where they had been first emitted (ECCC 2017; US EPA 2017b).The primary sources of GHG emissions are electricity and heat production sector (energy industries), agricultural activities, industry sector including waste management activities and transport sector (US EPA 2017a). The global GHG emissions from the energy sector in 2005 were 30,059 million metric tons of carbon dioxide equivalent (MtCO2e) and increased in 2014 by 19% to reach 35 MtCO2e (WRI 2018a). The share of GHG emissions from the energy sector in the Middle East countries was relatively small in the last few years. For example, 22 MtCO2e from Lebanon, 47 MtCO2e from Syria, 24 MtCO2e from Jordan, 66 MtCO2e from Israel, 190 MtCO2e from Egypt and 516 MtCO2e from Saudi Arabia, which was the highest emitter of all Arab countries (WRI 2018a). Countries outside the Organization for Economic Cooperation and Development (OECD) dominate most of the world’s energy growth. Non-OECD countries in Africa and the Middle East are expected to increase their energy demands between 2015 and 2040 of around 45 and 51%, respectively (US EIA 2017). This is because non-OECD countries have access to ample domestic energy resources and fast-paced growth of population (US EIA 2017).According to the Clean Development Mechanism of the Kyoto Protocol, developing countries can participate and join in the mitigation of climate change (UNFCC 2007). Palestine has not signed the Kyoto Protocol yet, so there is no particular Palestinian institution to utilizing the Clean Development Mechanism for mitigation of GHG emissions (PNA 2010). At the end of 2015, Palestine deposited its instrument of accession to the United Nations Framework Convention on Climate Change (UNFCC) (UNFCC 2018a). In 2016, Palestine had joined and signed the Paris Agreement on climate change (WRI 2018b). This helps Palestine mitigate its GHG emissions in the future to ensure that its goals are in line with the national objectives. This will take place by supporting the strategic plans, securing required funds, providing new technology framework and enhancing the capacity building framework (UNFCC 2018b).Palestine faces many threats as a result of climate change. These threats will affect the local economy and environment including shortages of water supplies, losses in agriculture production and damages to materials, biodiversity and human health (PCBS 2013). The major source of air pollution in Palestine comes from energy consumption (Abu-Madi and Rayyan 2013). Palestinians’ consumption of energy is typically for electricity production, transport sector, households and other sectors (agriculture and commerce and public services). Palestinians’ consumption of energy in 2016 was 70,109 Tera joule (TJ) of which households and transport sectors are the main consumers of energy with 50 and 46%, respectively (PCBS 2018a). The other sources that release GHG emissions to air are agriculture, forestry and other land use sectors in addition to the waste sector such as solid waste disposal as well as wastewater treatment and discharge (PCBS 2013, 2016).The main aim of this study is to analyze and estimate GHG emissions to the atmosphere by the energy sector in Palestine, to evaluate their contribution to GHG emissions in Palestine, compare the change in amount of the GHG emissions with their amount in 2014 and suggest necessary strategies to reduce the release of these GHG emissions and protect the environment.Literature reviewThere are little studies on GHG emissions inventory in Palestine from the energy sector. In 2004, the Palestinian Central Bureau of Statistics (PCBS) provided a reliable methodology for calculating the GHG emissions depending on the source of pollution from the energy sector, industrial process and product use sector, agriculture, forestry and other land uses sector and waste sector (PCBS 2004). PCBS had estimated GHG emissions for the years 2010, 2011 and 2014 (PCBS 2012, 2013, 2016). Abu-Madi and Rayyan (2013) estimated the GHG emissions (CO2, NOX and SO2) for household energy consumption (household sector) in the West Bank in 2010 by dividing the West Bank into three regions; north, middle and south. They had taken basic raw data collected by the PCBS including population and energy consumption based on two national energy balance cases conducted in the West Bank in both January and July of 2010. The specific factors of the GHG emissions had been collected from the literature (e.g., Complainville and Martins 1994; Tonooka et al. 2003) for the different energy sources associated with the household sector. At the international level, there have been several studies for estimation of GHG emissions from the energy sector as addressed below.Khondaker et al. (2016) quantified the major energy consumption sources and estimated the amount of GHG emissions production from these sources in the United Arab Emirates. They analyzed the growth pattern of these sources, forecasted GHG emissions in the reformed scenario and under the business-as-usual scenario and finally discussed the possible mitigation pathways. The aim was to reduce the impacts of GHG emissions on the environment and face challenges in deploying renewable energy resources. Jaber et al. (2001) determined the predictions for the primary and final consumptions of energy, electricity demands and generation-capability expansion plans for the period between 2001 and 2015 in Jordan. The energy and power evaluation program is then used to estimate the GHG emissions from the electricity sector based on the Jordan government’s published policies and plans. They recommended the use of natural gas in the future to replace diesel and heavy fuels as well as the use of renewable energy sources in many applications such as water heating and pumping.Hertwich and Roux (2011) estimated the GHG emissions resulting from energy consumption of electric appliances and electronic equipment by Norwegian households. They found that the operation of computers, TV sets and other equipment caused GHG emissions equal or larger than those generated during the manufacturing process of this equipment. Bharadwaj et al. (2017) predicted GHG emissions using the consumption of fuel and vehicle kilometers traveled methods. They conducted a survey study about the traffic on four major roads in Mumbai metropolitan region. As for the road transport sector in the region, the GHG emissions and their impacts were studied and analyzed. Congestion, for instance, was found to be a large contributor to GHG emissions.In the literature, it is reported that cities in developing countries need a significant increase in energy production and consumption to accelerate economic, population and poverty reduction development. However, these countries recently suffer from a poor living environment and human health especially for those who live in informal urban settlements.MethodologyStudy areaPalestine is a small country in westernmost Asia; it is considered the linking point between Africa and Asia (MoLG 2009). Post-1948, Palestine was divided into two separate geographical areas; West Bank and Gaza Strip (Fig. 1). The West Bank is situated on the central highlands of Palestine and extends from the Jordan River in the east to the cease-fire line in the north, west and south (Nazer et al. 2008). The location of Gaza Strip is on the western side of Palestine adjacent to the Mediterranean Sea (Kitaneh et al. 2012; Juaidi et al. 2016). The areas of the West Bank and Gaza Strip are approximately 5655 and 365 km2, respectively (PCBS 2017). The Palestinian population is approximately 4,816,503 of which 2,935,368 live in the West Bank (PCBS 2017). The West Bank is divided into 11 governorates, and Gaza Strip is administrated by 33 local authorities (PCBS 2015a). According to the Oslo II Accord in 1995, the Palestinian Authority retained control over some parts of the West Bank. Currently, Israel has control over 60% of the West Bank areas, while the rest is under the Palestinian control (Abu Hamed et al. 2012; Abu-Madi and Rayyan 2013). Gaza Strip lacks the physical geographical continuity with both West Bank and Jerusalem (Abu Hamed et al. 2012; Juaidi et al. 2016). As a result, the Gaza Strip has several obstacles to supply its energy needs due to technical and political challenges for transporting, storing and importing energy.Fig. 1Regions of Palestine (ARIJ 2005; Al-Khatib et al. 2007)Full size imagePalestine is a developing country that needs all types of energy to create improvement in life quality, economic growth and sustainable development (Hasan 1992; Juaidi et al. 2016). In Palestine, the small energy market limits achieving economies of scale (MNSSD 2007). Because there is almost no domestic energy source; Palestine is heavily dependent on importing energy sources from other countries. Unfortunately, Israel is the only accessible market for Palestinians due to political, physical and logistic factors (MNSSD 2007). Electricity and petroleum products are purchased from Israel as a result of its control on energy import making energy sources unsecured to Palestinians (MNSSD 2007; Juaidi et al. 2016). The imports of Palestinian energy are about 7% of the total energy production in Israel (Abu-Madi and Rayyan 2013). The total imports of energy in Palestine in 2016 reached 67,366 TJ of which the diesel fuel was the dominant import followed by the electricity. The share of the diesel fuel of total energy import was 41% with734,748 thousand liters (27,487 TJ), followed by the share of the electricity, which was 29% with 5,473,308 megawatt hours (MWh) (19,704 TJ) (PCBS 2018a). It is worth to mention that the electricity generated by the Gaza power plant reached only 339 thousand MWh (PCBS 2018a). Palestine exports of wood and charcoal and oil and lubricant products were 704 and 184 tons, respectively (PCBS 2018a). The primary productions of energy supplies in Palestine in 2016 were 378,775 tons of wood and charcoal, 1,523,728 MWh of solar energy, 33,659 tons of olive cake and 42,500 MWh of electricity (PCBS 2018a).Emissions from the energy sectorData sourceThe data of fuel consumption were collected from the Palestine energy balance (PCBS 2018a), covering the major energy sources; diesel, gasoline, kerosene, fuel oil, liquefied petroleum gas (LPG), olive cake and wood and charcoal for the sub-sectors of energy (see Table 1). These sub-sectors of energy include energy industries, manufacturing industries and construction, transport and households and other sectors (households, agriculture and commerce and public services). The Palestine energy balance is prepared annually by the PCBS, and these data are considered to be of high quality (e.g., PCBS 2013, 2018a). The PCBS collects data from the Palestinian Energy and Natural Resource Authority, the Palestinian Energy Authority and the Palestinian General Petroleum Corporation sources covering the West Bank and Gaza Strip (PCBS 2018a).Table 1 Final energy consumption in Palestine by type of energy source in 2016 (PCBS 2018a)Full size tableEstimation of GHG emissionsPalestine is dependent on Tier 1 presented in the 2006 Intergovernmental Panel on Climate Change (IPCC) Guidelines for estimating GHG emissions from the energy sector since these guidelines are proposed for the methodology for estimating the GHG emissions and collecting GHG emission factors for all sectors and countries, which do not have specific factors of GHG emissions (IPCC 2006a, b). The method is fuel-based and can estimate emissions from all sources of combustion on the basis of fuel quantities combusted and average factors of emissions. The emission factors in Tier 1 are given for all relevant direct GHGs (CO2, CH4 and N2O) (see IPCC 2006a, b; PCBS 2013). Table 2 shows the factors of GHG emissions by energy source. The estimations of GHG emissions in Palestine do not include the indirect GHGs and fluorinated gases (CO, NOX, SOX and MNVOCs) due to the absence of emission factors for these types of gases and the quantities of these gases contribute approximately to 1–3% of Palestine net global warming potential (GWP) weighted emissions (PCBS 2016). For the energy sector in Palestine, all estimated emissions only result from fuel combustion.Table 2 GHG emissions factors by energy sourceFull size tableThe Palestinian energy consumption (in TJ) for each energy consumption category such as energy industries was multiplied by its GHG emission factor for each energy source as shown in Table 2 and Eq. 1 (IPCC 2006a, b). The summation of the amounts of GHG emissions coming from all energy sources is ultimately made.$$ {Emissions}_{GHG,i}={\sum}_{fuel s,i}{Emissions}_{GHG, fue l,i}={\sum}_{fuel s,i}{FuelConsumption}_{fuel,i}\ast {EmissionFactor}_{GHG, fue\mathrm{l},i} $$
+                    (1)
+                whereEmissionsGHG. i:Total GHG emissions for each energy sub-sector such as energy industries, etc. (kg GHG).i:Energy sub-sector.EmissionsGHG,fuel,i:Emissions of a given GHG by type of fuel (kg GHG).Fuel Consumptionfuel,i:Amount of fuel combusted (TJ) (see Table 1).Emission FactorGHG,fuel.i:Default emission factor of a given GHG by type of fuel (kg gas/TJ) for the types of GHG emissions (CO2, CH4 and N2O) (see Table 2).GHG emissions are reported both in absolute units of CO2, CH4 and N2O emissions, as well as the GWP, weighted emissions of each gas in units of CO2e by applying 100-year GWPs of 1 for CO2, 21 for CH4 and 310 for N2O (PCBS 2016).Results and discussionGreenhouse gas inventoryIn this study, the total amounts of the national GHG emissions from the Palestinian energy consumption were quantified as shown in Table 3. The national GHG emissions from the energy sector in 2016 were estimated at 4132 TtCO2e with an increase of 24.8% from GHG emissions in 2014 (3310 TtCO2e) (PCBS 2016). The global GHG emissions from the energy sector in 2014 were about 35,820 MtCO2e (WRI 2018a). Thus, the contribution of GHG emissions in Palestine to the global GHG emissions from the energy sector was relatively as small as 0.01%. It can be observed that the average GHG emissions per capita from the energy sector were 0.86 tCO2e. In 2016, the gross domestic product (GDP) values in Palestine, West Bank and Gaza Strip were 13,270, 9874 and 3396 million US$, respectively (PCBS 2018b). Therefore, the GDP values in Palestine, West Bank and Gaza Strip per total GHG emissions from the energy sector were 3212, 2390 and 822 $/ton CO2e, respectively (PCBS 2018b).Table 3 National GHG emissions from the energy sector for each category in 2016Full size tableTable 4 depicts that there was a steady increase in the total amount of GHG emissions from the energy sector in Palestine over time. The total production amount of GHG emissions increased by 162% between 2006 and 2016. This trend could be referred to the increasing consumption of energy due to population growth, growing use of transportation and elevating residential energy demands. The emissions of CO2 dominated the GHG emissions from the energy sector by 4022 TtCO2e (97.4%), while the emissions of CH4 and N2O were relatively as small as 49 (1.2%) and 60 TtCO2e (1.4%), respectively (see Table 4). In 2014, the total global GHG emissions of CO2, CH4 and N2O were 34,701, 7200 and 2965 MtCO2e, respectively (WRI 2018a). Thus, the contributions of GHG emissions in Palestine to the global GHG emissions, CO2, CH4 and N2O, were 0.011, 0.0007 and 0.002%, respectively.Table 4 National GHG emissions from the energy sector (2006–2016)Full size tableFigure 2 shows the analysis of the key categories for Palestine’s GHG inventory of the energy sector in 2016. The definition of a key category of the emission source is the one that has a significant influence on the energy sector inventory of the GHG emissions in either absolute level amount of the emissions, the trend or both (PCBS 2016). This means that the categories in terms of the absolute level of emissions have been identified to contribute to 98% of the total amount of the emissions inventory at the national level for the energy sector. The assessment of the key categories is important to specify the main source of emissions at the national level and give the priority of the resources available for the national inventory of GHG emissions. Hence, the best possible estimates are prepared for the main categories of emission sources, and this will help put mitigation process plans and mechanisms to decreasing emissions from these sources (PCBS 2016). It can be noticed that both the transport sector and households and other sectors played a significant role in mitigating the national GHG emissions from the energy sector.Fig. 2Analysis of key categories of Palestine GHG emissions inventory for the energy sectors in 2016Full size imageDiesel, gasoline, LPG and wood and charcoal contributed the most to the total emissions of CO2 from the entire energy sector by 50, 18, 17 and 13%, respectively (see Table 5).Table 5 National GHG emissions from the energy sector by energy source in 2016Full size tableAlso wood and charcoal, gasoline, olive cake and diesel contributed the most to the total emissions of CH4 by 77, 10, 5 and 5%, respectively. Diesel, gasoline and wood and charcoal contributed to the total emissions of N2O by 46, 40 and 12%, respectively.In general, diesel, gasoline, wood and charcoal and LPG contributed to the national GHG emissions from the energy sector by 50, 18, 18 and 12%, respectively (Table 5). This is compatible with the Palestine energy balance in 2016 (see Table 1). This is because diesel, gasoline, LPG and wood and charcoal shares of fuel consumption in terms of the total calorific value (TJ) from the energy sector were estimated at 52 (27,417 TJ), 20 (10,368 TJ), 15 (8153 TJ) and 12% (6048 TJ), respectively (PCBS 2018a). This indicates that diesel and gasoline were the sources most consumed by the Palestinians to obtain energy. These two types of fuel were significantly used for electricity generation and vehicles as well as for households and other sectors such as space heating and water heating. Both LPG and wood and charcoal were commonly used by the Palestinian households for heating and food preparing (cooking). Sometimes, the Palestinian households used LPG for water heating and cooking.Greenhouse gas inventory by sub-sectorEmissions from the energy industries sectorThe energy industries in Palestine typically refer to electricity generation only (PCBS 2016). The national GHG emissions from the energy industries in 2016 were 332 TtCO2e. The global GHG emissions from the energy industries sector in 2014 were estimated at 15,308 MtCO2e (WRI 2018a). Thus, the contribution of GHG emissions in Palestine to the global GHG emissions from the energy industries sector was as small as 0.002%. The estimated GHG emissions from this sector per capita were 0.07 tCO2e.According to the Palestine energy balance, the households and other sectors consumed 89% of the total electricity used (16,938.67 TJ) in 2016 (PCBS 2018a). Moreover, the consumptions of the total electricity used for households, agriculture and commerce and public services were 62, 1 and 26%, respectively (PCBS 2018a). This indicates that Palestinian households depend on energy mainly comes from electricity. Locals used electricity in many applications such as heating in the winter, cooling and air conditioning in the summer, water heating, lighting, cooking and other uses of household appliances. In 2015, the percentage of the Palestinian households connected to the electricity public network was almost 100% (PCBS 2017), which increased since 1996 when it was only 94% (Abu-Madi and Rayyan 2013). The manufacturing industries and construction sector consumed 11% of the total electricity used (2102 TJ) in Palestine (PCBS 2018a). According to the PCBS (2016), the national GHG emissions from the energy industries sector in 2014 were estimated to be 245 TtCO2e (PCBS 2016). The emissions of CO2 dominated the GHG emissions in this sector by 331 TtCO2e (~100%), while the amount of emissions of CH4 and N2O were relatively as small as 0.3 and 0.8 TtCO2e, respectively.The Palestinian Energy Authority (PEA) prepared a strategy for renewable energy as an important part of the resources matrix to meet Palestine needs by a clean and more secure supply of electrical power. The PEA has developed a clear goal for the year 2020 as follows (Yaseen 2017): (1) generating electricity from renewable resources of at least 240 Gigawatt hours (GWh), which is equivalent to 10% of the power that will be produced locally by 2020, and (2) achieving 25% of the total energy consumption in Palestine by 2020 from renewable resources (e.g., thermal power). According to Palestinian National Plan (2011–2013), the renewable energy share of energy consumption in Palestine was around 18% and the annual growth rate of solar power was 1% (MoPAD 2011; Juaidi et al. 2016). The percentage of renewable energy in the total energy consumption was really low, especially solar power systems in comparison to available capacities (MoPAD 2011; Juaidi et al. 2016). Therefore, the Palestinian government proposed and enacted the law in 2015 to increase the use of renewable energy sources (Yaseen 2017). In effect, the Palestinian government created policy framework and provided instruction for renewable energy projects connected to the net metering as an incentive for Palestinians to cover part of their needs to electrical energy (Yaseen 2017).The application of solar photovoltaic (PV) systems in Palestine is limited to small scale pilot projects of electricity generation for residents, schools, medical centers, small scale businesses, etc. Solar systems are economically profitable due to the expensive costs of connecting to high voltage electric grid or using diesel generators, especially in rural areas. Such systems can reduce the dependency on electrical energy, decrease the consumption of diesel for electricity generation, mitigate the amount of GHG emissions, lower air pollution and finally improve the ecosystem in the region (Mubarak 2008; Yannopoulos et al. 2015; Juaidi et al. 2016). In addition, small wind turbines by multi-blade windmill for pumping water in rural areas can be another alternative to utilize renewable energy sources instead of diesel or electrical generators usually used for this purpose (Mubarak 2008; Juaidi et al. 2016).Emissions from manufacturing industries and construction sectorThe national GHG emissions from the manufacturing industries and construction sector in 2016 were estimated at 94 TtCO2e (see Table 3). In 2014, the global GHG emissions from this sector were 6230 MtCO2e (WRI 2018a). Thus, the contribution of the GHG emissions in Palestine to the global GHG emissions from this sector was relatively as small as 0.002%. The estimated GHG emissions from this sector per capita are 0.02 tCO2e. According to the PCBS (2016), the national GHG emissions from this sector in 2014 were estimated to be 54 TtCO2e. The increase in the national GHG emissions from this sector between 2014 and 2016 indicated the growth in economic establishments and development in Palestine. The emission of CO2 dominated the national GHG emissions from this sector by 99% (94 TtCO2e). The emissions of CH4 and N2O, however, were relatively as small as 0.4 and 0.3 TtCO2e, respectively.Emissions from transport sectorThe transport sector in Palestine refers to road transportation only since Palestinians have neither an airport nor a seaport. The national GHG emissions from this sector in 2016 were estimated at 2379 TtCO2e. In 2014, the global GHG emissions from this sector were 7547 MtCO2e (WRI 2018a). Thus, the contribution of the GHG emissions in Palestine to the global GHG emissions was as small as 0.032%. The estimated national GHG emissions per capita from this sector were 0.49 tCO2e. According to the PCBS (2016), the national GHG emissions from this sector in 2014 were estimated to be 2404 TtCO2e. The emissions of CO2 dominated the GHG emissions in this sector with 2321 TtCO2e (98%). The emissions of CH4 and N2O were as small as seven and 51 TtCO2e, respectively.Results from the transport sector need further analysis. Although number of vehicles in Palestine significantly increased in the last few years, yet the GHG emissions produced from the transport sector were reduced a bit between 2014 and 2016. This declining or even stagnant trend could refer to the fact that recent vehicles come with stricter environmental regulations, run with higher fuel efficiency and comply with more stringent emission standards.Emissions from households and other sectorsThe households and other sectors in Palestine refer to energy consumption by households, agriculture and commerce and public services. The national GHG emissions from this sector in 2016 were estimated at 1326 TtCO2e. The global GHG emissions from this sector in 2014 were 4111 MtCO2e (WRI 2018a). Thus, the contribution of GHG emissions in Palestine to the global GHG emissions from this sector was 0.03%. The estimated national GHG emissions from this sector per capita were about 0.28 tCO2e. According to the PCBS (2016), the national GHG emissions from this sector in 2014 were estimated to be 590 TtCO2e (PCBS 2016). The significant increase in the national GHG emissions from this sector was referred to population growth, advancement in technology and improvement in living standard, which demands increasing energy consumption (Abu-Madi and Rayyan 2013).The households, agriculture and commerce and public services contributed to the national GHG emissions from the households and other sectors by 1195, 43 and 88 TtCO2e, respectively. This was compatible with the Palestine energy balance in 2016 (see Table 1). The households, agriculture and commerce and public services shares of the total fuel consumptions used in this sector were 88 (13,269 TJ), 4 (601 TJ) and 8% (1236 TJ), respectively (PCBS 2018a). This indicates that the Palestinian households dominated the consumption of energy more than both agriculture and commerce and public services combined.As mentioned earlier, Palestinian households use various energy sources in many applications such as heating, cooling, lighting, cooking and other uses of household appliances. About half of the Palestinians live mainly in rural areas, refugee camps and Bedouins. In all these areas, biomass burning especially using traditional stoves without adequate ventilation produces harmful emissions and causes health risks (Abu-Madi and Rayyan 2013). Women and young children are mainly exposed to health risks due to elevated concentrations of pollutants (Abu-Madi and Rayyan 2013). The emissions of CO2 dominated the GHG emissions from the households and other sectors by 96% (1276 TtCO2e). The emissions of CH4 and N2O, however, were as small as 41 and 8 TtCO2e, respectively. Fig. 3 shows the analysis of the key categories of the Palestine GHG emissions inventory for the households and other sectors in 2016.Fig. 3Analysis of key categories of Palestine GHG emissions inventory for the households and other sectors in 2016Full size imageAs previously mentioned, most supplies of wood and charcoal to the Palestinians are provided locally, while small amounts of this energy source are imported from other countries. Therefore, this has severe impacts on the local environment due to deforestation, which takes place in Palestine especially in the West Bank in the winter. Palestinian households cannot afford other energy sources for space and water heating because of the increasing prices of fossil fuels. Thus, there is an obvious shift towards the use of these energy sources for cooking and winter heating (Abu-Madi and Rayyan 2013). To reducing the use of wood and charcoal and mitigating both their air pollution and GHG emission result from burning, the access to alternative energy sources has to be improved.Recently, the estimated exploitation of available renewable resources (e.g., solar system, wind energy and thermal power) is 18% of the total consumptions of energy in Palestine. This represents 2287 GWh of the power used for heating (Yaseen 2017). According to the PCBS (2010), 64% of the Palestinian households use solar water heaters to obtain hotwater,19% of households depend on electricity as the main source of energy and 14% of the households rely on LPG as the main fuel for water heating (PCBS 2010; Abu-Madi and Rayyan 2013).The percentage of the households having solar water heaters in Palestine decreased from 2001 to 2015 (PCBS 2015b). The major cause of this decline was the decreasing price of electricity over the past few years (Yaseen 2017). The other reason was that most house buildings are of the commercial residential type so there was a narrow area, which was not enough to install such systems for all apartments (Yaseen 2017). In Palestine, 40% of the hospitals and 25% of the hotels use solar water heaters (Yaseen 2009; The Portland Trust 2010). The cost of the solar water heater system in Palestine is cheap and affordable to local residents as 90% of these systems are manufactured locally (The Portland Trust 2010). Therefore, immediate action is needed to reduce reliance on electricity and LPG as major sources for water heating and better utilize existing solar sources.Mitigation component of Palestine’s NDCThe first Nationally Determined Contribution (NDC) of Palestine submitted to UNFCC on 21 August 2017 after the Palestinian Cabinet approved the NDC on 15 August 2017 (UNFCC 2019). Specifically for the NDC, the following stakeholder consultation was undertaken, i.e., the Environment Quality Authority, the Ministry of Agriculture, the Palestinian Water Authority, the Ministry of Transport and the Palestinian Meteorological Department (UNFCC 2017a). The main aim of the NDC was to address the risks posed by GHG emissions in Palestine. However, there were other benefits, known as co-benefits and could take the form of environmental (e.g., air pollution and water pollution), social (e.g., employment and health) or economic (e.g., costs to businesses, road-traffic congestion, growth and investment) impacts (UNFCC 2017b).Until full political independence of Palestine is achieved, the conditional mitigation contribution in the NDC was presented by two contrasting scenarios: (1) the independence scenario: “by ending the Israeli occupation, the Government of Palestine achieves independence and is able to exercise full control over its resources,” and (2) the status quo scenario: “reflecting a continuation of the Israeli occupation of Palestine,” which is not an acceptable situation (UNFCC 2017a). The required international support description was included in the NDC in terms of climate finance, technology and capacity building to implement both the adaptation actions and the conditional mitigation actions (UNFCC 2017a). The model of long-range energy alternatives planning system was used to estimate projections for low-carbon scenarios (UNFCC 2017b, c). Table 6 shows the projected mitigation of the national GHG emissions will be 24.4% for the independence scenario and 12.8% for the status quo scenario by 2040 (UNFCC 2017a). It is worth to mention that the proposed mitigation actions are expected to cost US$ 10.6 billion to implement and much more details can be found in UNFCC (2017a).Table 6 Summary of the conditional mitigation actions included in the NDC, its quantities and percentage in comparison to “Business as Usual” (UNFCC 2017a)Full size tableThe following conditional mitigation actions included in the NDC would be taken for energy sector: (1) promote use of renewable energy technologies to generate 5% of the total electric energy consumed by 2020; (2) achieve annual energy savings of 384 GWh in overall electricity demand by 2020 (5% of annual energy savings); (3) motivate increased application of solar thermal energy technologies including solar water heaters, solar heating and solar fruit driers; (4) utilize waste for electricity generation by deployment of 1 MW (50 tons of waste per day) from a waste incineration unit; and (5) capture methane at landfills for power production (14,000 tons of landfill per year) (UNFCC 2017c).The following mitigation actions for transport sector included (1) encouraging use of public transport, (2) reducing traffic jams, (3) compiling multi-modal transport patterns such as the envisions of 25% shift from private vehicles to public buses by 2030, (4) reaching 20% of truck and bus use of compressed natural gas in 2040 by the development of both compressed natural gas refueling infrastructure and modified traffic act regarding the license fees law and (5) improving the efficiency of road vehicles by disposing the old vehicles and promoting the use of efficient vehicles especially hybrid-electric vehicles using a tax cut for qualifying vehicles (UNFCC 2017c).ConclusionsThis paper analyzes the building process of the main greenhouse gas (GHG) emissions (i.e., CO2, CH4 and N2O) inventory from the energy sector in Palestine. These sub-sectors of energy include energy industries, manufacturing industries and construction, transport and households and other sectors (households, agriculture and commerce and public services). The Intergovernmental Panel on Climate Change Guidelines are followed to estimate the GHG emissions and determine GHG emission factors for all energy sectors. The Palestinian energy consumption for each energy consumption category such as energy industries is multiplied by its GHG emission factor for each energy source. GHG emissions are reported both in absolute units of CO2, CH4 and N2O emissions as well as in weighted emissions of each gas in units of CO2e.The data of fuel consumption were collected from the Palestine energy balance prepared by the Palestinian Central Bureau of Statistics (PCBS 2018a). The energy balance covered the major energy sources; diesel, gasoline, kerosene, fuel oil, liquefied petroleum gas (LPG), olive cake and wood and charcoal for the sub-sectors of energy. Electricity and petroleum products are completely purchased from Israel as a result of its control on energy import making energy sources unsecured to Palestinians. In 2016, for instance, the total imports of energy in Palestine reached 67,366 TJ of which the diesel fuel was the dominant followed by the electricity.In Palestine, the total amount of national GHG emissions resulting from the energy sector activities in 2016 were estimated to be 4132 thousand metric tons of CO2-equivalent (TtCO2e), which represented 0.01% of the total global GHG emissions. The average value of GHG emissions per capita from the energy sector was 0.86 tCO2e in Palestine, and its gross domestic product was estimated at 3212 $/ton of CO2e. The total amount of national GHG emissions from the energy sector increased steadily between 2006 and 2016. The total emissions of CO2, CH4 and N2O from this sector in 2016 were 4022, 49 and 60 TtCO2e, respectively. The emissions of CO2 dominated GHG emissions with a high percentage of 97%. As for energy sub-sectors, the transport sector represented 58% of the national GHG emissions from the energy sector with 2379 TtCO2e. While the other energy sub-sectors contributed to the national GHG emissions as follows: 32% from the households and other sectors, 8% from the energy industries (electricity transformation) and 2% from the manufacturing industries and construction sector.Referring to the analysis of the key categories of Palestine GHG emissions, it can be noticed that both the sectors of transport and households play significant roles in mitigating the national GHG emissions from the energy sector. Palestine intends to reduce its GHG emissions as set out in the conditional mitigation actions (e.g., renewable energy technologies especially solar PV systems, lighting efficiency, electricity generation from deployment of waste incineration unit and capture of methane from landfill and using environmentally-friendly vehicles (e.g., hybrid-electric vehicles). Such mitigation actions were included in the nationally determined contribution of Palestine, which was submitted to the United Nations Framework Convention on Climate Change in 2017. Another good example of such actions is the application of wind turbine technology to reduce GHG emissions especially for pumping water in rural areas instead of diesel generators used for this purpose.Recently, there is a great interest in using renewable energy systems in Palestine. It is noticed that strategies set up by the Palestinian government promote using renewable energy sources especially solar energy systems. However, there is a need towards intensive use of renewable energy systems through binding legislation and generous system of incentives to local residents. Suggestions might include (1) using solar heaters for all new buildings, (2) allocating financial resources to funding research on renewable energy resources, (3) motivating donors such as non-governmental organizations, banks and private sectors to allocate investments in implementation of renewable energy projects, (4) supporting initiatives that raise public awareness about benefits of renewable energy resources, (5) reducing the real estate costs of housings, which use renewable energy systems, and (6) offering loans to people who adopt renewable energy systems for electricity generation in their facilities.There are other pathways that may help mitigate the release of GHG emissions from the energy sector, especially from the households sector. Introducing energy efficiency rating for buildings, for instance, can be made by insulating the new buildings, installing double-glass windows, checking and insulating any ducts in attics and crawlspaces to improve the efficiency of space cooling and heating inside the buildings, avoiding unnecessary operation of electric equipment and enacting strict laws and policies to stop cutting of trees and trade of wood. Palestine has a high potential to reduce the GHG emissions from its energy sector and is capable to create green solutions to its energy challenges including the political constraints and the financial limitations.
+
+ReferencesAbu Hamed, T., Flamm, H., & Azraq, M. (2012). Renewable energy in the Palestinian territories: Opportunities and challenges. Renewable and Sustainable Energy Reviews, 16(1), 1082–1088.Article 
+    
+                    Google Scholar 
+                Abu-Madi, M., & Rayyan, M. (2013). Estimation of main greenhouse gases emission from household energy consumption in the West Bank, Palestine. Environmental Pollution, 179, 250–257.Article 
+    CAS 
+    
+                    Google Scholar 
+                Al-Khatib, I. A., Arafat, H. A., Basheer, T., Shawahneh, H., Salahat, A., Eid, J., & Ali, W. (2007). Trends and problems of solid waste management in developing countries: A case study in seven Palestinian districts. Waste Management, 27(12), 1910–1919.Article 
+    
+                    Google Scholar 
+                Applied Research Institute of Jerusalem (ARIJ). (2005). Atlas of Palestine. Bethlehem: Report.
+                    Google Scholar 
+                Bauer, C., Treyer, K., Heck, T., & Hirschberg, S. (2018). Greenhouse gas emissions from energy systems, comparison, and overview. Encyclopedia of the Anthropocene, 1, 473–484.Article 
+    
+                    Google Scholar 
+                Bharadwaj, S., Ballare, S., Rohit, & Chandel, M. K. (2017). Impact of congestion on greenhouse gas emissions for road transport in Mumbai metropolitan region. Transportation Research Procedia, 25, 3538–3551.Article 
+    
+                    Google Scholar 
+                Complainville, C., & Martins, J. (1994). NOx/ SOx emissions and carbon abatement. OECD economics department working papers no. 151. Paris: OECD publishing.
+                    Google Scholar 
+                El Chaar, L., & Lamont, L. (2010). Global solar radiation: Multiple on-site assessments in Abu Dhabi, UAE. Renewable Energy, 35(7), 1596–1601.Article 
+    
+                    Google Scholar 
+                Environment and Climate Change Canada (ECCC). (2017). Canadian environmental sustainability indicators: Global greenhouse gas emissions. Gatineau: Public Inquiries Centre.
+                    Google Scholar 
+                Global Energy Business. (2017). BP statistical review of world energy June 2017. London: Pureprint Group.
+                    Google Scholar 
+                Hasan, A. (1992). Wind energy in West Bank and Gaza Strip. Renewable Energy, 2(6), 637–639.Article 
+    
+                    Google Scholar 
+                Hertwich, E. G., & Roux, C. (2011). Greenhouse gas emissions from the consumption of electric and electronic equipment by Norwegian households. Environmental Science & Technology, 45(19), 8190–8196.Article 
+    CAS 
+    
+                    Google Scholar 
+                Intergovernmental Panel on Climate Change (IPCC). (2006a). Stationary combusted (Chapter 2). In S. H. Eggelston, L. Buendia, K. Miwa, T. Ngara, & K. Tanabe (Eds.), 2006 IPCC guidelines for national greenhouse gas inventories (Vol. 2). Hayama: IGES.
+                    Google Scholar 
+                Intergovernmental Panel on Climate Change (IPCC). (2006b). Mobile combustion (Chapter 3). In S. H. Eggelston, L. Buendia, K. Miwa, T. Ngara, & K. Tanabe (Eds.), 2006 IPCC guidelines for national greenhouse gas inventories (Vol. 2). Hayama: IGES.
+                    Google Scholar 
+                Intergovernmental Panel on Climate Change (IPCC). (2014). Climate change 2014: Mitigation of climate change. Contribution of working group III to fifth assessment report. In O. Edenhofer, R. Pich-Madruga, Y. Sokona, J. Minx, E. Farahani, S. Kadner, et al. (Eds.). NY: Cambridge University Press.Chapter 
+    
+                    Google Scholar 
+                Jaber, J. O., Mohsen, M. S., Probert, S. D., & Alees, M. (2001). Future electricity-demands and greenhouse-gas emissions in Jordan. Applied Energy, 69(1), 1–18.Article 
+    CAS 
+    
+                    Google Scholar 
+                Juaidi, A., Montoya, F. G., Ibrik, I. H., & Manzano-Agugliaro, F. (2016). An overview of renewable energy potential in Palestine. Renewable and Sustainable Energy Reviews, 65, 943–960.Article 
+    
+                    Google Scholar 
+                Khondaker, A. N., Hasan, M. A., Rahman, S. M., Malik, K., Shafiullah, M., & Muhydeen, M. A. (2016). Greenhouse gas emissions from energy sector in the United Arab Emirates—An overview. Renewable and Sustainable Energy Reviews, 59, 1317–1325.Article 
+    
+                    Google Scholar 
+                Kitaneh, R., Alsamamra, H., & Aljunaidi, A. (2012). Modeling of wind energy in some areas of Palestine. Energy Conversion and Management, 62, 64–69.Article 
+    
+                    Google Scholar 
+                Middle East and North Africa Region Sustainable Development Department (MNSSD). (2007). West Bank and Gaza energy sector review. Report no. 39695-GZ. USA: World Bank.
+                    Google Scholar 
+                Ministry of Local government (MoLG) (2009). Local government in Palestine. http://www.molg.pna.ps/Palestine.aspx. Accessed 6 March 2018.Ministry of Planning and Administrative Development (MoPAD). (2011). Palestinian national plan 2011-2013. Energy sector strategy, technical report. Ramallah: MoPAD.
+                    Google Scholar 
+                Mubarak, G. A. (2008). The implementation of renewable energy technologies in historic centres of towns in rural Palestine. Master thesis. University of Nottingham. http://www. hq-sf. org/wp-content/uploads/2015/theses/eng/Ghada-Assad-Mubarak. pdf. Accessed 12 Feb 2018.Nazer, D. W., Siebel, M. A., Van der Zaag, P., Mimi, Z., & Gijzen, H. J. (2008). Water footprint of the Palestinians in the West Bank. Journal of the American Water Resources Association, 44(2), 449–458.Article 
+    
+                    Google Scholar 
+                Palestinian Central Bureau of Statistics (PCBS). (2004). Emission calculation methodological report. Ramallah: PCBS.
+                    Google Scholar 
+                Palestinian Central Bureau of Statistics (PCBS). (2010). Household energy survey: Main findings (July, 2010). Ramallah: PCBS.
+                    Google Scholar 
+                Palestinian Central Bureau of Statistics (PCBS). (2012). Greenhouse gas emissions 2010 (methodological report). Ramallah: PCBS.
+                    Google Scholar 
+                Palestinian Central Bureau of Statistics (PCBS). (2013). Emissions to air, 2011. Ramallah: PCBS.
+                    Google Scholar 
+                Palestinian Central Bureau of Statistics (PCBS). (2015a). Local communities survey, 2015: Main findings. Ramallah: PCBS.
+                    Google Scholar 
+                Palestinian Central Bureau of Statistics (PCBS). (2015b). Renewable energy in Palestine. Ramallah: PCBS.
+                    Google Scholar 
+                Palestinian Central Bureau of Statistics (PCBS). (2016). Emissions to air, 2014. Ramallah: PCBS.
+                    Google Scholar 
+                Palestinian Central Bureau of Statistics (PCBS). (2017). Statistical yearbook of Palestine, 2017. Ramallah: PCBS.
+                    Google Scholar 
+                Palestinian Central Bureau of Statistics (PCBS). (2018a). Energy tables in Palestine in 2016. Ramallah: PCBS.
+                    Google Scholar 
+                Palestinian Central Bureau of Statistics (PCBS). (2018b). Performance of the Palestinian economy, 2017. Ramallah: PCBS.
+                    Google Scholar 
+                Palestinian National Authority (PNA). (2010). Natural strategy for solid waste management in the Palestinian territory 2010–2014. Ramallah: PNA.
+                    Google Scholar 
+                Shah, A. (2005). Global dimming. http://www.globalissues.org/article/529/global-dimming. Accessed 23 Feb 2018.The Portland Trust (2010). The renewable energy sector in the Palestinian Territory. http://www.portlandtrust.org/sites/default/files/peb/economicfeature_july_2010.pdf. Accessed 11 March 2018.Tonooka, Y., Mu, H., Ning, Y., & Kondo, Y. (2003). Energy consumption in residential house and emissions inventory of GHGs, air pollutants in China. Journal of Asian Architecture and Building, 2(1), 93–100.Article 
+    
+                    Google Scholar 
+                United Nations Framework Convention on Climate Change (UNFCC) (2007). Uniting on climate: A guide to the climate change convention and the Kyoto Protocol. http://unfccc.int/files/essential_background/background_publications_htmlpdf/application/pdf/pub_07_uniting_on_climate_en.pdf. Accessed 5 May 2018.United Nations Framework Convention on Climate Change (UNFCC) (2017a). State of Palestine: Nationally determined contributions/ United Nations framework convention on climate change. https://www4.unfccc.int/sites/ndcstaging/PublishedDocuments/State%20of%20Palestine%20First/State%20of%20Palestine_NDC_SPM.pdf. Accessed 13 June 2019.United Nations Framework Convention on Climate Change (UNFCC) (2017b). State of Palestine: Co-benefits of adaptation and mitigation actions included in the nationally determined contributions (NDC) under United Nations framework convention on climate change. https://www4.unfccc.int/sites/ndcstaging/PublishedDocuments/State%20of%20Palestine%20First/NDC_State%20of%20Palestine_Cobenefits.pdf. Accessed 13 June 2019.United Nations Framework Convention on Climate Change (UNFCC) (2017c). State of Palestine: First nationally determined contributions/ United Nations framework convention on climate change. https://www4.unfccc.int/sites/ndcstaging/PublishedDocuments/State%20of%20Palestine%20First/State%20of%20Palestine%20First%20NDC.pdf. Accessed 13 June 2019.United Nations Framework Convention on Climate Change (UNFCC) (2018a). State of Palestine joins convention. https://unfccc.int/news/state-of-palestine-joins-convention. Accessed 5 May 2018.United Nations Framework Convention on Climate Change (UNFCC) (2018b). The Paris Agreement. https://unfccc.int/process-and-meetings/the-paris-agreement/the-paris-agreement. Accessed 5 May 2018.United Nations Framework Convention on Climate Change (UNFCC) (2019). NDC registry/ State of Palestine. https://www4.unfccc.int/sites/NDCStaging/Pages/Party.aspx?party=PSE. Accessed 13 June 2019.United States Energy Information Administration (US EIA). (2017). International energy outlook 2017 (IEQ2017). Report Number DOE/US EIA-0484. Washington DC: US EIA.
+                    Google Scholar 
+                United States Environmental Protection Agency (US EPA) (2017a). Global greenhouse gas emissions data. https://www.epa.gov/GHG emissions/global-greenhouse-gas-emissions-data. Accessed 23 Feb 2018.United States Environmental Protection Agency (US EPA) (2017b). Overview of greenhouse gases. https://www.epa.gov/GHG emissions/overview-greenhouse-gases. Accessed 23 Feb 2018.World Health Organization (WHO). (2013). Energy: Shared interests in sustainable development and energy services. Social determinants of health sectoral briefing series 5. Geneva: WHO.
+                    Google Scholar 
+                World Resources Institute (WRI) (2018a). CAIT climate data explorer: Historical emissions. http://www.wri.org/resources/data-sets/cait-historical-emissions-data-countries-us-states-unfccc. Accessed 25 Feb 2018.World Resources Institute (WRI) (2018b). CAIT climate data explorer: Paris contributions map. http://cait.wri.org/indc/#/ratification. Accessed 5 May 2018.Yannopoulos, S., Lyberatos, G., Theodossiou, N., Li, W., Valipour, M., Tamburrino, A., et al. (2015). Evolution of water lifting devices (pumps) over the centuries worldwide. Water, 7(9), 5031–5060.Article 
+    
+                    Google Scholar 
+                Yaseen, B. (2009). Renewable energy applications in Palestine. Proceedings of the 2
+nd International Conference for the Palestinian Environment, 6 October 2009. Nablus. Palestine: An-Najah National University.
+                    Google Scholar 
+                Yaseen, B. (2017). Unpublished information. Palestinian Energy & Environmental Research Center (PEC) - energy authority (PEA), Ramallah, Palestine.Download referencesAuthor informationAuthors and AffiliationsFaculty of Graduate Studies, Birzeit University, P.O. Box 14, Birzeit, West Bank, PalestineGeorge QureitemInstitute of Environmental and Water Studies, Birzeit University, P.O. Box 14, Birzeit, West Bank, PalestineIssam A. Al-KhatibFaculty of Engineering and Technology, Palestine Technical University – Kadoorie, P.O. Box 7, Yafa Street, Tulkarm, West Bank, PalestineFathi AnayahAuthorsGeorge QureitemView author publicationsYou can also search for this author in
+                        PubMed Google ScholarIssam A. Al-KhatibView author publicationsYou can also search for this author in
+                        PubMed Google ScholarFathi AnayahView author publicationsYou can also search for this author in
+                        PubMed Google ScholarCorresponding authorCorrespondence to
+                Issam A. Al-Khatib.Additional informationPublisher’s noteSpringer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.Rights and permissionsReprints and permissionsAbout this articleCite this articleQureitem, G., Al-Khatib, I.A. & Anayah, F. Inventory of main greenhouse gas emissions from energy sector in Palestine.
+                    Environ Monit Assess 192, 63 (2020). https://doi.org/10.1007/s10661-019-8027-6Download citationReceived: 15 August 2019Accepted: 09 December 2019Published: 23 December 2019DOI: https://doi.org/10.1007/s10661-019-8027-6Share this articleAnyone you share the following link with will be able to read this content:Get shareable linkSorry, a shareable link is not currently available for this article.Copy to clipboard
+                            Provided by the Springer Nature SharedIt content-sharing initiative
+                        KeywordsClimate changeGreenhouse gas emissionsEnergy sectorAir pollutionPalestine
+
+
+
+
+
+
+
+Use our pre-submission checklist
+
+
+Avoid common mistakes on your manuscript.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Advertisement
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Search
+
+
+
+Search by keyword or author
+
+
+
+
+
+
+Search
+
+
+
+
+
+
+
+Navigation
+
+
+
+                        Find a journal
+                    
+
+
+
+                        Publish with us
+                    
+
+
+
+                        Track your research
+                    
+
+
+
+
+
+
+
+
+Discover content
+
+Journals A-Z
+Books A-Z
+
+
+
+Publish with us
+
+Publish your research
+Open access publishing
+
+
+
+Products and services
+
+Our products
+Librarians
+Societies
+Partners and advertisers
+
+
+
+Our imprints
+
+Springer
+Nature Portfolio
+BMC
+Palgrave Macmillan
+Apress
+
+
+
+
+
+
+
+
+Your privacy choices/Manage cookies
+
+
+Your US state privacy rights
+
+
+Accessibility statement
+
+
+Terms and conditions
+
+
+Privacy policy
+
+
+Help and support
+
+
+
+
+
+117.240.195.179
+
+INDEST AICTE Consortium C/o Indian Institute of Technology (3000188743)  - National Institute of Technology Jalandhar (3000189154)  - Dr. B. R. Ambedkar National Institute of Technology (3901354050)  - Information and Library Network (INFLIBNET) Centre (3994475188)  - INDEST AICTE Consortium Indian Institute of Technology (3000185589) 
+
+
+
+
+© 2024 Springer Nature
+
+
+
+
+
+

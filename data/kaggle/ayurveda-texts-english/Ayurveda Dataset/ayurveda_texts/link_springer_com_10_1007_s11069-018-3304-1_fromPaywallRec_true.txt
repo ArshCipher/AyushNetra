@@ -1,0 +1,942 @@
+
+
+
+
+
+
+
+
+
+
+A driving–driven perspective on the key carbon emission sectors in China | Natural Hazards
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Skip to main content
+
+
+
+Advertisement
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Log in
+
+
+
+
+
+
+
+Menu
+
+
+
+
+                            Find a journal
+                        
+
+                            Publish with us
+                        
+
+                            Track your research
+                        
+
+
+
+
+
+
+Search
+
+
+
+
+
+
+Cart
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Home
+
+
+
+
+
+Natural Hazards
+
+
+
+
+
+Article
+
+
+
+A driving–driven perspective on the key carbon emission sectors in China
+
+Original Paper
+
+                            Published: 12 May 2018
+
+
+
+
+Volume 93, pages 349–371, (2018)
+                        
+
+Cite this article
+
+
+
+
+
+
+Download PDF
+
+
+
+
+
+
+                                Access provided by Dr. B. R. Ambedkar National Institute of Technology
+
+
+
+
+
+
+
+
+Natural Hazards
+
+
+                                Aims and scope
+                                
+
+
+                                Submit manuscript
+                                
+
+
+
+
+
+
+
+
+
+
+                                A driving–driven perspective on the key carbon emission sectors in China
+                            
+
+
+
+
+Download PDF
+
+
+
+
+
+
+
+
+
+Liyin Shen1, Yingli Lou 
+            ORCID: orcid.org/0000-0002-4987-82071, Yali Huang1 & …Jindao Chen2 Show authors
+
+
+
+
+
+697 Accesses
+
+
+
+
+10 Citations
+
+
+
+
+12 Altmetric
+
+
+
+
+1 Mention
+
+
+Explore all metrics 
+
+
+
+
+
+
+
+
+
+
+AbstractRecognition of key emission sectors is crucial for carbon reduction. This study identifies key emission sectors and analyzes driving and driven effects of these sectors in the context of China. The Input–Output approach is used to identify key emission sectors. The data used for analysis are collected from Input–Output Table and Energy Statistical Yearbook issued by the National Bureau of Statistics of China for the period of 1990–2012. Three types of key emission sectors are classified in this study, namely overall key sectors, driving-dominant sectors, and driven-dominant sectors. The major overall key emission sectors include Coal Mining and Dressing; Petroleum Processing and Coking; Chemical Products; Metals Smelting and Pressing; Production and Supply of Electric Power, Gas and Water; and Transportation, Storage, Postal and Telecommunications Services. There is one driving-dominant sector, which is Nonmetal Mineral Products. The major driven-dominant sectors include Petroleum and Natural Gas Extraction; Wholesale, Retail Trade, Lodging and Catering Services; and Others (such as finance, property, research and development, entertainment, health, education, and public facilities). Suggestions from policy implications for emission reduction are proposed. The research findings provide important references for the Chinese government to adopt appropriate emission reduction measures, particularly in addressing these key emission sectors.
+
+
+
+
+
+Similar content being viewed by others
+
+
+
+
+
+
+Sectoral roles in greenhouse gas emissions and policy implications for energy utilization and carbon emissions trading: a case study of Beijing, China
+                                        
+
+
+Article
+Open access
+08 August 2016
+
+
+
+
+
+
+
+
+
+Energy efficiency, carbon dioxide emission efficiency, and related abatement costs in regional China: a synthesis of input–output analysis and DEA
+                                        
+
+
+Article
+12 June 2018
+
+
+
+
+
+
+
+
+
+Multi-sector reduction potential of embodied carbon emissions in China: a case study of Liaoning province
+                                        
+
+
+Article
+08 August 2019
+
+
+
+
+
+
+
+
+
+
+Use our pre-submission checklist
+
+
+Avoid common mistakes on your manuscript.
+
+
+
+
+
+
+
+
+1 IntroductionAs the largest carbon emitter in the world, China has given increasing attention to reducing carbon emissions and promulgated an ambitious carbon mitigation plan in 2015. According to this plan, the carbon emission per unit of gross domestic product (GDP) in China will be reduced by 60–65% during 2005–2030 (Commission 2016). The achievement of this reduction goal will rely on effective emission mitigations in various emission sectors (Cai et al. 2008). However, as different sectors have different production processes and different influences on the emission generation, emission reduction can only be achieved if reduction measures are effectively applied to those key sectors (Du et al. 2014; Pack 2010; Shen et al. 2016a; Singh et al. 2015; Zhang and Wang 2015). It is therefore important to determine which are the key sectors and what measures are applicable to them in order to effectively achieve emission reductions (Akimoto et al. 2010; Halsnæs and Garg 2011).The traditional perspective on key carbon emission sectors is that the sector that releases more carbon emission will be the key sector (Gao et al. 2014; Liu et al. 2015b; Roh et al. 2016; Shan et al. 2016; Zhang and Hao 2015; Zhao et al. 2016a), such as transportation, smelting of iron and steel, electric power generation. This method is useful for us to realize the distribution of carbon emissions in different sectors and take further reduction measures. However, this method ignores the complicated relations between different emission sectors. The carbon emissions from a specific sector may be large, but it may be the results driven by other sectors as the products of this sector are heavily demanded by other sectors (Luzon and Elsayegh 2016; Shen et al. 2017; Shuai et al. 2017a, b; Tan et al. 2017; Tarancón et al. 2011). For example, Lin and Long (2016) presented that chemical industry is the second largest industrial source of carbon emissions in China, but products made in chemical industry sector are consumed by many other sectors, such as paper printing sector, textile sector, furniture manufacturing sector. On the other hand, the emissions from a sector may be small, but this sector can drive other sectors to release carbon emissions as this sector consumes products made by other sectors (Liu et al. 2015a; Su and Thomson 2016; Zhao et al. 2016b). So, both driving and driven effects should be taken into consideration when evaluating carbon emissions for a specific sector.If the focus is only given to the individual emission sector, the effectiveness of carbon reduction measures will be limited as less efforts are paid to other sectors which drive the concerned sector to release emissions. Hence, the overall carbon reduction potential is restricted, whereas understanding each sector from driving-driven perspective can enable us to recognize both the effects that an emission sector drives other sectors and the effects driven by other sectors. This will enable the carbon reduction potential to be achieved to the largest extent. Xie et al. (2016) also pointed out that it is more efficient to implement emission reduction policies from a perspective of the whole industrial chain rather than certain individual sector.Previous researchers have studied carbon emissions mainly from driving perspective. Huang and Bohne (2012) analyzed the driving effects of emission sectors by using Input–Output analysis, and the results show that indirect emission sectors dominate the total emission. Daniels et al. (2016) examined the emission driving effects of the electricity sector by calculating embodied carbon dioxide, and the results show that the driving effects of this sector increased during a specific period of time. Brandt (2015) analyzed the emission driving effects of oil and gas extraction sector by calculating embodied carbon emission and found that the driving effects are sensitive to the application of material and infrastructure in this sector. Zhang et al. (2014a) estimated the driving effects of 30 industrial emission sectors in Beijing during the period from 1987 to 2007, demonstrating that the share of indirect energy consumption in total energy consumption increased from 48 to 76%. Zhang et al. (2015b) further estimated the driving effects of 135 industrial emission sectors in China by estimating their indirect carbon emissions, and the results show that China’s indirect carbon emissions are dominated by coal-based electricity and power sector. The above discussions demonstrate that previous researches have appreciated the driving effects of various emission sectors by examining their indirect emissions. Nevertheless, the driven effects on emission generation by industrial sectors are neglected.In considering both driving and driven effects of industrial sectors, Alcántara and Padilla (2003) identified the key sectors in energy consumption in Spain by using the data of 1995. Othman and Jafari (2016) identified the key sectors that produce CO2 emissions in Malaysia using the data of 2005. However, the data used in these studies are only for 1 year, which cannot demonstrate the impacts of energy consumption changes on the identification of key sectors. In fact, key emission sectors will change in different time periods. The key sectors identified by using one-year data can be improper to guide practice. Therefore, the focus should be given to understand both the changes of key emission sectors and the key sectors themselves. This paper aims to identify the key emission sectors and examine the changes of the key sectors during the period from 1990 to 2012 in the context of China.The remainder of this paper is organized as follows: Section 2 introduces the method and data used in this research. Section 3 presents the procedures for identifying the key emission sectors for a specific year followed by Sect. 4, which examines the key sectors during the surveyed period. Section 5 displays the discussion on the changes of the key sectors. Section 6 draws a conclusion of this study.2 Research method and data sourcesInput–Output method is used in this study to analyze both the driving and driven effects of a specific industrial sector on carbon emissions. The driving effects are expressed by the percentage change in total carbon emission in response to 1% increase in the value added generated by a specific sector. And the driven effects are denoted by the percentage change in the carbon emission released by a specific sector in response to 1% increase in the total value added by all sectors. The methods for calculating these two kinds of effects are explained in the following.Firstly, the connection between various sectors and the parameters should be defined. Every industrial sector needs the input of products from other sectors, which called intermediate input. On the other hand, each sector also needs primary input, such as the depreciation of fixed assets, compensation for employees, net production taxes. The total primary input is called value added. Supposing there are n sectors, aij refers to the input of sector i in a unit production of the sector j, vj refers to the valued added in a unit production of the sector j. Thus, the framework of the Input–Output coefficients is listed in Table 1.Table 1 Framework of the Input–Output coefficientsFull size table
+Every industrial sector j will release direct carbon emissions denoted by Cj, and C is the total direct carbon emissions in all sectors. gj is the proportion of sector j to the total carbon emissions, as shown in Eq. (1).$$ g_{j} = \frac{{C_{j} }}{C} $$
+                    (1)
+                
+Thus, let A be the \( n \times n \) direct consumption coefficient matrix, v be the \( n \times 1 \) value-added matrix, g be the \( n \times 1 \) carbon emission matrix, I be the \( n \times n \) unit matrix. A, v, g, I are displayed detailedly in Eqs. (2)–(5).$$ A = \begin{array}{*{20}c} {a_{11} } & {a_{12} } & \cdots & {a_{1n} } \\ {a_{21} } & {a_{22} } & \cdots & {a_{2n} } \\ \vdots & \vdots & \cdots & \vdots \\ {a_{n1} } & {a_{n2} } & \cdots & {a_{nn} } \\ \end{array} $$
+                    (2)
+                
+$$ v = (\begin{array}{*{20}c} {v_{1} } & {v_{2} } & \cdots & {v_{n} } \\ \end{array} )^{T} $$
+                    (3)
+                
+$$ g = (\begin{array}{*{20}c} {g_{1} } & {g_{2} } & \cdots & {g_{n} } \\ \end{array} )^{T} $$
+                    (4)
+                
+$$ I = \begin{array}{*{20}c} 1 & 0 & 0 & 0 \\ 0 & 1 & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 1 \\ \end{array} $$
+                    (5)
+                
+The emission-elasticities matrix can be obtained by using Eq. (6), which is introduced by Othman and Jafari (2016) based on the work by Alcántara and Padilla (2003).$$ E = \hat{g}\left( {I - A^{T} } \right)^{ - 1} \hat{v} $$
+                    (6)
+                where E is a n × n matrix of emission elasticities, \( \hat{g} \) is the diagonal matrix of g. \( \hat{v} \) is the diagonal matrix of v. AT is the transposed matrix of A.$$ \hat{g} = \begin{array}{*{20}c} {g_{1} } & 0 & \cdots & 0 \\ 0 & {g_{2} } & \cdots & 0 \\ \vdots & \vdots & \cdots & \vdots \\ 0 & 0 & \cdots & {g_{n} } \\ \end{array} $$
+                    (7)
+                
+$$ \hat{v} = \begin{array}{*{20}c} {v_{1} } & 0 & \cdots & 0 \\ 0 & {v_{2} } & \cdots & 0 \\ \vdots & \vdots & \cdots & \vdots \\ 0 & 0 & \cdots & {v_{n} } \\ \end{array} $$
+                    (8)
+                
+$$ A^{T} = \begin{array}{*{20}c} {a_{11} } & {a_{21} } & \cdots & {a_{n1} } \\ {a_{12} } & {a_{22} } & \cdots & {a_{n2} } \\ \vdots & \vdots & \cdots & \vdots \\ {a_{1n} } & {a_{2n} } & \cdots & {a_{nn} } \\ \end{array} $$
+                    (9)
+                
+By applying models (7), (8), and (9) to (6), matrix E can be obtained in details, as shown in Eq. (10).$$ E = \begin{array}{*{20}c} {e_{11} } & {e_{12} } & \cdots & {e_{1n} } \\ {e_{21} } & {e_{22} } & \cdots & {e_{2n} } \\ \vdots & \vdots & \cdots & \vdots \\ {e_{n1} } & {e_{n2} } & \cdots & {e_{nn} } \\ \end{array} $$
+                    (10)
+                
+By using the data in the matrix E, further analysis can be calculated. The sum of individual elements in a particular row (representing a specific sector j) is the percentage change in total carbon emission in response to 1% increase in the value added by sector j. This sum value, denoted as ETj, reflects the driving effects of sector j on the total carbon emission. This can be described mathematically as follows:$$ E_{Tj} = \sum\limits_{i = 1}^{n} {e_{ji} } \quad j = 1,2,3 \ldots n $$
+                    (11)
+                
+In line with this, the average driving effects from all sectors can be calculated as follows:$$ E_{T} = \frac{1}{n}\sum\limits_{j = 1}^{n} {E_{Tj} } $$
+                    (12)
+                
+Similarly, the sum of individual elements in a particular column in the matrix E is the percentage change in carbon emission of sector j in response to 1% increase in the total value added by all sectors. This sum value, denoted as EDj, reflects the driven effects of the total value contributed by all sectors to sector j. This can be described mathematically as follows:$$ E_{Dj} = \sum\limits_{i = 1}^{n} {e_{ij} } \quad j = 1,2,3 \ldots n $$
+                    (13)
+                
+In line with this, the average driven effects to all emission sectors can be calculated as follows:$$ E_{D} = \frac{1}{n}\sum\limits_{j = 1}^{n} {E_{Dj} } $$
+                    (14)
+                
+ET and ED can be used as filters to identify key emission sectors. The criteria for filtering the key emission sectors are defined in Table 2.Table 2 Criteria for filtering key emission sectorsFull size table
+It can be seen from (11), (12), (13) and (14) that, for obtaining the values of ETj, EDj, ET, and ED, the matrix E in (10) needs to be established. The calculation of E can be conducted by referring to formula (6). In this case, there are three kinds of data that we should collect, namely A in referring to (2), v in (3), and g in (4).A and v are aggregated from Input–Output Table issued by the National Bureau of Statistics of China. g is calculated according to (1) by using the data from Energy Statistical Yearbook issued by the National Bureau of Statistics of China. The value of Cj in (1) is calculated by using the following formula (15), issued by the Intergovernmental Panel on Climate Change Guidelines for National Greenhouse Gas Inventories (IPCC 2006).
+$$ C_{j} = \frac{44}{12} \times \sum\limits_{k = 1}^{m} {E_{j}^{k} \times } LCV^{k} \times CF^{k} \times O^{k} $$
+                    (15)
+                where 44/12 means the molecular weight ratio of carbon dioxide to carbon, \( Ek_{j}^{{}} \) represents the consumption of the type k energy in sector j. Assuming that there are m types of energy. LCVk represents the lower calorific value of the energy k, CFk represents the carbon emission coefficients of the energy k, and Ok is the oxidation rate of the energy k.Because the Input–Output Table is not issued annually, the Input–Output Table available covers the years of 1990, 1992, 1995, 1997, 2002, 2005, 2007, 2012, which are used for analysis in this study.3 Key emission sectors for a specific yearIn order to analyze the key emission sectors during the surveyed period, this section is to present the procedures of identifying the key emission sectors for a specific year 2012.3.1 Aggregation of emission sectorsThe classification on emission sectors is different not only between Input–Output Table and Energy Statistical Yearbook, but also between different years. It is therefore necessary to aggregate emission sectors for enabling further analysis. By referring to Input–Output Table and Energy Statistical Yearbook in the years of 1990, 1992, 1995, 1997, 2002, 2005, 2007, 2012, all types of emission sectors are aggregated into 26 sectors according to the principle of industry combination (Geng et al. 2013; Liang and Zhang 2011), as shown in Table 3.Table 3 Aggregated emission sectorsFull size table
+3.2 Establishment of direct consumption coefficient matrix (A) and value-added matrix (v)According to model (2) described in methodology section, the direct consumption coefficient matrix A for 26 emission sectors needs to be established, as shown in formula (16).$$ A_{26 \times 26} = \begin{array}{*{20}l} {a_{11} } \hfill & {a_{12} } \hfill & {a_{13} } \hfill & {a_{14} } \hfill & {a_{15} } \hfill & \cdots \hfill & {a_{1,22} } \hfill & {a_{1,23} } \hfill & {a_{1,24} } \hfill & {a_{1,25} } \hfill & {a_{1,26} } \hfill \\ {a_{21} } \hfill & {a_{22} } \hfill & {a_{23} } \hfill & {a_{24} } \hfill & {a_{25} } \hfill & \cdots \hfill & {a_{2,22} } \hfill & {a_{2,23} } \hfill & {a_{2,24} } \hfill & {a_{2,25} } \hfill & {a_{2,26} } \hfill \\ {a_{31} } \hfill & {a_{32} } \hfill & {a_{33} } \hfill & {a_{34} } \hfill & {a_{35} } \hfill & \cdots \hfill & {a_{3,22} } \hfill & {a_{3,23} } \hfill & {a_{3,24} } \hfill & {a_{3,25} } \hfill & {a_{3,26} } \hfill \\ {a_{41} } \hfill & {a_{42} } \hfill & {a_{43} } \hfill & {a_{44} } \hfill & {a_{45} } \hfill & \cdots \hfill & {a_{4,22} } \hfill & {a_{4,23} } \hfill & {a_{4,24} } \hfill & {a_{4,25} } \hfill & {a_{4,26} } \hfill \\ {a_{51} } \hfill & {a_{52} } \hfill & {a_{53} } \hfill & {a_{54} } \hfill & {a_{55} } \hfill & \cdots \hfill & {a_{5,22} } \hfill & {a_{5,23} } \hfill & {a_{5,24} } \hfill & {a_{5,25} } \hfill & {a_{5,26} } \hfill \\ \vdots \hfill & \vdots \hfill & \vdots \hfill & \vdots \hfill & \vdots \hfill & \cdots \hfill & \vdots \hfill & \vdots \hfill & \vdots \hfill & \vdots \hfill & \vdots \hfill \\ {a_{22,1} } \hfill & {a_{22,2} } \hfill & {a_{22,3} } \hfill & {a_{22,4} } \hfill & {a_{22,5} } \hfill & \cdots \hfill & {a_{22,22} } \hfill & {a_{22,23} } \hfill & {a_{22,24} } \hfill & {a_{22,25} } \hfill & {a_{22,26} } \hfill \\ {a_{23,1} } \hfill & {a_{23,2} } \hfill & {a_{23,3} } \hfill & {a_{23,4} } \hfill & {a_{23,5} } \hfill & \cdots \hfill & {a_{23,22} } \hfill & {a_{23,23} } \hfill & {a_{23,24} } \hfill & {a_{23,25} } \hfill & {a_{23,26} } \hfill \\ {a_{24,1} } \hfill & {a_{24,2} } \hfill & {a_{24,3} } \hfill & {a_{24,4} } \hfill & {a_{24,5} } \hfill & \cdots \hfill & {a_{24,22} } \hfill & {a_{24,23} } \hfill & {a_{24,24} } \hfill & {a_{24,25} } \hfill & {a_{24,26} } \hfill \\ {a_{25,1} } \hfill & {a_{25,2} } \hfill & {a_{25,3} } \hfill & {a_{25,4} } \hfill & {a_{25,5} } \hfill & \cdots \hfill & {a_{25,22} } \hfill & {a_{25,23} } \hfill & {a_{25,24} } \hfill & {a_{25,25} } \hfill & {a_{25,26} } \hfill \\ {a_{26,1} } \hfill & {a_{26,2} } \hfill & {a_{26,3} } \hfill & {a_{26,4} } \hfill & {a_{26,5} } \hfill & \cdots \hfill & {a_{26,22} } \hfill & {a_{26,23} } \hfill & {a_{26,24} } \hfill & {a_{26,25} } \hfill & {a_{26,26} } \hfill \\ \end{array} $$
+                    (16)
+                
+Because the 26 sectors are from the aggregation of all types of sectors, a specific aggregated sector may represent several sectors in the initial Input–Output Table addressed in methodology section. For example, the aggregated sector 22 (Production and Supply of Electric Power, Gas and Water) in Table 3 covers three sectors in the initial Input–Output Table in 2012, including Production and Supply of Electricity and Heat (sector 22-1), Production and Supply of Gas (sector 22-2), and Production and Supply of Water (sector 22-3). In order to get the coefficients in the matrix A26×26, the direct consumption coefficients need to be adopted from initial Input–Output Table. For example, the coefficient a22,2 in A26×26, representing the input of sector 22 in order to produce a unit of sector 2 (Coal Mining and Dressing), should be the sum of the input of sector 22-1, sector 22-2, and sector 22-3 for a unit production of sector 2. By referring to the data in Fig. 1 which denotes part of the initial Input–Output Table in 2012, the input of sector 22 for producing a unit of sector 2 should be:Fig. 1Initial Input–Output Table in 2012Full size image
+$$ a_{22,2} = 0.004 + 0.000 + 0.000 = 0.004 $$
+                    (17)
+                
+On the other hand, the coefficient a2,22, indicating the input of sector 2 in order to produce a unit of sector 22, should be the weighted value between the input of sector 2 for a unit production of sector 22-1, the input of sector 2 for a unit production of sector 22-2, and the input of sector 2 for a unit production of sector 22-3. And the weighting values for sector 22-1, sector 22-2, and sector 22-3 are given, respectively, according to their individual proportion to the total input of the three sectors. According to the initial Input–Output Table, the input value of sector 22-1, sector 22-2, and sector 22-3, respectively, is RMB 4869.336 billion, RMB 312.285 billion, and RMB 170.109 billion. Therefore, weighting values for sector 22-1, sector 22-2, and sector 22-3 can be obtained as 0.910, 0.058, and 0.032. As a result, with referring to Fig. 1, the coefficient a2,22 can be calculated as:$$ a_{2,22} = 0.182 \times 0.910 + 0.066 \times 0.058 + 0.001 \times 0.032 = 0.169 $$
+                    (18)
+                
+The above analysis procedures can be applied to calculating all other coefficients in matrix A26×26. As a result, the matrix A26×26 in 2012 is obtained in Appendix I of electronic supplementary material.Furthermore, in order to obtain the value-added matrix v in formula (3), similar aggregation principle as used for producing matrix A26×26 is adopted. As a result, the matrix \( v_{1 \times 26} = (v_{1} ,v_{2} ,v_{3} ,v_{4} , \ldots v_{26} )^{T} \) is obtained, as shown in Appendix II of electronic supplementary material.3.3 Establishment of direct carbon emission matrix (g)According to model (4) described in methodology section, the value of gi needs to be calculated according to model (1). In applying model (1), Cj needs to be obtained by using formula (15). In (15), the consumption on various types of energy in different sectors \( (E_{j}^{k} ) \) is collected, as shown in Table 4. The values for the parameters of LCV, CF, and O for different types of energy are listed in Table 5.Table 4 The consumption on various energies in different sectors (\( E_{j}^{k} \)).Full size table
+Table 5 Lower calorific value (LCV), carbon emission factors (CFs) and oxidation rate (O) of different energy types.Full size table
+By using the data in Tables 4 and 5, the Cj is calculated according to formula (15), as shown in Appendix III of electronic supplementary material. And gj is further calculated according to formula (1), and as a result, the matrix \( g_{1 \times 26} = (g_{1} ,g_{2} ,g_{3} ,g_{4} , \ldots g_{26} )^{T} \) in formula (4) is obtained, as shown in Appendix IV of electronic supplementary material.3.4 Driving and driven effects of each emission sectorsTo obtain the values of driving effects (\( E_{Tj} \)) and driven effects (\( E_{Dj} \)) of each aggregated emission sector, the emission-elasticities matrix \( E_{26 \times 26} \) in model (10) needs to be established. By referring formula (6) and data in Appendix I, Appendix II, and Appendix IV of electronic supplementary material, the matrix \( E_{26 \times 26} \) in 2012 is obtained, as shown in Appendix V of electronic supplementary material.By referring to formula (11), (13) and data in Appendix V of electronic supplementary material, the driving effects of each sector (ETj) and driven effects of each sector (EDj) are calculated, as shown in Appendix VI of electronic supplementary material, which can be further presented graphically, as shown in Fig. 2.Fig. 2Driving and driven effects of various sectors for the year 2012Full size image
+As addressed in methodology section, the key emission sectors will be identified by applying two parameters, namely driving effects filter (\( E_{T} \)) and driven effects filter (\( E_{D} \)). According to (12), (14) and using the data in Appendix VI of electronic supplementary material, \( E_{T} \) and \( E_{D} \) can be obtained as:$$ \begin{aligned} E_{T} = \frac{1}{26}\mathop \sum \limits_{j = 1}^{26} E_{Tj} = 0.042 \hfill \\ E_{D} = \frac{1}{26}\mathop \sum \limits_{j = 1}^{26} E_{Dj} = 0.042 \hfill \\ \end{aligned} $$
+Using \( E_{T} \) (0.042) and \( E_{D} \) (0.042) as filters and referring to the criteria established in Table 2, each emission sector can be described as one of four types of classification status:
+
+(a)
+Overall key sector (\( E_{Dj} > E_{D} \), \( E_{Tj} > E_{T} \)):
+
+sector 2 (Coal Mining and Dressing)
+
+
+sector 11 (Petroleum Processing and Coking)
+
+
+sector 12 (Chemical Products)
+
+
+sector 14 (Metals Smelting and Pressing)
+
+
+sector 22 (Production and Supply of Electric Power, Gas and Water)
+
+
+sector 25 (Transportation, Storage, Postal and Telecommunications Services)
+
+
+
+
+(b)
+Driving-dominant sector (\( E_{Dj} < E_{D} \), \( E_{Tj} > E_{T} \)):
+
+sector 13 (Nonmetal Mineral Products)
+
+
+
+
+(c)
+Driven-dominant sector (\( E_{Dj} > E_{D} \), \( E_{Tj} < E_{T} \)):
+
+sector 3 (Petroleum and Natural G Extraction)
+
+
+sector 24 (Wholesale, Retail Trade, Lodging and Catering Services)
+
+
+sector 26 (Others)
+
+
+
+
+(d)
+Non-key sector (\( E_{Dj} < E_{D} \), \( E_{Tj} < E_{T} \)):
+
+sector 1 (Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy)
+
+
+sector 4 (Metals Mining and Dressing)
+
+
+sector 5 (Nonmetal and Other Minerals Mining and Dressing)
+
+
+sector 6 (Food and Tobacco)
+
+
+sector 7 (Textile Industry)
+
+
+sector 8 (Garments, Leather, Furs, and Related Products)
+
+
+sector 9 (Timber Processing and Furniture Manufacturing)
+
+
+sector 10 (Printing, and Cultural, Educational and Sports Articles)
+
+
+sector 15 (Metal Products)
+
+
+sector 16 (Equipment for General and Special Purposes)
+
+
+sector 17 (Transportation Equipment)
+
+
+sector 18 (Electric Equipment and Machinery)
+
+
+sector 19 (Electronic and Telecommunications Equipment)
+
+
+sector 20 (Instruments, Meters, Cultural and Office Machinery)
+
+
+sector 21 (Craft and Other Manufacturing Industry)
+
+
+sector 23 (Construction)
+
+
+
+
+4 The key emission sectors during the surveyed period (1990–2012)By applying the procedures for identifying key emission sectors for a particular year presented in Sect. 3, the driving effects (ETj) and driven effects (EDj) for each emission sector during the surveyed period can be obtained, as shown in Table 6. The average annual increase rate of ETj can be obtained, denoted as \( \alpha \), as shown in Table 6. Similarly, the average annual increase rate of EDj can also be obtained, denoted as \( \beta \), as shown in Table 6.Table 6 Driving and driven effects of emission sectors in 1990–2012Full size table
+According to the criteria for filtering key emission sectors described in Table 2, a specific sector can be classified between overall key emission sector, driving-dominant sector, driven-dominant sector, and non-key sector. Accordingly, all the emission sectors can be classified into different categories, as shown in Table 7. And the change of the classification status of each emission sector can be established as given in Table 8.Table 7 Classification of emission sectors in 1990–2012Full size table
+Table 8 Change of classification status of emission sectorsFull size table
+As shown in Table 8, sector 12 (Chemical Products), sector 14 (Metals Smelting and Pressing), sector 22 (Production and Supply of Electric Power, Gas and Water), and sector 25 (Transportation, Storage, Postal and Telecommunications Services) have always been overall key sectors. Sector 26 (Others) has always been driven-dominant sector. The status of sector 1 (Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy), sector 2 (Coal Mining and Dressing), sector 3 (Petroleum and Natural Gas Extraction), sector 11 (Petroleum Processing and Coking), sector 13 (Nonmetal Mineral Products), and sector 24 (Wholesale, Retail Trade, Lodging and Catering Services) are changeable.5 Discussions and policy implicationsAccording to Table 8, it can be found that the major driving-dominant sector is sector 13 (Nonmetal Mineral Products), and the major driven-dominant sectors are sector 3 (Petroleum and Natural Gas Extraction), sector 24 (Wholesale, Retail Trade, Lodging and Catering Services), and sector 26 (Others). Some sectors have both driving and driven effects on the generation of emission, such as sector 2 (Coal Mining and Dressing), sector 11 (Petroleum Processing and Coking), sector 12 (Chemical Products), sector 14 (Metals Smelting and Pressing), sector 22 (Production and Supply of Electric Power, Gas and Water), and sector 25 (Transportation, Storage, Postal and Telecommunications Services). The majority of these identified key emission sectors have been recognized as key emission sectors from a traditional perspective, for example, the emission sectors 2, 11, 12, 13, 14, 22, 25, and 26. However, sectors 3 and 24 are included as key emission sectors in this study from driving-driven perspective, while they are not considered as key sectors from a traditional perspective. In other words, these emission sectors might have not been addressed in traditional emission reduction practice.According to the analysis results in Sect. 4, the classification status of some emission sectors is changeable during the surveyed period (1990–2012). For example, as shown in Table 8, sector 1 was an overall key sector in year 1990, but changed to a driven-dominant sector in the year of 1992, and to a non-key sector in the year of 2012. The change of classification status for individual emission sector reflects the variation of its driving and driven effects. This section will discuss the reasons for the variation from the perspectives of driving and driven effects. For further discussion, sector 11 (Petroleum Processing and Coking) is selected as a typical sector to analyze the increase in driving effects, and sector 2 (Coal Mining and Dressing) is selected as a representative to analyze the increase in driven effects.5.1 Increase in driving effectsAccording to the value \( \alpha \) in Table 6, which represents the average annual increase rate of driving effects, sector 11 (Petroleum Processing and Coking) assumes the highest value. This indicates that sector 11 has been driving other sectors to generate emissions with the highest speed among all sectors. In other words, the supply from other sectors to sector 11 has been driven by the growth of sector 11. According to Input–Output Table released by National Bureau of Statistics of China, the supply from all sectors to sector 11 during the surveyed period is shown in Table 9.Table 9 The supply from all sectors to sector 11Full size table
+It can be seen from Table 9 that the supply from sector 3 (Petroleum and Natural Gas Extraction) to sector 11 (Petroleum Processing and Coking) is the largest part and has been increasing rapidly. This means that sector 11 exerts the largest and increasing driving effects on sector 3. There are two possible reasons why sector 11 has the increase in driving effects on sector 3, either because the supply of sector 3 for a unit production of sector 11 has increased, or because the production value of sector 11 has increased. According to the Input–Output Table, the input coefficient of sector 3 for a unit production of sector 11 increased from 0.226 to 0.561 during the surveyed period, as shown in Fig. 3. On the other hand, the production value of sector 11 increased from RMB 92.947 billion to RMB 4001.317 billion during the surveyed period, as shown in Fig. 4. These two reasons lead to the increase in the sector 11’s consumption on sector 3. Therefore, the driving effects of sector 11 increased during the surveyed period.
+Fig. 3The input coefficient of sector 3 for a unit production of sector 11Full size image
+Fig. 4The production value of sector 11. Unit billion RMBFull size image
+Sector 11 drives sector 3 to release carbon emission through consuming petroleum. Over past decades, China’s petroleum industry has grown substantially due to the rapid growth in the national economy (Song et al. 2015), which lead to scale expansion of sector 11 (Petroleum Processing and Coking). Xu et al. (2011) predicted that the petroleum industry will continue playing an important role in China’s economy. Therefore, the increase in driving effects of sector 11 will not change without taking mitigation measures.The above discussions show that the driving effect of sector 11 is a major contributor to the emission increase in China. Therefore, it is a major challenge to reduce this driving effect in order to achieve the Chinese emission reduction goal. Responding to this challenge, three kinds of policy measures are suggested. Firstly, usage of clean energy for processing petroleum should be widely promoted to reduce the direct carbon emission released by petroleum processing and coking (Yan et al. 2017). Secondly, it is suggested to restrain the scale expansion of petroleum processing and coking through reducing the consumption of petroleum products (e.g., gasoline, diesel, asphalt). For example, the reduction in the consumption on gasoline can be achieved by using more clean-energy automobiles. The reduction in consumption on asphalt can be achieved by reducing the laying of asphalt pavements and roads. Thirdly, it is suggested to reduce the input coefficient for processing and coking petroleum by improving the production efficiency, for example, replacing outdated petroleum processing equipment with advanced technology and facilities.5.2 Increase in driven effectsAccording to the value \( \beta \) in Table 6, which presents the average annual increase rate of driven effects, sector 2 (Coal Mining and Dressing) assumes the highest value. This indicates that this sector has been driven by all sectors to generate emissions. In other words, the demand for sector 2 has been driven by the growth of all sectors. According to Input–Output Table released by National Bureau of Statistics of China, the demand for sector 2 from all sectors during the surveyed is presented in Table 10.Table 10 The demands for sector 2 from all sectorsFull size table
+It can be seen from Table 10 that sector 2 itself, sector 11 (Petroleum Processing and Coking), sector 12 (Chemical Products), sector 13 (Nonmetal Mineral Products), sector 14 (Metals Smelting and Pressing), and sector 22 (Production and Supply of Electric Power, Gas and Water) are the major demanding sectors of sector 2. There are two possible reasons for the increase in driven effects of sector 2, either because the input coefficients of sector 2 for a unit production of these major demanding sectors have increased, or because the production values of these major demanding sectors have increased. According to the Input–Output Table, the input coefficients of sector 2 for a unit production of major demanding sectors do not change significantly, as shown in Fig. 5. This means that input coefficients are not the reason for the increase in the demand for sector 2. However, the production values of these major demanding sectors have increased dramatically, as shown in Fig. 6, which caused the increase in demand for sector 2. Therefore, the driven effects of the total value contributed by all sectors to sector 2 increased during the surveyed period.Fig. 5The input coefficients of sector 2 for a unit production of sectors 2, 11, 12, 13, 14, and 22Full size image
+Fig. 6The production values of sectors 2, 11, 12, 13, 14, and 22. Unit billion RMBFull size image
+Sector 2 has been driven by these six major demanding sectors to release carbon emissions through the consumption of coal. Coal is the principal primary energy source in China (Gao et al. 2014; Wei et al. 2015; Zhang and Da 2013), and it is highly relied upon by all industrial sectors. Many researchers argued that coal will continue to be a key component of the primary energy mix in China for the next few decades (Bhattacharya et al. 2015; Chong et al. 2015; Jiao et al. 2013; Li et al. 2015). Thus, economic growth will lead to increasing consumption on coal in China (Bloch et al. 2012; Halkos and Tzeremes 2011; Zhang et al. 2014b), which will induce the increase in driven effects of sector 2 (Coal Mining and Dressing).The above discussions show that the driven effect of sector 2 is another major contributor to the emission increase in China. In order to mitigate the increase in driven effects of sector 2, the following policy measures are suggested. Firstly, equipment and facilities for mining and dressing coal should be updated to reduce the direct carbon emissions. Secondly, the scale expansion of these major coal demanding sectors should be restrained, including sector 11 (Petroleum Processing and Coking), sector 12 (Chemical Products), sector 13 (Nonmetal Mineral Products), sector 14 (Metals Smelting and Pressing), sector 22 (Production and Supply of Electric Power, Gas and Water). For example, demand for chemical and nonmetal products can be reduced by encouraging the recycling economy. Thirdly, measures should be adopted to improve the efficiency of utilizing coal. Previous studies have demonstrated that coal efficiency can be improved through measures, such as building highly efficient coal-fired power plants for electricity generation (Bugge et al. 2006; Moullec 2013; Shen et al. 2016b; Zhang et al. 2015a), improving the technology of metal smelting and chemical products manufacturing (Gao and Zhu 2016; Quader et al. 2015).6 ConclusionThis study suggests that emission effects from various industrial sectors should be examined from driving and driven perspectives. Understanding an emission sector’s driving and driven effects explains the influence of the sector on other sectors about emission generation. In referring to the context of China, it has been found that the major overall key sectors are sector 2 (Coal Mining and Dressing), sector 11 (Petroleum Processing and Coking), sector 12 (Chemical Products), sector 14 (Metals Smelting and Pressing), sector 22 (Production and Supply of Electric Power, Gas and Water), and sector 25 (Transportation, Storage, Postal and Telecommunications Services). The major driving-dominant emission sector is sector 13 (Nonmetal Mineral Products). And the major driven-dominant sectors are sector 3 (Petroleum and Natural Gas Extraction), sector 24 (Wholesale, Retail Trade, Lodging and Catering Services), and sector 26 (Others, such as finance, property, research and development, entertainment, health, education, and public facilities). Furthermore, it has been found from the study that the individual emission sectors are changeable in their classification status between overall key sector, driving-dominant sector, driven-dominant sector, and non-key sector. This indicates that reduction measures applied to individual sectors should be reviewed on regular basis.The findings from the study have an important value from both practical and theoretical perspectives. The understanding on the classification of emission sectors from driving and driven perspectives tells the importance of formulating different emission reduction measures by considering different types of key emission sectors. Identification of key emission sectors in this study provides important reference for the Chinese government to adopt measures against these key sectors. The driving-driven perspective adopted for examining key carbon emission sectors enables people to know more potential areas where carbon reduction can be achieved. Furthermore, the fact concluded from the study that emission sectors are changeable in their classification status provides guiding references for adjusting carbon reduction policy. In theory, this study contributes to the development of the research discipline of carbon emission. It also provides a useful literature to assist in studying emission sectors in other countries or regions. Further research is recommended to study the reasons why a sector changes from a non-key sector to a key sector or otherwise. Thus, measures can be taken to avoid the change from a non-key sector to a key emission sector.
+
+ReferencesAkimoto K, Sano F, Homma T, Oda J, Nagashima M, Kii M (2010) Estimates of GHG emission reduction potential by country, sector, and cost. Energy Policy 38:3384–3393Article 
+    
+                    Google Scholar 
+                Alcántara V, Padilla E (2003) “Key” sectors in final energy consumption: an input–output application to the Spanish case. Energy Policy 31:1673–1678Article 
+    
+                    Google Scholar 
+                Bhattacharya M, Rafiq S, Bhattacharya S (2015) The role of technology on the dynamics of coal consumption–economic growth: new evidence from China. Appl Energy 154:686–695Article 
+    
+                    Google Scholar 
+                Bloch H, Rafiq S, Salim R (2012) Coal consumption, CO2 emission and economic growth in China: empirical evidence and policy responses. Energy Econ 34:518–528Article 
+    
+                    Google Scholar 
+                Brandt AR (2015) Embodied energy and GHG emissions from material use in conventional and unconventional oil and gas operations. Environ Sci Technol 49:13059–13066Article 
+    
+                    Google Scholar 
+                Bugge J, Kjær S, Blum R (2006) High-efficiency coal-fired power plants development and perspectives. Energy 31:1437–1445Article 
+    
+                    Google Scholar 
+                Cai W, Wang C, Chen J, Wang K, Zhang Y, Lu X (2008) Comparison of CO2 emission scenarios and mitigation opportunities in China’s five sectors in 2020. Energy Policy 36:1181–1194Article 
+    
+                    Google Scholar 
+                Chong CH, Ma L, Li Z, Ni W, Song S (2015) Logarithmic mean Divisia index (LMDI) decomposition of coal consumption in China based on the energy allocation diagram of coal flows. Energy 85:366–378Article 
+    
+                    Google Scholar 
+                Commission NDaR (2016) The strategy of energy production and consumption revolution (2016–2030). http://www.ndrc.gov.cn/zcfb/zcfbtz/201704/t20170425_845284.html
+Daniels L, Coker P, Potter B (2016) Embodied carbon dioxide of network assets in a decarbonised electricity grid. Appl Energy 180:142–154Article 
+    
+                    Google Scholar 
+                Du L, Harrison A, Jefferson G (2014) FDI spillovers and industrial policy: the role of tariffs and tax holidays. World Dev 64:366–383Article 
+    
+                    Google Scholar 
+                Gao W, Zhu Z (2016) The technological progress route alternative of carbon productivity promotion in China’s industrial sector. Nat Hazards 82:1803–1815Article 
+    
+                    Google Scholar 
+                Gao C, Sun M, Shen B, Li R, Tian L (2014) Optimization of China’s energy structure based on portfolio theory. Energy 77:890–897Article 
+    
+                    Google Scholar 
+                Geng Y, Zhao H, Liu Z, Xue B, Fujita T, Xi F (2013) Exploring driving factors of energy-related CO2 emissions in Chinese provinces: a case of Liaoning. Energy Policy 60:820–826Article 
+    
+                    Google Scholar 
+                Halkos GE, Tzeremes NG (2011) Oil consumption and economic efficiency: a comparative analysis of advanced, developing and emerging economies. Ecol Econ 70:1354–1362Article 
+    
+                    Google Scholar 
+                Halsnæs K, Garg A (2011) Assessing the role of energy in development and climate policies—conceptual approach and key indicators. World Dev 39:987–1001Article 
+    
+                    Google Scholar 
+                Huang L, Bohne RA (2012) Embodied air emissions in Norway’s construction sector: input–output analysis. Build Res Inf 40:581–591Article 
+    
+                    Google Scholar 
+                IPCC (2006) 2006 IPCC guidelines for national greenhouse gas inventoriesJiao JL, Fan Y, Wei YM (2013) The structural break and elasticity of coal demand in China: empirical findings from 1980 to 2006. Int J Glob Energy Issues 31:331–344 (314)Li BB, Liang QM, Wang JC (2015) A comparative study on prediction methods for China’s medium- and long-term coal demand. Energy 93:1671–1683Article 
+    
+                    Google Scholar 
+                Liang S, Zhang T (2011) What is driving CO2 emissions in a typical manufacturing center of South China? The case of Jiangsu Province. Energy Policy 39:7078–7083Article 
+    
+                    Google Scholar 
+                Lin B, Long H (2016) Emissions reduction in China’s chemical industry—based on LMDI. Renew Sustain Energy Rev 53:1348–1355Article 
+    
+                    Google Scholar 
+                Liu H, Liu W, Fan X, Zou W (2015a) Carbon emissions embodied in demand–supply chains in China. Energy Econ 50:294–305Article 
+    
+                    Google Scholar 
+                Liu Z, Li L, Zhang YJ (2015b) Investigating the CO2 emission differences among China’s transport sectors and their influencing factors. Nat Hazards 77:1323–1343Article 
+    
+                    Google Scholar 
+                Luzon B, Elsayegh SM (2016) Evaluating supplier selection criteria for oil and gas projects in the UAE using AHP and Delphi. Int J Construct Manag 1–9Moullec YL (2013) Conceptual study of a high efficiency coal-fired power plant with CO2 capture using a supercritical CO2 Brayton cycle. Energy 49:32–46Article 
+    
+                    Google Scholar 
+                National Bureau of Statistics of China (2013) China energy statistical yearbook. China Statistic Press, Beijing
+                    Google Scholar 
+                National Bureau of Statistics of China (2015) China energy statistical yearbook. China Statistic Press, Beijing
+                    Google Scholar 
+                Othman J, Jafari Y (2016) Identification of the key sectors that produce CO2 emissions in Malaysia: application of input–output analysis. Carbon Manag 113–124Pack H (2010) Productivity and industrial development in sub-Saharan Africa. World Dev 21:1–16Article 
+    
+                    Google Scholar 
+                Quader MA, Ahmed S, Ghazilla RAR, Ahmed S, Dahari M (2015) A comprehensive review on energy efficient CO2 breakthrough technologies for sustainable green iron and steel manufacturing. Renew Sustain Energy Rev 50:594–614Article 
+    
+                    Google Scholar 
+                Roh S, Tae S, Suk SJ, Ford G, Shin S (2016) Development of a building life cycle carbon emissions assessment program (BEGAS 2.0) for Korea’s green building index certification system. Renew Sustain Energy Rev 53:954–965Article 
+    
+                    Google Scholar 
+                Shan Y, Liu Z, Guan D (2016) CO2 emissions from China’s lime industry. Appl Energy 166:245–252Article 
+    
+                    Google Scholar 
+                Shen L, Shuai C, Jiao L, Tan Y, Song X (2016a) A global perspective on the sustainable performance of urbanization. Sustainability 8:783Article 
+    
+                    Google Scholar 
+                Shen L, Song X, Wu Y, Liao S, Zhang X (2016b) Interpretive structural modeling based factor analysis on the implementation of emission trading system in the Chinese building sector. J Clean Prod 127:214–227Article 
+    
+                    Google Scholar 
+                Shen L, Shuai C, Jiao L, Tan Y, Song X (2017) Dynamic sustainability performance during urbanization process between BRICS countries. Habitat Int 60:19–33Article 
+    
+                    Google Scholar 
+                Shuai C, Chen X, Shen L, Jiao L, Wu Y, Tan Y (2017a) The turning points of carbon Kuznets curve: evidences from panel and time-series data of 164 countries. J Clean Prod 162:1031–1047Article 
+    
+                    Google Scholar 
+                Shuai C, Shen L, Jiao L, Wu Y, Tan Y (2017b) Identifying key impact factors on carbon emission: evidences from panel and time-series data of 125 countries from 1990 to 2011. Appl Energy 187:310–325Article 
+    
+                    Google Scholar 
+                Singh A, Mishra N, Ali SI, Shukla N, Shankar R (2015) Cloud computing technology: reducing carbon footprint in beef supply chain. Int J Prod Econ 164:462–471Article 
+    
+                    Google Scholar 
+                Song M, Zhang J, Wang S (2015) Review of the network environmental efficiencies of listed petroleum enterprises in China. Renew Sustain Energy Rev 43:65–71Article 
+    
+                    Google Scholar 
+                Su B, Thomson E (2016) China’s carbon emissions embodied in (normal and processing) exports and their driving forces, 2006–2012. Energy Econ 59:414–422Article 
+    
+                    Google Scholar 
+                Tan Y, Shuai C, Jiao L, Shen L (2017) An adaptive neuro-fuzzy inference system (ANFIS) approach for measuring country sustainability performance. Environ Impact Assess Rev 65:29–40Article 
+    
+                    Google Scholar 
+                Tarancón MÁ, Río PD, Callejas F (2011) Determining the responsibility of manufacturing sectors regarding electricity consumption. The Spanish Case Energy 36:46–52
+                    Google Scholar 
+                Wei C, Löschel A, Liu B (2015) Energy-saving and emission-abatement potential of Chinese coal-fired power enterprise: a non-parametric analysis. Energy Econ 49:33–43Article 
+    
+                    Google Scholar 
+                Xie X, Shao S, Lin B (2016) Exploring the driving forces and mitigation pathways of CO2 emissions in China’s petroleum refining and coking industry: 1995–2031. Appl EnergyXu T, Zhang B, Feng L, Masri M, Honarvar A (2011) Economic impacts and challenges of China’s petroleum industry: an input–output analysis. Energy 36:2905–2911Article 
+    
+                    Google Scholar 
+                Yan J, Chou SK, Chen B, Sun F, Jia H, Yang J (2017) Clean, affordable and reliable energy systems for low carbon city transition. Appl Energy 194:305–309Article 
+    
+                    Google Scholar 
+                Zhang Y-J, Da Y-B (2013) Decomposing the changes of energy-related carbon emissions in China: evidence from the PDA approach. Nat Hazards 69:1109–1122Article 
+    
+                    Google Scholar 
+                Zhang YJ, Hao JF (2015) The allocation of carbon emission intensity reduction target by 2020 among provinces in China. Nat Hazards 79:921–937Article 
+    
+                    Google Scholar 
+                Zhang X, Wang F (2015) Life-cycle assessment and control measures for carbon emissions of typical buildings in China. Build Environ 86:89–97Article 
+    
+                    Google Scholar 
+                Zhang L, Hu Q, Zhang F (2014a) Input–output modeling for urban energy consumption in Beijing: dynamics and comparison. PLoS ONE 9:e89850Article 
+    
+                    Google Scholar 
+                Zhang YJ, Liu Z, Zhang H, Tan TD (2014b) The impact of economic growth, industrial structure and urbanization on carbon emission intensity in China. Nat Hazards 73:579–595Article 
+    
+                    Google Scholar 
+                Zhang G, Yang Y, Xu G, Zhang K, Zhang D (2015a) CO2 capture by chemical absorption in coal-fired power plants: energy-saving mechanism, proposed methods, and performance analysis. Int J Greenhouse Gas Control 39:449–462Article 
+    
+                    Google Scholar 
+                Zhang Q, Nakatani J, Moriguchi Y (2015b) Compilation of an embodied CO2 emission inventory for China using 135-sector Input–Output tables. Sustainability 7:8223–8239Article 
+    
+                    Google Scholar 
+                Zhao X, Hwang BG, Hong NL (2016a) Identifying critical leadership styles of project managers for green building projects. Int J Construct Manag 1-11Zhao Y, Wang S, Zhang Z, Liu Y, Ahmad A (2016b) Driving factors of carbon emissions embodied in China–US trade: a structural decomposition analysis. J Clean Prod 131:678–689Article 
+    
+                    Google Scholar 
+                Download referencesAcknowledgementsFunding was provided by National Social Science Foundation of China (Grant No. 15AZD025).Author informationAuthors and AffiliationsSchool of Construction Management and Real Estate, International Research Center for Sustainable Built Environment, Chongqing University, Chongqing, ChinaLiyin Shen, Yingli Lou & Yali HuangDepartment of Construction Management and Real Estate, School of Economics and Management, Tongji University, Shanghai, ChinaJindao ChenAuthorsLiyin ShenView author publicationsYou can also search for this author in
+                        PubMed Google ScholarYingli LouView author publicationsYou can also search for this author in
+                        PubMed Google ScholarYali HuangView author publicationsYou can also search for this author in
+                        PubMed Google ScholarJindao ChenView author publicationsYou can also search for this author in
+                        PubMed Google ScholarCorresponding authorCorrespondence to
+                Yingli Lou.Electronic supplementary materialBelow is the link to the electronic supplementary material.
+
+
+Supplementary material 1 (DOCX 61 kb)Rights and permissionsReprints and permissionsAbout this articleCite this articleShen, L., Lou, Y., Huang, Y. et al. A driving–driven perspective on the key carbon emission sectors in China.
+                    Nat Hazards 93, 349–371 (2018). https://doi.org/10.1007/s11069-018-3304-1Download citationReceived: 31 August 2017Accepted: 04 April 2018Published: 12 May 2018Issue Date: August 2018DOI: https://doi.org/10.1007/s11069-018-3304-1Share this articleAnyone you share the following link with will be able to read this content:Get shareable linkSorry, a shareable link is not currently available for this article.Copy to clipboard
+                            Provided by the Springer Nature SharedIt content-sharing initiative
+                        KeywordsIndustrial sectorsKey emission sectorsDriving and driven effectsCarbon emission reductionInput–Output analysisChina
+
+
+
+
+
+
+
+Use our pre-submission checklist
+
+
+Avoid common mistakes on your manuscript.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Advertisement
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Search
+
+
+
+Search by keyword or author
+
+
+
+
+
+
+Search
+
+
+
+
+
+
+
+Navigation
+
+
+
+                        Find a journal
+                    
+
+
+
+                        Publish with us
+                    
+
+
+
+                        Track your research
+                    
+
+
+
+
+
+
+
+
+Discover content
+
+Journals A-Z
+Books A-Z
+
+
+
+Publish with us
+
+Publish your research
+Open access publishing
+
+
+
+Products and services
+
+Our products
+Librarians
+Societies
+Partners and advertisers
+
+
+
+Our imprints
+
+Springer
+Nature Portfolio
+BMC
+Palgrave Macmillan
+Apress
+
+
+
+
+
+
+
+
+Your privacy choices/Manage cookies
+
+
+Your US state privacy rights
+
+
+Accessibility statement
+
+
+Terms and conditions
+
+
+Privacy policy
+
+
+Help and support
+
+
+
+
+
+117.240.195.179
+
+INDEST AICTE Consortium C/o Indian Institute of Technology (3000188743)  - National Institute of Technology Jalandhar (3000189154)  - Dr. B. R. Ambedkar National Institute of Technology (3901354050)  - Information and Library Network (INFLIBNET) Centre (3994475188)  - INDEST AICTE Consortium Indian Institute of Technology (3000185589) 
+
+
+
+
+© 2024 Springer Nature
+
+
+
+
+
+
