@@ -137,3 +137,5 @@ grafana/data/
 
 # Redis
 redis/dump.rdb
+# Datasets
+data/kaggle/
