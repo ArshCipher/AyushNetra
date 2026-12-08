@@ -136,14 +136,9 @@ pylint modules/ services/
 mypy modules/ services/
 ```
 
-## Documentation
+## Contributing
 
-- [Architecture Overview](docs/ARCHITECTURE.md)
-- [API Reference](docs/API.md)
-- [Deployment Guide](docs/DEPLOYMENT.md)
-- [Data Governance](docs/DATA_GOVERNANCE.md)
-- [Responsible AI](docs/RESPONSIBLE_AI.md)
-- [Contributing Guidelines](CONTRIBUTING.md)
+See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Roadmap
 
